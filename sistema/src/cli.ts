@@ -24,6 +24,7 @@ const AJUDA = `Uso: npm run cli -- <comando>
   apostila <editalId> [--cargos 1,2] [--questoes 20]   cria apostila
   conteudo:importar <apostilaId> <arq.json>...   importa conteúdo redigido pelo agente (sem API)
   conteudo:pendencias <apostilaId>        o que falta por disciplina
+  pcpe:montar [dir]                       seed + apostila (Agente/Escrivão) + importa conteudo/pcpe-2026 + plano (idempotente; usa DATABASE_URL se definido)
   plano <apostilaId>                      (re)gera o plano de estudos
   gerar <apostilaId>                      resumos + questões + plano (idempotente: retoma de onde parou)
   aprovar <apostilaId>                    aprova todo o conteúdo (após revisão)
@@ -59,6 +60,18 @@ try {
       const grupos = new Map<string, string[]>();
       for (const f of args.slice(1)) { const k = path.basename(f).match(/^\d+/)?.[0] ?? f; grupos.set(k, [...(grupos.get(k) ?? []), f]); }
       for (const fs_ of grupos.values()) console.log(await importarConteudo(db, Number(args[0]), fs_.sort()));
+      break;
+    }
+    case 'pcpe:montar': {
+      const dir = path.resolve(args[0] ?? path.join(process.cwd(), 'conteudo', 'pcpe-2026'));
+      const editalId = (await seedPcpe(db)) as number;
+      const cargos = await db.query<{ id: number }>(`SELECT id FROM cargos WHERE edital_id=$1 AND nome IN ('Agente de Polícia','Escrivão de Polícia') ORDER BY id`, [editalId]);
+      const ja = await db.query<{ id: number }>(`SELECT id FROM apostilas WHERE edital_id=$1 ORDER BY id LIMIT 1`, [editalId]);
+      const apId = ja[0]?.id ?? await criarApostila(db, editalId, cargos.map((c) => c.id), 12);
+      const grupos = new Map<string, string[]>();
+      for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json')).sort()) { const k = f.match(/^\d+/)?.[0] ?? f; grupos.set(k, [...(grupos.get(k) ?? []), path.join(dir, f)]); }
+      for (const g of grupos.values()) { const r = await importarConteudo(db, apId, g); console.log(r.disciplina, r.topicos, 'tópicos', r.questoes, 'questões'); }
+      console.log('semanas no plano:', (await gerarPlano(db, apId)).length, '| apostila id =', apId);
       break;
     }
     case 'conteudo:pendencias': console.table(await pendencias(db, Number(args[0]))); break;
