@@ -76,8 +76,9 @@
     if (c.checkoutUrl) { link.href = c.checkoutUrl; link.target = '_blank'; link.rel = 'noopener noreferrer'; }
     else link.addEventListener('click', event => { event.preventDefault(); showNotice('O link de compra ainda está sendo configurado. Volte em breve para adquirir o material.'); });
   });
-  $$('[data-login]').forEach(link => { link.href = c.loginUrl || '/app/login'; });
-  $$('[data-signup]').forEach(link => { link.href = c.cadastroUrl || '/app/cadastro'; });
+  // Sem URL real de login/cadastro, esconde os links em vez de apontar para rotas inexistentes.
+  $$('[data-login]').forEach(link => { if (c.loginUrl) link.href = c.loginUrl; else link.hidden = true; });
+  $$('[data-signup]').forEach(link => { if (c.cadastroUrl) link.href = c.cadastroUrl; else link.hidden = true; });
   if (c.politicaPrivacidadeUrl) $('[data-privacy]').href = c.politicaPrivacidadeUrl;
   if (c.termosUrl) $('[data-terms]').href = c.termosUrl;
   if (c.contatoEmail) $('[data-contact]').href = `mailto:${c.contatoEmail}`;
