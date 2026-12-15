@@ -1,0 +1,26 @@
+// Edite apenas este arquivo quando os dados oficiais do produto estiverem prontos.
+// Campos vazios nunca viram números, datas ou depoimentos inventados na página.
+window.SITE_CONTENT = {
+  brand: 'Edital Claro',
+  edital: 'Polícia Civil de Pernambuco — Edital nº 1/2026',
+  cargo: 'Agente e Escrivão de Polícia',
+  orgao: 'Polícia Civil de Pernambuco (PC-PE)',
+  banca: 'Cebraspe',
+  nivel: 'superior',
+  dataProva: '2027-03-07',
+  prazoInscricao: '2026-12-16',
+  paginas: null,
+  questoes: null,
+  disciplinas: [],
+  bonus: [],
+  autorNome: '',
+  autorDescricao: '',
+  checkoutUrl: '',
+  loginUrl: '/app/login',
+  cadastroUrl: '/app/cadastro',
+  contatoEmail: '',
+  politicaPrivacidadeUrl: '',
+  termosUrl: '',
+  precoOriginal: 'R$ 79,00',
+  precoAtual: 'R$ 19,90'
+};
