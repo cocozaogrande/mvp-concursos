@@ -29,6 +29,15 @@ Idempotência: reexecutar `gerar` só cria o que falta (retoma após falha).
 - **Sem `ANTHROPIC_API_KEY` o sistema roda em modo MOCK** (conteúdo fictício, custo 0) — serve para testar o encanamento. Itens mock ficam marcados `origem='mock'` e **o PDF final recusa-se a ser montado**; só `--rascunho` (com marca d'água de texto na capa).
 - PDF final exige tudo `aprovado` (revisão humana). Conteúdo jurídico gerado por LLM pode errar artigo/súmula; os prompts proíbem citar número incerto, mas a revisão é obrigatória.
 
+## Modo agente (sem API)
+Enquanto não há `ANTHROPIC_API_KEY`, o conteúdo pode ser **redigido por um agente em sessão** e importado — mesmo destino da geração via API, custo 0:
+- Arquivos JSON por disciplina em `conteudo/<concurso>/NN-nome.json` (`disciplina`, `ordem`, `cargos[]`, `topicos[{titulo,resumo}]`, `questoes[{topico,enunciado,alternativas[5],gabarito,comentario,dificuldade}]`). Arquivos com o mesmo prefixo `NN` (ex.: `04a-`, `04b-`) são mesclados na mesma disciplina.
+- Convenção de redação: alternativa correta sempre na 1ª posição e comentário sem citar letras; depois `npx tsx scripts/balancear-gabaritos.ts conteudo/<concurso>/*.json` redistribui as posições (idempotente) e ajusta o gabarito.
+- `cli conteudo:importar <apostilaId> arquivos...` valida (schema + regras: tópico existente, alternativas distintas, enunciado repetido, gabarito concentrado) e grava com `origem='agente'`, `status='rascunho'`, registrando em `geracoes_log` (modelo `agente-sessao`). Reimportar **substitui** a disciplina (idempotente). `conteudo:pendencias` mostra o que falta.
+- Esse conteúdo **não é aprovado**: `pdf --rascunho` funciona; o PDF final exige revisão humana e `aprovar`.
+- Formato de prova do PC-PE: **múltipla escolha, 5 alternativas (A–E)** (item 8.2 do edital), não Certo/Errado.
+- Quando houver chave de API: modelos padrão de extração/geração = `claude-sonnet-5-5` (subir para `claude-opus-5-5` só se a qualidade não bastar: `MODEL_GERACAO` / `MODEL_EXTRACAO`).
+
 ## Schema
 `db/migrations/001_init.sql` — editais · cargos · disciplinas · cargo_disciplinas · topicos · apostilas · resumos · questoes · plano_estudos · geracoes_log · anuncios · produtos_kiwify · fontes.
 Uma **apostila** = edital + conjunto de cargos que compartilham matéria (PC-PE: Agente/Escrivão/Delegado → uma apostila ou duas, à sua escolha).
@@ -39,7 +48,8 @@ Uma **apostila** = edital + conjunto de cargos que compartilham matéria (PC-PE:
 - [x] Etapa 3: copy — template fixo (A) + 2 variações validadas (B/C); variante inválida cai no template
 - [x] Etapa 4: pacote Kiwify + registro; dashboard (`npm run serve`) com funil, status, revisão/edição, custos, links
 - [x] Segurança: ver `SEGURANCA.md` · Kiwify: ver `KIWIFY.md`
-- [ ] Pendências: teste com API real; confirmar formato Certo/Errado; REST Kiwify (precisa credenciais); agendar `radar:varrer`
+- [x] Primeira apostila PC-PE (Agente + Escrivão): 11 disciplinas redigidas pelo agente, importadas e com PDF rascunho (ver "Modo agente"); **pendente revisão humana**
+- [ ] Pendências: teste com API real; texto oficial da legislação estadual (CE-PE, Leis 6.425/1972 e 6.123/1968, LC 137/2008, LC 317/2015); ampliar banco de questões (~10–13/disciplina hoje); REST Kiwify (precisa credenciais); agendar `radar:varrer`
 
 ## Comandos
 `npm run cli -- <cmd>` (ver `npm run cli`) · `DASHBOARD_TOKEN=... npm run serve` · `npm test` · `npm run typecheck`

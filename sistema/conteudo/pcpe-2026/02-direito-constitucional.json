@@ -1,0 +1,220 @@
+{
+  "disciplina": "Noções de Direito — Direito Constitucional",
+  "ordem": 2,
+  "cargos": [
+    "Agente de Polícia",
+    "Escrivão de Polícia"
+  ],
+  "topicos": [
+    {
+      "titulo": "Princípios fundamentais da Constituição Federal",
+      "resumo": "### Princípios fundamentais (arts. 1º a 4º, CF)\n\n**Forma e regime:** República Federativa do Brasil, formada pela união **indissolúvel** de Estados, Municípios e Distrito Federal, constituída em **Estado Democrático de Direito**.\n\n**Fundamentos (art. 1º)** — macete **SO-CI-DI-VA-PLU**:\n- **So**berania; **Ci**dadania; **Di**gnidade da pessoa humana; **Va**lores sociais do trabalho e da livre iniciativa; **Plu**ralismo político.\n\n**Todo poder emana do povo**, que o exerce por representantes eleitos ou diretamente (democracia semidireta).\n\n**Separação dos Poderes (art. 2º):** Legislativo, Executivo e Judiciário, **independentes e harmônicos**.\n\n**Objetivos fundamentais (art. 3º)** — verbos **CON-GA-ER-PRO**:\n- **Con**struir sociedade livre, justa e solidária; **Ga**rantir o desenvolvimento nacional; **Er**radicar a pobreza e a marginalização e reduzir desigualdades; **Pro**mover o bem de todos, sem preconceitos.\n\n**Relações internacionais (art. 4º):** independência nacional; prevalência dos direitos humanos; autodeterminação dos povos; não intervenção; igualdade entre os Estados; defesa da paz; solução pacífica dos conflitos; repúdio ao terrorismo e ao racismo; cooperação entre os povos; concessão de asilo político.\n\n> **Atenção da banca:** a pegadinha clássica é **trocar fundamento por objetivo** (ex.: apresentar 'erradicar a pobreza' como fundamento).\n\n> **Memorize:** fundamentos = o que a República **é**; objetivos = o que ela **busca alcançar**."
+    },
+    {
+      "titulo": "Poderes constituintes e emendas à Constituição",
+      "resumo": "### Poder constituinte\n\n**Originário (genuíno):** cria a Constituição. É **inicial, autônomo, ilimitado juridicamente e incondicionado** — não se submete à ordem jurídica anterior.\n\n**Derivado:**\n- **Reformador:** altera o texto por emendas; é **limitado e condicionado** pelas regras do art. 60.\n- **Decorrente:** os Estados elaboram suas Constituições, observados os princípios da CF.\n- **Revisor:** previsto no ADCT (art. 3º), já exercido.\n\n**Limites ao poder de emenda (art. 60):**\n- **Formais:** iniciativa de **1/3** dos membros da Câmara ou do Senado, do **Presidente da República** ou de **mais da metade das Assembleias Legislativas** (cada uma por maioria relativa); votação em **dois turnos** em cada Casa, com **3/5** dos membros; **promulgação pelas Mesas** da Câmara e do Senado (não há sanção).\n- **Circunstanciais:** vedada emenda na vigência de **intervenção federal, estado de defesa ou estado de sítio**.\n- **Materiais (cláusulas pétreas):** forma federativa de Estado; voto direto, secreto, universal e periódico; separação dos Poderes; direitos e garantias individuais.\n\n**Matéria rejeitada ou prejudicada** não pode ser objeto de nova proposta **na mesma sessão legislativa**.\n\n> **Atenção da banca:** emenda **não** passa por sanção ou veto presidencial.\n\n> **Memorize:** 3/5, dois turnos, Mesas promulgam, pétreas protegem."
+    },
+    {
+      "titulo": "Aplicabilidade e eficácia das normas constitucionais",
+      "resumo": "### Eficácia das normas constitucionais (classificação de José Afonso da Silva)\n\n- **Eficácia plena:** produzem **todos os efeitos desde a promulgação**, sem depender de lei. Ex.: a República é a forma de governo; todo poder emana do povo.\n- **Eficácia contida (prospectiva restringível):** produzem efeitos **imediatos**, mas a lei pode **restringir** seu alcance. Ex.: livre exercício de qualquer trabalho, 'atendidas as qualificações profissionais que a lei estabelecer'.\n- **Eficácia limitada:** dependem de **norma posterior** para produzir plenamente seus efeitos. Subdividem-se em:\n  - **declaratórias de princípio institutivo** (a lei organiza instituições); e\n  - **declaratórias de princípio programático** (traçam programas a serem cumpridos pelo Estado).\n\n**Aplicação imediata dos direitos fundamentais:** art. 5º, §1º — as normas definidoras de direitos e garantias fundamentais têm **aplicação imediata**.\n\n> **Atenção da banca:** norma de eficácia **limitada** não é norma sem valor: ela produz **efeitos mínimos** (revoga normas contrárias, orienta a interpretação).\n\n> **Memorize:** plena = não precisa de lei; contida = produz efeito, mas a lei pode restringir; limitada = precisa de lei para completar."
+    },
+    {
+      "titulo": "Direitos e garantias fundamentais",
+      "resumo": "### Direitos e garantias fundamentais (arts. 5º a 17)\n\n**Direitos individuais (art. 5º)** — inviolabilidade do direito à vida, liberdade, igualdade, segurança e propriedade. Os de maior incidência em prova de polícia:\n\n- **Legalidade e anterioridade penal:** não há crime sem lei anterior que o defina (XXXIX); a lei penal **não retroagirá, salvo para beneficiar o réu** (XL).\n- **Inviolabilidade do domicílio (XI):** a casa é asilo inviolável; só se entra sem consentimento em **flagrante delito, desastre, para prestar socorro** ou, **durante o dia, por determinação judicial**.\n- **Sigilo das comunicações (XII):** quebra de comunicações telefônicas só por **ordem judicial**, para fins de **investigação criminal ou instrução processual penal**, na forma da lei.\n- **Prisão (LXI a LXVIII):** só em **flagrante** ou por **ordem escrita e fundamentada de autoridade judiciária** (exceto transgressão militar e crime propriamente militar); comunicação imediata ao juiz e à família; **direito de permanecer calado**; identificação dos responsáveis pela prisão; **relaxamento** de prisão ilegal; **liberdade provisória**.\n- **Presunção de inocência (LVII):** ninguém é considerado culpado até o **trânsito em julgado** de sentença condenatória.\n- **Devido processo, contraditório e ampla defesa (LIV e LV)**; **provas ilícitas são inadmissíveis** (LVI).\n- **Inafiançáveis e insuscetíveis de graça ou anistia (XLIII):** tortura, tráfico ilícito de entorpecentes, terrorismo e crimes hediondos. **Racismo** e **ação de grupos armados contra a ordem constitucional** são **inafiançáveis e imprescritíveis** (XLII e XLIV).\n- **Penas vedadas (XLVII):** de morte (salvo guerra declarada), perpétuas, de trabalhos forçados, de banimento e cruéis.\n\n**Remédios constitucionais:** *habeas corpus* (liberdade de locomoção), *habeas data* (informações pessoais), mandado de segurança (direito líquido e certo), mandado de injunção (falta de norma regulamentadora), ação popular.\n\n> **Atenção da banca:** inafiançável **não** é sinônimo de imprescritível; leia a lista de cada inciso.\n\n> **Memorize:** flagrante ou ordem judicial escrita e fundamentada; silêncio; presunção de inocência até o trânsito em julgado."
+    },
+    {
+      "titulo": "Organização do Estado e repartição de competências",
+      "resumo": "### Organização político-administrativa\n\n**Federação:** União, Estados, Distrito Federal e Municípios, todos **autônomos** (auto-organização, autogoverno, autoadministração e capacidade normativa própria). Brasília é a capital federal.\n\n**Competências:**\n- **Privativa da União para legislar (art. 22):** direito civil, comercial, **penal, processual**, eleitoral, agrário, marítimo, aeronáutico, espacial e do trabalho, entre outros. **Lei complementar** pode autorizar os Estados a legislar sobre **questões específicas** dessas matérias (parágrafo único).\n- **Material comum (art. 23):** União, Estados, DF e Municípios cooperam (saúde, proteção ao patrimônio, meio ambiente etc.).\n- **Concorrente (art. 24):** União edita **normas gerais**; Estados suplementam; na inércia da União, os Estados exercem competência plena.\n- **Municípios (art. 30):** legislar sobre **assuntos de interesse local** e suplementar a legislação federal e estadual no que couber.\n\n**Intervenção federal (art. 34):** é **exceção** à autonomia; hipóteses taxativas, como repelir invasão estrangeira e pôr termo a grave comprometimento da ordem pública.\n\n**Bens:** pertencem à União, por exemplo, os recursos naturais da plataforma continental e as terras tradicionalmente ocupadas pelos índios.\n\n> **Atenção da banca:** o Estado **não legisla sobre direito penal ou processual** por conta própria; precisa de lei complementar federal autorizadora e só sobre questão específica.\n\n> **Memorize:** penal e processual = privativa da União; Estado só com autorização por lei complementar."
+    },
+    {
+      "titulo": "Administração pública (art. 37 da CF)",
+      "resumo": "### Administração pública — art. 37\n\n**Princípios expressos (LIMPE):** **L**egalidade, **I**mpessoalidade, **M**oralidade, **P**ublicidade e **E**ficiência. Aplicam-se à administração direta e indireta de **todos os Poderes e entes federativos**.\n\n**Acesso aos cargos:**\n- cargos, empregos e funções são acessíveis aos **brasileiros que preencham os requisitos legais** e, na forma da lei, aos **estrangeiros**;\n- investidura em cargo ou emprego público depende de **aprovação prévia em concurso público**, ressalvadas as nomeações para **cargo em comissão** (livre nomeação e exoneração);\n- **prazo de validade do concurso: até 2 anos, prorrogável uma vez por igual período**;\n- durante o prazo improrrogável, o aprovado em concurso tem **prioridade** sobre novos concursados para a mesma carreira.\n\n**Outros pontos:** funções de confiança só para servidores efetivos; **teto remuneratório** (subsídio dos Ministros do STF); **vedada vinculação ou equiparação** de remunerações; **acumulação remunerada de cargos** é vedada, salvo as hipóteses do inciso XVI (dois cargos de professor; um de professor e outro técnico ou científico; dois cargos ou empregos privativos de profissionais de saúde), desde que haja compatibilidade de horários.\n\n**Responsabilidade (§6º):** pessoas jurídicas de direito público e prestadoras de serviço público respondem **objetivamente** pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado **direito de regresso contra o responsável nos casos de dolo ou culpa**.\n\n**Improbidade (§4º):** suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e ressarcimento ao erário.\n\n> **Atenção da banca:** a regra do art. 37, §6º, é **responsabilidade objetiva do Estado** e **subjetiva do agente** (regresso).\n\n> **Memorize:** concurso = 2 anos + 2 anos (uma única prorrogação)."
+    },
+    {
+      "titulo": "Poderes Legislativo, Executivo e Judiciário",
+      "resumo": "### Os três Poderes\n\n**Legislativo (Congresso Nacional):** Câmara dos Deputados (representantes do **povo**, sistema proporcional) e Senado Federal (representantes dos **Estados e do DF**, **3 senadores por unidade**, mandato de **8 anos**, sistema majoritário). **Comissões Parlamentares de Inquérito (CPI):** poderes de investigação **próprios das autoridades judiciais**, criadas mediante requerimento de **1/3** dos membros, para apurar **fato determinado** por **prazo certo**; as conclusões, se for o caso, são encaminhadas ao **Ministério Público**.\n\n**Processo legislativo:** emendas à Constituição, leis complementares (**maioria absoluta**), leis ordinárias (**maioria simples**), leis delegadas, **medidas provisórias** (relevância e urgência; vigência de **60 dias, prorrogável por mais 60**), decretos legislativos e resoluções.\n\n**Executivo:** exercido pelo Presidente da República, auxiliado pelos Ministros de Estado. Mandato de **4 anos**, com **uma reeleição** para o período subsequente. Compete-lhe privativamente sancionar, promulgar e fazer publicar as leis, vetar projetos e **decretar o estado de defesa e o estado de sítio**.\n\n**Judiciário (art. 92):** STF, CNJ, STJ, TRFs e Juízes Federais, Tribunais e Juízes do Trabalho, Eleitorais, Militares e dos Estados e do DF. **Garantias da magistratura:** **vitaliciedade**, **inamovibilidade** e **irredutibilidade de subsídio**. O **STF** é o guardião da Constituição; o **STJ** uniformiza a interpretação da lei federal. A **súmula vinculante** exige decisão de **2/3** dos ministros do STF.\n\n> **Atenção da banca:** a CPI **investiga**, mas **não condena**; não pode decretar prisão (salvo flagrante) nem quebrar sigilo sem fundamentação.\n\n> **Memorize:** MP = 60 + 60 dias; CPI = fato determinado + prazo certo + 1/3."
+    },
+    {
+      "titulo": "Funções essenciais à Justiça: Ministério Público, advocacia pública e defensoria",
+      "resumo": "### Funções essenciais à Justiça (arts. 127 a 135)\n\n**Ministério Público (art. 127):** instituição **permanente**, essencial à função jurisdicional do Estado, incumbida da defesa da **ordem jurídica**, do **regime democrático** e dos **interesses sociais e individuais indisponíveis**. **Princípios institucionais:** **unidade, indivisibilidade e independência funcional**; tem ainda **autonomia funcional e administrativa**.\n\n**Funções institucionais (art. 129):** promover, **privativamente, a ação penal pública**; zelar pelo respeito aos Poderes Públicos e serviços de relevância pública; promover o inquérito civil e a ação civil pública; **exercer o controle externo da atividade policial**; **requisitar diligências investigatórias e a instauração de inquérito policial**, indicados os fundamentos jurídicos de suas manifestações. É **vedado** ao MP a representação judicial e a consultoria jurídica de entidades públicas.\n\n**Advocacia pública:** a **AGU** representa a União judicial e extrajudicialmente; as **Procuradorias dos Estados e do DF** (art. 132) representam as respectivas unidades federadas.\n\n**Advocacia (art. 133):** o advogado é **indispensável à administração da justiça**, sendo **inviolável por seus atos e manifestações** no exercício da profissão, nos limites da lei.\n\n**Defensoria Pública (art. 134):** instituição permanente, essencial à função jurisdicional, expressão e instrumento do regime democrático, a quem incumbe a **orientação jurídica, a promoção dos direitos humanos e a defesa dos necessitados**, em todos os graus, judicial e extrajudicial.\n\n> **Atenção da banca:** o MP **requisita** (não pede) a instauração de inquérito; mas **não preside** o inquérito policial, que é da autoridade policial.\n\n> **Memorize:** MP = titular privativo da ação penal pública + controle externo da polícia."
+    },
+    {
+      "titulo": "Defesa do Estado e das instituições democráticas",
+      "resumo": "### Estado de defesa e estado de sítio (arts. 136 a 141)\n\n**Estado de defesa (art. 136):**\n- Finalidade: **preservar ou prontamente restabelecer**, em **locais restritos e determinados**, a **ordem pública ou a paz social** ameaçadas por grave e iminente instabilidade institucional ou atingidas por calamidades de grandes proporções na natureza.\n- **Decretado pelo Presidente da República**, ouvidos o **Conselho da República** e o **Conselho de Defesa Nacional** (ambos **opinativos**, não vinculam).\n- **Duração:** até **30 dias**, **prorrogável uma vez** por igual período.\n- O decreto é submetido ao **Congresso Nacional em 24 horas**, que decide por **maioria absoluta**.\n- Medidas coercitivas: restrições ao sigilo de correspondência e comunicações; **prisão por crime contra o Estado**, determinada pelo executor da medida, com comunicação imediata ao juiz, e prazo de **10 dias** (salvo autorização judicial).\n\n**Estado de sítio (art. 137):**\n- **Autorização prévia** do Congresso Nacional (**maioria absoluta**) para ser decretado.\n- Cabe em caso de **comoção grave de repercussão nacional** ou **ineficácia do estado de defesa**; e de **declaração de estado de guerra** ou resposta a **agressão armada estrangeira**.\n- Prazo: não superior a **30 dias**, prorrogável de cada vez por igual período (na hipótese de guerra, pelo tempo que perdurar).\n\n**Forças Armadas (art. 142):** Marinha, Exército e Aeronáutica, instituições nacionais permanentes, organizadas com base na **hierarquia e disciplina**, sob a autoridade suprema do Presidente da República.\n\n> **Atenção da banca:** estado de defesa = Congresso **depois** (24h); estado de sítio = Congresso **antes** (autorização).\n\n> **Memorize:** defesa = local restrito, 30 dias + 1 prorrogação; sítio = precisa de autorização prévia."
+    },
+    {
+      "titulo": "Segurança pública (art. 144 da CF)",
+      "resumo": "### Segurança pública — art. 144\n\n**Conceito:** dever do **Estado**, direito e responsabilidade de **todos**, exercida para a preservação da **ordem pública** e da **incolumidade das pessoas e do patrimônio**.\n\n**Órgãos (rol do caput):** polícia federal; polícia rodoviária federal; polícia ferroviária federal; polícias civis; polícias militares e corpos de bombeiros militares; polícias penais federal, estaduais e distrital.\n\n**Polícia Federal (§1º):** apurar infrações contra a **ordem política e social** ou em detrimento de bens, serviços e interesses da **União**; prevenir e reprimir o **tráfico ilícito de entorpecentes**, o **contrabando** e o **descaminho**; exercer as funções de **polícia marítima, aeroportuária e de fronteiras**; e exercer, com **exclusividade**, as funções de **polícia judiciária da União**.\n\n**Polícia Rodoviária Federal (§2º):** **patrulhamento ostensivo das rodovias federais**. **Polícia Ferroviária Federal (§3º):** patrulhamento ostensivo das ferrovias federais.\n\n**Polícias civis (§4º):** dirigidas por **delegados de polícia de carreira**; **polícia judiciária** e **apuração de infrações penais**, exceto as militares.\n\n**Polícias militares e bombeiros (§5º):** PM faz **polícia ostensiva** e **preservação da ordem pública**; bombeiros, execução de atividades de **defesa civil**. São **forças auxiliares e reserva do Exército** e subordinam-se aos Governadores.\n\n**Polícias penais (§5º-A):** segurança dos **estabelecimentos penais**.\n\n**Guardas municipais (§8º):** podem ser criadas pelos Municípios para a **proteção de seus bens, serviços e instalações**.\n\n> **Atenção da banca:** a **polícia civil não faz policiamento ostensivo**; isso é da **polícia militar** (estaduais) e da PRF (rodovias federais).\n\n> **Memorize:** PF = judiciária da União; PC = judiciária dos Estados; PM = ostensiva; PRF = rodovias federais."
+    }
+  ],
+  "questoes": [
+    {
+      "topico": "Princípios fundamentais da Constituição Federal",
+      "enunciado": "Com base nos princípios fundamentais da Constituição Federal de 1988, assinale a opção que apresenta corretamente um fundamento da República Federativa do Brasil.",
+      "alternativas": [
+        "A erradicação da pobreza e da marginalização.",
+        "A prevalência dos direitos humanos.",
+        "O pluralismo político.",
+        "A garantia do desenvolvimento nacional.",
+        "A construção de uma sociedade livre, justa e solidária."
+      ],
+      "gabarito": "C",
+      "comentario": "O art. 1º elenca como fundamentos a soberania, a cidadania, a dignidade da pessoa humana, os valores sociais do trabalho e da livre iniciativa e o pluralismo político. Erradicar a pobreza, garantir o desenvolvimento nacional e construir uma sociedade livre, justa e solidária são objetivos fundamentais (art. 3º); a prevalência dos direitos humanos é princípio das relações internacionais (art. 4º).",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Poderes constituintes e emendas à Constituição",
+      "enunciado": "A respeito do poder constituinte, assinale a opção correta.",
+      "alternativas": [
+        "O poder constituinte originário é condicionado a procedimento prévio fixado na Constituição que ele substitui.",
+        "O poder constituinte derivado reformador é ilimitado e pode suprimir cláusulas pétreas desde que por quórum qualificado.",
+        "O poder constituinte decorrente é exercido pelo Congresso Nacional para elaborar as leis orgânicas municipais.",
+        "O poder constituinte originário encontra limite nos direitos adquiridos, que a nova Constituição não pode atingir.",
+        "O poder constituinte originário é inicial, autônomo e juridicamente ilimitado, não se subordinando à ordem jurídica anterior."
+      ],
+      "gabarito": "E",
+      "comentario": "O poder constituinte originário é inicial (funda nova ordem), autônomo e incondicionado, sem limites jurídicos impostos pela ordem anterior. O derivado reformador, ao contrário, é limitado e condicionado pelo art. 60, e as cláusulas pétreas não podem ser abolidas. O poder decorrente cabe aos Estados para elaborar suas Constituições. A nova Constituição pode atingir direitos adquiridos, pois não se vincula ao ordenamento anterior.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Poderes constituintes e emendas à Constituição",
+      "enunciado": "Acerca do processo de reforma da Constituição Federal, assinale a opção correta.",
+      "alternativas": [
+        "A proposta de emenda é aprovada se obtiver, em um único turno de votação em cada Casa, três quintos dos votos dos respectivos membros.",
+        "A proposta de emenda pode ser apresentada por mais da metade das Assembleias Legislativas das unidades da Federação, manifestando-se cada uma pela maioria relativa de seus membros.",
+        "A emenda aprovada é promulgada pelo Presidente da República, após sanção.",
+        "A Constituição pode ser emendada durante a vigência de intervenção federal, desde que haja autorização do Supremo Tribunal Federal.",
+        "A matéria constante de proposta de emenda rejeitada pode ser objeto de nova proposta na mesma sessão legislativa, se houver iniciativa do Presidente da República."
+      ],
+      "gabarito": "B",
+      "comentario": "Art. 60, III, da CF: a proposta pode partir de mais da metade das Assembleias Legislativas, cada uma pela maioria relativa de seus membros. A votação exige dois turnos em cada Casa, com três quintos; a promulgação cabe às Mesas da Câmara e do Senado, sem sanção; é vedada emenda na vigência de intervenção federal, estado de defesa ou de sítio; e a matéria rejeitada não pode ser reapresentada na mesma sessão legislativa.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Aplicabilidade e eficácia das normas constitucionais",
+      "enunciado": "Quanto à aplicabilidade das normas constitucionais, uma norma de eficácia contida é aquela que",
+      "alternativas": [
+        "depende de lei posterior para produzir qualquer efeito jurídico.",
+        "não admite regulamentação infraconstitucional, por ser de eficácia plena.",
+        "tem natureza meramente programática e não vincula o legislador.",
+        "produz efeitos imediatos, mas pode ter seu alcance restringido por lei ou por outra norma constitucional.",
+        "só produz efeitos após decisão do Supremo Tribunal Federal em mandado de injunção."
+      ],
+      "gabarito": "D",
+      "comentario": "Normas de eficácia contida (ou prospectiva restringível) têm aplicabilidade imediata e integral, mas o legislador pode restringir seu alcance; é o caso do livre exercício profissional, atendidas as qualificações que a lei estabelecer. Depender de lei para produzir efeitos é característica das normas de eficácia limitada; as de eficácia plena não admitem restrição; e as programáticas, embora de eficácia limitada, vinculam o legislador e orientam a interpretação.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Direitos e garantias fundamentais",
+      "enunciado": "De acordo com a Constituição Federal, acerca do direito à liberdade e das garantias relativas à prisão, assinale a opção correta.",
+      "alternativas": [
+        "Ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente, salvo nos casos de transgressão militar ou crime propriamente militar.",
+        "A prisão de qualquer pessoa pode ser determinada por autoridade policial, desde que por escrito e fundamentada.",
+        "A prisão ilegal será imediatamente relaxada pela autoridade policial que a efetuou, dispensada a comunicação ao juiz.",
+        "O preso será informado de seus direitos, entre os quais o de permanecer calado, mas a assistência de advogado só é garantida na fase judicial.",
+        "A prisão em flagrante dispensa comunicação à família do preso, bastando a ciência da autoridade policial."
+      ],
+      "gabarito": "A",
+      "comentario": "Art. 5º, LXI, da CF: a prisão exige flagrante delito ou ordem escrita e fundamentada de autoridade judiciária competente (exceções: transgressão militar e crime propriamente militar). O relaxamento da prisão ilegal compete à autoridade judiciária (LXV). A assistência da família e de advogado é assegurada ao preso desde a prisão (LXIII), e a prisão e o local onde se encontre devem ser comunicados imediatamente ao juiz e à família (LXII).",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Direitos e garantias fundamentais",
+      "enunciado": "Segundo a Constituição Federal, a casa é asilo inviolável do indivíduo, e nela ninguém pode penetrar sem consentimento do morador, salvo",
+      "alternativas": [
+        "a qualquer hora do dia ou da noite, mediante mandado judicial.",
+        "durante o dia, mediante ordem do delegado de polícia ou do Ministério Público.",
+        "apenas durante o dia, em caso de flagrante delito, vedada a entrada em hipótese de desastre.",
+        "em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial.",
+        "durante a noite, em caso de flagrante delito, e durante o dia, por determinação de qualquer autoridade policial."
+      ],
+      "gabarito": "D",
+      "comentario": "Art. 5º, XI, da CF. As hipóteses de ingresso sem consentimento são: flagrante delito, desastre, prestação de socorro (a qualquer hora) e determinação judicial (somente durante o dia). Ordem de delegado ou do Ministério Público não substitui a determinação judicial, e mandado judicial não autoriza ingresso noturno.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Direitos e garantias fundamentais",
+      "enunciado": "São considerados pela Constituição Federal crimes inafiançáveis e insuscetíveis de graça ou anistia",
+      "alternativas": [
+        "o racismo e a ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado democrático.",
+        "a tortura, o tráfico ilícito de entorpecentes e drogas afins, o terrorismo e os definidos como crimes hediondos.",
+        "o roubo, a extorsão e o estelionato praticados com violência ou grave ameaça.",
+        "todos os crimes dolosos contra a vida, independentemente da forma.",
+        "a corrupção passiva, o peculato e a concussão."
+      ],
+      "gabarito": "B",
+      "comentario": "Art. 5º, XLIII, da CF: tortura, tráfico, terrorismo e crimes hediondos são inafiançáveis e insuscetíveis de graça ou anistia. O racismo e a ação de grupos armados contra a ordem constitucional são inafiançáveis e imprescritíveis (XLII e XLIV), mas a Constituição não os inclui na vedação de graça ou anistia. Roubo, estelionato, crimes contra a administração e homicídio simples não constam do inciso XLIII.",
+      "dificuldade": "dificil"
+    },
+    {
+      "topico": "Organização do Estado e repartição de competências",
+      "enunciado": "No que se refere à repartição de competências na Constituição Federal, assinale a opção correta.",
+      "alternativas": [
+        "Os Estados têm competência concorrente com a União para legislar livremente sobre direito penal.",
+        "Compete aos Municípios legislar privativamente sobre direito processual penal nos assuntos de interesse local.",
+        "A competência da União para legislar sobre direito processual é suplementar à dos Estados.",
+        "A lei estadual pode definir crimes e cominar penas desde que respeitados os princípios constitucionais.",
+        "Compete privativamente à União legislar sobre direito penal e processual, podendo lei complementar autorizar os Estados a legislar sobre questões específicas dessas matérias."
+      ],
+      "gabarito": "E",
+      "comentario": "Art. 22, I e parágrafo único, da CF: direito penal e processual são de competência legislativa privativa da União, e lei complementar pode autorizar os Estados a legislar sobre questões específicas. Estados e Municípios não definem crimes nem penas por iniciativa própria; a União não exerce competência suplementar em matéria que lhe é privativa.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Administração pública (art. 37 da CF)",
+      "enunciado": "De acordo com o art. 37 da Constituição Federal, o prazo de validade de concurso público será",
+      "alternativas": [
+        "de até quatro anos, prorrogável sucessivamente, a critério da Administração.",
+        "de até dois anos, prorrogável duas vezes, por igual período.",
+        "de até dois anos, prorrogável uma vez, por igual período.",
+        "de até um ano, vedada qualquer prorrogação.",
+        "de até cinco anos, prorrogável uma vez por prazo de até dois anos."
+      ],
+      "gabarito": "C",
+      "comentario": "Art. 37, III, da CF: o prazo de validade do concurso público será de até dois anos, prorrogável uma vez, por igual período. Não existe prorrogação sucessiva nem prazo fixo de quatro ou cinco anos; a prorrogação, por igual período, é uma única.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Funções essenciais à Justiça: Ministério Público, advocacia pública e defensoria",
+      "enunciado": "Nos termos da Constituição Federal, entre as funções institucionais do Ministério Público inclui-se",
+      "alternativas": [
+        "o exercício do controle externo da atividade policial, na forma de lei complementar.",
+        "a direção e a chefia da polícia civil nos Estados, por delegação do governador.",
+        "a representação judicial e a consultoria jurídica de entidades públicas.",
+        "a decretação da prisão preventiva de investigados em inquérito policial.",
+        "a promoção, concorrente com a polícia, de toda e qualquer ação penal de iniciativa privada."
+      ],
+      "gabarito": "A",
+      "comentario": "Art. 129, VII, da CF. É vedada ao Ministério Público a representação judicial e a consultoria jurídica de entidades públicas (função da advocacia pública). A direção da polícia civil cabe a delegado de carreira; a prisão preventiva é decretada por juiz; e a ação penal privada é de iniciativa do ofendido, não do MP.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Defesa do Estado e das instituições democráticas",
+      "enunciado": "Com relação ao estado de defesa, previsto na Constituição Federal, assinale a opção correta.",
+      "alternativas": [
+        "Depende de autorização prévia do Congresso Nacional por maioria absoluta, sob pena de nulidade do decreto.",
+        "Tem duração máxima de noventa dias, prorrogáveis por igual período.",
+        "É decretado pelo Congresso Nacional, a pedido do Presidente da República e dos governadores.",
+        "Abrange necessariamente todo o território nacional, sendo vedada sua decretação em áreas específicas.",
+        "Pode ser decretado pelo Presidente da República, ouvidos os Conselhos da República e de Defesa Nacional, para preservar ou prontamente restabelecer, em locais restritos e determinados, a ordem pública ou a paz social."
+      ],
+      "gabarito": "E",
+      "comentario": "Art. 136 da CF: decretado pelo Presidente da República, após oitiva (não vinculante) dos Conselhos da República e de Defesa Nacional, em locais restritos e determinados. O Congresso aprecia o decreto depois, em até 24 horas; a duração é de até 30 dias, prorrogável uma vez por igual período. A exigência de autorização prévia do Congresso é característica do estado de sítio.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Segurança pública (art. 144 da CF)",
+      "enunciado": "Em relação aos órgãos de segurança pública previstos no art. 144 da Constituição Federal, assinale a opção correta.",
+      "alternativas": [
+        "A Polícia Rodoviária Federal destina-se ao patrulhamento ostensivo das rodovias federais.",
+        "A polícia civil exerce, ao lado da polícia militar, o policiamento ostensivo nas rodovias estaduais.",
+        "A Polícia Federal exerce funções de polícia judiciária dos Estados, de forma concorrente com as polícias civis.",
+        "As polícias militares e os corpos de bombeiros militares subordinam-se ao Ministério da Defesa.",
+        "As polícias penais destinam-se à apuração de infrações penais praticadas nos estabelecimentos prisionais."
+      ],
+      "gabarito": "A",
+      "comentario": "Art. 144, §2º, da CF: a Polícia Rodoviária Federal destina-se ao patrulhamento ostensivo das rodovias federais. A polícia civil exerce polícia judiciária, não policiamento ostensivo; a Polícia Federal exerce, com exclusividade, a polícia judiciária da União; as polícias militares e os bombeiros militares são forças auxiliares e reserva do Exército, subordinados aos Governadores; e as polícias penais cuidam da segurança dos estabelecimentos penais, não da apuração de infrações.",
+      "dificuldade": "facil"
+    }
+  ]
+}

@@ -14,7 +14,7 @@ export async function criarEdital(db: Db, d: DadosEdital): Promise<number> {
     `INSERT INTO editais (orgao,sigla_orgao,banca,titulo,numero_edital,categoria,nivel,uf,vagas_total,salario_min,salario_max,
         taxa_min,taxa_max,inscricao_inicio,inscricao_fim,data_prova,data_prova_obs,url_edital,url_pdf,formato_questao,dados_extras)
      VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16,$17,$18,$19,COALESCE($20,'multipla_escolha_5'),$21)
-     ON CONFLICT (url_edital) DO UPDATE SET atualizado_em = now()
+     ON CONFLICT (url_edital) DO UPDATE SET atualizado_em = now(), formato_questao = EXCLUDED.formato_questao, dados_extras = EXCLUDED.dados_extras
      RETURNING id`,
     [d.orgao, d.sigla_orgao ?? null, d.banca, d.titulo, d.numero_edital ?? null, d.categoria ?? null, d.nivel ?? null,
      d.uf ?? null, d.vagas_total ?? null, d.salario_min ?? null, d.salario_max ?? null, d.taxa_min ?? null, d.taxa_max ?? null,

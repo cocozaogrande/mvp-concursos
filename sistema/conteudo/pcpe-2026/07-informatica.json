@@ -1,0 +1,204 @@
+{
+  "disciplina": "Informática",
+  "ordem": 7,
+  "cargos": [
+    "Agente de Polícia",
+    "Escrivão de Polícia"
+  ],
+  "topicos": [
+    {
+      "titulo": "Windows: área de trabalho, Explorador de Arquivos e atalhos",
+      "resumo": "### Sistema operacional Windows (10 e 11)\n\n**Conceitos:** o **sistema operacional** gerencia o hardware (processador, memória, disco, periféricos) e fornece a interface para o usuário e os programas. O Windows organiza informações em **arquivos** e **pastas**, em **unidades** (C:, D:...).\n\n**Área de trabalho e barra de tarefas:** ícones, atalhos, botão **Iniciar**, pesquisa, visão de tarefas e área de notificação.\n\n**Explorador de Arquivos:** copiar, recortar, colar, renomear (F2), propriedades (Alt+Enter), seleção de vários itens (Ctrl para itens alternados, Shift para intervalo).\n\n**Lixeira:** guarda temporariamente os arquivos excluídos de **unidades locais**; arquivos excluídos com **Shift+Delete**, de **pen drives** e de **unidades de rede** **não** vão para a Lixeira (exclusão permanente).\n\n**Atalhos importantes:**\n- **Win+D:** mostra ou oculta a área de trabalho.\n- **Win+E:** abre o Explorador de Arquivos.\n- **Win+L:** bloqueia a sessão.\n- **Alt+Tab:** alterna entre janelas abertas.\n- **Ctrl+Shift+Esc:** abre o Gerenciador de Tarefas.\n- **Ctrl+C / Ctrl+X / Ctrl+V:** copiar, recortar, colar. **Ctrl+Z:** desfazer. **Ctrl+A:** selecionar tudo no Explorador de Arquivos (em editores de texto, confira o atalho do programa).\n- **Win+Print Screen:** captura de tela salva na pasta Imagens.\n\n**Extensões comuns:** .docx (Word), .xlsx (Excel), .pptx (PowerPoint), .pdf, .txt, .zip, .exe.\n\n**Segurança:** **Windows Defender** (Segurança do Windows), **Firewall**, **Controle de Conta de Usuário (UAC)**, **Windows Update**.\n\n> **Atenção da banca:** distinguir **recortar** (move) de **copiar** (duplica); e saber que arrastar entre unidades diferentes **copia**, enquanto na mesma unidade **move**.\n\n> **Memorize:** Win+D = área de trabalho; Win+L = bloquear; Shift+Delete = exclusão permanente."
+    },
+    {
+      "titulo": "Microsoft 365: Word e PowerPoint",
+      "resumo": "### Microsoft Word\n\n**Guias principais:** Arquivo, Página Inicial (formatação de fonte e parágrafo), Inserir (tabelas, imagens, cabeçalho e rodapé), Design, Layout (margens, orientação, quebras), Referências (sumário, notas de rodapé, legendas), Correspondências (**Mala Direta**), Revisão (ortografia e gramática, **Controlar Alterações**, comentários) e Exibição.\n\n**Recursos relevantes:** **estilos** (Título 1, 2, 3) alimentam o **sumário automático**; **quebra de seção** permite formatação diferente em partes do documento (orientação, colunas, numeração); **Localizar e Substituir**; **colunas**; **tabelas** (mesclar células, bordas, ordenar); **Controlar Alterações** registra edições de cada usuário e permite **aceitar ou rejeitar**; **comentários**; **proteção de documento**.\n\n**Formatos:** .docx (padrão), .doc (antigo), .dotx (modelo), .pdf (exportação), .odt.\n\n### Microsoft PowerPoint\n\n**Slides** compõem a apresentação; **modos de exibição**: Normal, Classificação de Slides, Anotações, Leitura e **Apresentação de Slides** (F5 inicia do começo; Shift+F5, do slide atual).\n\n**Transições** são efeitos aplicados à **passagem de um slide para outro**; **animações** são efeitos aplicados a **objetos dentro do slide** (texto, imagens, formas), com entrada, ênfase, saída e trajetória.\n\n**Slide mestre:** define o layout e a formatação padrão de todos os slides; **temas** definem cores, fontes e efeitos.\n\n**Formatos:** .pptx (apresentação), .ppsx (apresentação em tela cheia), .potx (modelo).\n\n> **Atenção da banca:** confunde-se com frequência **transição** (entre slides) com **animação** (dentro do slide).\n\n> **Memorize:** estilo de título = sumário automático; transição = entre slides; animação = nos objetos."
+    },
+    {
+      "titulo": "Microsoft 365: Excel",
+      "resumo": "### Microsoft Excel\n\n**Estrutura:** pasta de trabalho (arquivo .xlsx) com **planilhas** (abas), compostas por **células** referenciadas por coluna e linha (**A1**). **Intervalo:** **A1:A4** (de A1 até A4).\n\n**Fórmulas:** iniciam com **=**. Operadores: **+ - * / ^**; comparação **= > < >= <= <>**; concatenação **&**. **Ordem de precedência:** parênteses, potência, multiplicação e divisão, soma e subtração.\n\n**Funções frequentes:** **SOMA, MÉDIA, MÁXIMO, MÍNIMO, CONT.NÚM** (conta números), **CONT.VALORES** (conta células não vazias), **SE, SOMASE, CONT.SE, PROCV/PROCX, ARRED**.\n\n**Referências:**\n- **Relativa (A1):** ajusta-se ao copiar a fórmula.\n- **Absoluta ($A$1):** não se altera ao copiar.\n- **Mista (A$1 ou $A1):** fixa a linha ou a coluna.\n\nAo copiar uma fórmula, as referências **relativas** acompanham o deslocamento; as fixadas por **$** permanecem.\n\n**Mensagens de erro:** **#DIV/0!** (divisão por zero), **#VALOR!** (tipo errado), **#NOME?** (nome de função ou intervalo inexistente), **#REF!** (referência inválida), **#N/D** (valor não disponível).\n\n**Outros recursos:** formatação condicional, ordenação e filtro, **tabela dinâmica** (resumo de dados), gráficos, validação de dados.\n\n> **Atenção da banca:** em questões de **cópia de fórmula**, desloque apenas a parte **sem $**.\n\n> **Memorize:** A1 relativa; $A$1 absoluta; A$1 e $A1 mistas."
+    },
+    {
+      "titulo": "Redes de computadores, Internet e correio eletrônico",
+      "resumo": "### Redes e Internet\n\n**Tipos de rede por alcance:** **LAN** (local), **MAN** (metropolitana), **WAN** (longa distância, a Internet é a maior); **PAN** (pessoal). **Intranet** é a rede interna de uma organização que usa as tecnologias da Internet; **Extranet** é a intranet aberta a parceiros externos; **VPN** cria um túnel seguro (criptografado) sobre rede pública.\n\n**Endereçamento:** **IP** identifica o dispositivo na rede (IPv4: 32 bits, como 192.168.0.1; IPv6: 128 bits). **DNS** traduz **nomes de domínio** em endereços IP. **DHCP** atribui IPs automaticamente. **URL** (por exemplo, https://www.exemplo.gov.br/pagina).\n\n**Protocolos da Web:** **HTTP** (porta 80) e **HTTPS** (porta 443, com criptografia **TLS/SSL**); **FTP** transfere arquivos; **SSH** acessa remotamente de forma segura.\n\n**Correio eletrônico:** **SMTP** **envia** mensagens (servidor a servidor e do cliente ao servidor); **POP3** **baixa** as mensagens para o computador (em geral, removendo-as do servidor); **IMAP** **acessa e sincroniza** as mensagens mantidas no servidor, em vários dispositivos. Campos: **Para, Cc** (cópia visível), **Cco** (cópia oculta). **Webmail:** acesso pelo navegador.\n\n**Navegadores** (Chrome, Edge, Firefox): **cookies** armazenam dados de navegação; **cache** guarda cópias de páginas; **navegação anônima** não grava histórico local, mas **não** oculta a navegação do provedor ou do site. **Buscadores:** operadores como aspas (frase exata) e **site:**.\n\n> **Atenção da banca:** **HTTPS** garante comunicação criptografada, **não** garante que o site seja confiável.\n\n> **Memorize:** SMTP envia; POP3 baixa; IMAP sincroniza; DNS = nome → IP."
+    },
+    {
+      "titulo": "Segurança da informação",
+      "resumo": "### Segurança da informação\n\n**Princípios (CIDA):** **Confidencialidade** (acesso só a autorizados), **Integridade** (informação não alterada indevidamente), **Disponibilidade** (acesso quando necessário) e **Autenticidade**; somam-se o **não repúdio** (irretratabilidade).\n\n**Malwares:** **vírus** (anexa-se a arquivos e precisa de hospedeiro), **worm** (propaga-se sozinho pela rede), **trojan/cavalo de troia** (disfarçado de programa legítimo), **spyware** (monitora), **keylogger** (registra teclas), **ransomware** (**cifra os arquivos e exige resgate**), **botnet** (rede de computadores controlados), **rootkit** (oculta presença), **adware** (propaganda).\n\n**Ataques e golpes:** **phishing** (mensagem falsa para obter dados), **pharming** (redireciona para site falso via DNS), **engenharia social**, **DoS/DDoS** (sobrecarga de serviço por muitas origens, comprometendo a **disponibilidade**), **força bruta**, **man-in-the-middle**, **SQL injection**.\n\n**Criptografia:** **simétrica** (mesma chave para cifrar e decifrar; rápida); **assimétrica** (par de chaves: pública e privada); **hash** (resumo de tamanho fixo, unidirecional, usado para verificar **integridade**).\n\n**Assinatura digital:** o remetente cifra o **hash** da mensagem com sua **chave privada**; garante **autenticidade, integridade e não repúdio** (não garante, por si só, sigilo). **Certificado digital:** documento eletrônico que vincula a chave pública a uma pessoa ou organização, emitido por uma **Autoridade Certificadora (AC)** na **ICP-Brasil**.\n\n**Proteções:** **antivírus**, **firewall** (filtra tráfego), **atualizações**, **senhas fortes** e **autenticação em dois fatores (2FA)**, **política de privilégio mínimo**.\n\n> **Atenção da banca:** **assinatura digital ≠ criptografia da mensagem inteira**: ela prova origem e integridade.\n\n> **Memorize:** ransomware = sequestro de dados; DDoS = ataque à disponibilidade; assinatura digital = chave privada do remetente."
+    },
+    {
+      "titulo": "Backup e armazenamento em nuvem",
+      "resumo": "### Backup (cópia de segurança)\n\n**Finalidade:** possibilitar a recuperação de dados após falha, erro, ataque (como ransomware) ou desastre.\n\n**Tipos:**\n- **Completo (full):** copia **todos** os arquivos selecionados; é o mais lento e ocupa mais espaço, mas a restauração é simples.\n- **Incremental:** copia apenas os arquivos **criados ou alterados desde o último backup de qualquer tipo** (completo ou incremental); é o mais rápido. A restauração exige o **completo + todos os incrementais**.\n- **Diferencial:** copia os arquivos alterados **desde o último backup completo**; cresce a cada execução; a restauração exige o **último completo + o último diferencial**.\n\nOs backups completo e incremental normalmente **desmarcam o atributo de arquivamento**; o diferencial **não** o desmarca.\n\n**Regra 3-2-1:** manter **3 cópias** dos dados, em **2 tipos de mídia** diferentes, com **1 cópia fora do local** (offsite).\n\n### Armazenamento em nuvem\n\n**Computação em nuvem:** acesso a recursos (armazenamento, processamento) pela Internet, sob demanda, com características de **elasticidade** e **serviço medido**. Modelos de serviço: **IaaS** (infraestrutura), **PaaS** (plataforma), **SaaS** (software, como o Microsoft 365 e o Google Drive). Modelos de implantação: **pública, privada, híbrida, comunitária**.\n\n**Sincronização não é backup:** serviços como OneDrive, Google Drive e Dropbox **replicam** alterações (inclusive exclusões e arquivos cifrados por ransomware); o **versionamento** ajuda, mas não substitui uma política de backup.\n\n> **Nota editorial:** o edital informa que o programa de Informática do Escrivão tem **ajuste no item de backup/armazenamento em nuvem** em relação ao do Agente. Confira a redação exata do item no edital antes de fechar o conteúdo.\n\n> **Atenção da banca:** diferencial usa **completo + último diferencial**; incremental usa **completo + todos os incrementais**.\n\n> **Memorize:** 3-2-1; sincronização na nuvem ≠ backup."
+    }
+  ],
+  "questoes": [
+    {
+      "topico": "Windows: área de trabalho, Explorador de Arquivos e atalhos",
+      "enunciado": "No sistema operacional Windows, a combinação de teclas Win+L tem por finalidade",
+      "alternativas": [
+        "mostrar ou ocultar a área de trabalho.",
+        "abrir o Explorador de Arquivos.",
+        "bloquear a sessão do usuário.",
+        "abrir o Gerenciador de Tarefas.",
+        "alternar entre as janelas abertas."
+      ],
+      "gabarito": "C",
+      "comentario": "Win+L bloqueia a sessão do usuário, exigindo a senha para voltar. Win+D mostra a área de trabalho, Win+E abre o Explorador de Arquivos, Ctrl+Shift+Esc abre o Gerenciador de Tarefas e Alt+Tab alterna entre janelas.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Windows: área de trabalho, Explorador de Arquivos e atalhos",
+      "enunciado": "No Explorador de Arquivos do Windows, ao se selecionar um arquivo de uma unidade local e pressionar Shift+Delete (com a confirmação do sistema), o arquivo será",
+      "alternativas": [
+        "enviado para a Lixeira, de onde poderá ser restaurado.",
+        "movido para a pasta Documentos.",
+        "copiado para a área de transferência.",
+        "ocultado, permanecendo no disco com o atributo de oculto.",
+        "excluído permanentemente, sem passar pela Lixeira."
+      ],
+      "gabarito": "E",
+      "comentario": "A combinação Shift+Delete exclui o item de forma definitiva, sem enviá-lo à Lixeira, após confirmação. Apenas a tecla Delete, em unidades locais, envia o arquivo à Lixeira.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Microsoft 365: Word e PowerPoint",
+      "enunciado": "No Microsoft Word, o recurso Controlar Alterações, disponível na guia Revisão, permite",
+      "alternativas": [
+        "criar automaticamente o sumário do documento a partir dos estilos de título.",
+        "registrar as edições feitas por cada usuário no documento, possibilitando aceitá-las ou rejeitá-las.",
+        "mesclar dados de uma planilha para gerar cartas personalizadas.",
+        "converter o documento para o formato PDF protegido por senha.",
+        "inserir quebras de seção para alterar a orientação da página."
+      ],
+      "gabarito": "B",
+      "comentario": "Controlar Alterações registra inserções, exclusões e formatações feitas por cada revisor, que podem ser aceitas ou rejeitadas. O sumário vem da guia Referências, a mala direta da guia Correspondências e as quebras de seção da guia Layout.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Microsoft 365: Word e PowerPoint",
+      "enunciado": "No Microsoft PowerPoint, os efeitos aplicados à passagem de um slide para outro durante a apresentação são denominados",
+      "alternativas": [
+        "animações.",
+        "slides mestres.",
+        "temas.",
+        "transições.",
+        "modos de exibição."
+      ],
+      "gabarito": "D",
+      "comentario": "Transições são efeitos de passagem entre slides. Animações são aplicadas aos objetos dentro de um slide. O slide mestre define o layout padrão, o tema define cores e fontes, e os modos de exibição determinam a forma de visualizar a apresentação.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Microsoft 365: Excel",
+      "enunciado": "Em uma planilha do Microsoft Excel, as células A1, A2, A3 e A4 contêm, respectivamente, os valores 10, 20, 30 e 40. Se a fórmula =MÉDIA(A1:A4)+MÁXIMO(A1:A2)*2 for digitada na célula B1, o resultado exibido será",
+      "alternativas": [
+        "65",
+        "45",
+        "85",
+        "55",
+        "100"
+      ],
+      "gabarito": "A",
+      "comentario": "A média de 10, 20, 30 e 40 é 25. O máximo entre A1 e A2 é 20, e 20 multiplicado por 2 é 40 (a multiplicação é feita antes da soma). Assim, 25 + 40 = 65.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Microsoft 365: Excel",
+      "enunciado": "No Microsoft Excel, a fórmula =B$2*$C3 foi digitada na célula D4 e, em seguida, copiada para a célula E5. Nesse caso, a fórmula resultante na célula E5 será",
+      "alternativas": [
+        "=C$3*$D4",
+        "=B$2*$C3",
+        "=C$2*$D4",
+        "=C$2*$C4",
+        "=B$3*$C4"
+      ],
+      "gabarito": "D",
+      "comentario": "Ao copiar de D4 para E5, o deslocamento é de uma coluna e uma linha. Em B$2, a coluna é relativa (B passa a C) e a linha é fixa (permanece 2). Em $C3, a coluna é fixa (permanece C) e a linha é relativa (3 passa a 4). Resultado: =C$2*$C4.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Redes de computadores, Internet e correio eletrônico",
+      "enunciado": "No correio eletrônico, o protocolo cuja função é permitir o acesso e a sincronização das mensagens mantidas no servidor, por vários dispositivos, é o",
+      "alternativas": [
+        "SMTP.",
+        "IMAP.",
+        "FTP.",
+        "DHCP.",
+        "SSH."
+      ],
+      "gabarito": "B",
+      "comentario": "O IMAP mantém as mensagens no servidor e as sincroniza entre os dispositivos do usuário. O SMTP é usado para envio de mensagens, o FTP para transferência de arquivos, o DHCP para atribuição automática de endereços IP e o SSH para acesso remoto seguro.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Redes de computadores, Internet e correio eletrônico",
+      "enunciado": "Na Internet, o serviço responsável por traduzir nomes de domínio, como www.exemplo.gov.br, em endereços IP é o",
+      "alternativas": [
+        "DHCP.",
+        "HTTPS.",
+        "VPN.",
+        "SMTP.",
+        "DNS."
+      ],
+      "gabarito": "E",
+      "comentario": "O DNS (Sistema de Nomes de Domínio) associa nomes de domínio aos endereços IP correspondentes. O DHCP atribui endereços IP automaticamente, o HTTPS é o protocolo seguro de acesso à Web, a VPN cria túnel seguro e o SMTP envia mensagens de e-mail.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Segurança da informação",
+      "enunciado": "O tipo de código malicioso que cifra os arquivos do usuário, tornando-os inacessíveis, e exige pagamento para fornecer a chave de recuperação é denominado",
+      "alternativas": [
+        "spyware.",
+        "adware.",
+        "ransomware.",
+        "keylogger.",
+        "worm."
+      ],
+      "gabarito": "C",
+      "comentario": "O ransomware sequestra os dados por meio de criptografia e cobra resgate. O spyware coleta informações, o adware exibe propaganda, o keylogger registra teclas digitadas e o worm se propaga sozinho pela rede.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Segurança da informação",
+      "enunciado": "Acerca da assinatura digital, assinale a opção correta.",
+      "alternativas": [
+        "Ela é gerada com a chave privada do signatário e permite verificar a autenticidade e a integridade do documento, além de assegurar o não repúdio.",
+        "Ela é gerada com a chave pública do signatário e garante o sigilo do conteúdo do documento.",
+        "Ela dispensa o uso de certificado digital para comprovar a identidade do signatário.",
+        "Ela utiliza criptografia simétrica, com a mesma chave para o remetente e o destinatário.",
+        "Ela garante apenas a disponibilidade do documento."
+      ],
+      "gabarito": "A",
+      "comentario": "A assinatura digital é produzida com a chave privada do remetente sobre o hash do documento, e verificada com a chave pública. Assim, assegura autenticidade, integridade e não repúdio, mas não garante sigilo por si só. A vinculação da chave pública a uma identidade é feita por certificado digital.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Backup e armazenamento em nuvem",
+      "enunciado": "Uma organização realiza backup completo todo domingo e backup diferencial de segunda a quinta. Para restaurar os dados do final de quinta-feira, serão necessários",
+      "alternativas": [
+        "apenas o backup diferencial de quinta-feira.",
+        "o backup completo de domingo e todos os diferenciais, de segunda a quinta.",
+        "apenas o backup completo de domingo.",
+        "os diferenciais de segunda a quinta, sem o backup completo.",
+        "o backup completo de domingo e o diferencial de quinta-feira."
+      ],
+      "gabarito": "E",
+      "comentario": "O backup diferencial copia tudo o que mudou desde o último backup completo, de modo que o diferencial de quinta já contém as alterações de segunda a quinta. A restauração usa o completo de domingo e o último diferencial. Se o esquema fosse incremental, seriam necessários o completo e todos os incrementais até quinta-feira.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Backup e armazenamento em nuvem",
+      "enunciado": "Acerca de backup e armazenamento em nuvem, assinale a opção correta.",
+      "alternativas": [
+        "A regra 3-2-1 recomenda manter três cópias dos dados, em dois tipos de mídia, com uma cópia armazenada fora do local.",
+        "A sincronização automática de arquivos com um serviço em nuvem substitui a necessidade de uma política de backup.",
+        "O backup incremental copia todos os arquivos a cada execução, sendo o mais lento dos três tipos.",
+        "Em um modelo SaaS, o usuário gerencia a infraestrutura de servidores e o sistema operacional.",
+        "A nuvem pública é de uso exclusivo de uma única organização."
+      ],
+      "gabarito": "A",
+      "comentario": "A regra 3-2-1 prevê três cópias, dois tipos de mídia e uma cópia fora do local. A sincronização replica alterações, inclusive exclusões e arquivos cifrados por ransomware, e por isso não substitui o backup. O incremental copia apenas o que mudou desde o último backup. No SaaS o provedor gerencia a infraestrutura, e a nuvem pública atende vários clientes.",
+      "dificuldade": "media"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "disciplina": "Contabilidade Geral (exclusivo Agente)",
+  "ordem": 9,
+  "cargos": [
+    "Agente de Polícia"
+  ],
+  "topicos": [
+    {
+      "titulo": "Patrimônio: bens, direitos, obrigações e patrimônio líquido",
+      "resumo": "### Patrimônio\n\n**Patrimônio** é o conjunto de **bens, direitos e obrigações** de uma entidade, avaliável em moeda.\n\n- **Bens:** coisas úteis e com valor (dinheiro, estoques, veículos, imóveis, móveis).\n- **Direitos:** valores a receber de terceiros (duplicatas a receber, clientes, adiantamentos).\n- **Obrigações:** dívidas com terceiros (fornecedores, salários a pagar, empréstimos, impostos a pagar).\n\n**Equação fundamental do patrimônio:**\n\n**Ativo = Passivo + Patrimônio Líquido (PL)**\n\n- **Ativo:** recursos controlados pela entidade (bens e direitos) dos quais se espera benefício econômico futuro.\n- **Passivo (exigível):** obrigações presentes decorrentes de eventos passados.\n- **Patrimônio Líquido:** parcela residual do ativo após deduzir todos os passivos (**PL = Ativo − Passivo**).\n\n**Situações líquidas patrimoniais:**\n- **Situação líquida positiva (superavitária):** Ativo > Passivo exigível → PL positivo.\n- **Situação líquida nula:** Ativo = Passivo → PL = 0.\n- **Situação líquida negativa (passivo a descoberto):** Ativo < Passivo → PL negativo.\n\n**Contas patrimoniais** (de balanço) e **contas de resultado** (receitas e despesas).\n\n> **Atenção da banca:** a banca costuma dar valores e pedir o **PL** ou testar a identificação de **bens, direitos e obrigações**.\n\n> **Memorize:** A = P + PL; PL = A − P."
+    },
+    {
+      "titulo": "Fatos contábeis e variações patrimoniais",
+      "resumo": "### Fatos contábeis\n\n**Fatos contábeis** são os acontecimentos que provocam **variação no patrimônio** e são registrados pela contabilidade.\n\n**Classificação:**\n- **Fatos permutativos:** trocam elementos do patrimônio **sem alterar o PL** (ex.: compra de mercadoria à vista, recebimento de duplicata, pagamento de fornecedor).\n- **Fatos modificativos:** **alteram o PL**. **Aumentativos** (ex.: receitas, venda com lucro) e **diminutivos** (ex.: despesas, perdas).\n- **Fatos mistos:** têm parte permutativa e parte modificativa (ex.: pagamento de uma dívida de R$ 1.000 com juros de R$ 100: a baixa da dívida é permutativa e os juros são modificativo diminutivo).\n\n**Regimes:**\n- **Regime de competência:** receitas e despesas são reconhecidas **no período a que se referem**, independentemente de recebimento ou pagamento.\n- **Regime de caixa:** reconhece pelo efetivo recebimento ou pagamento.\n\n**Princípios e convenções:** **entidade, continuidade, oportunidade, registro pelo valor original, competência e prudência** (hoje tratadas como diretrizes do pronunciamento conceitual).\n\n> **Atenção da banca:** o fato é **permutativo** quando o **PL não muda**; é **modificativo** quando o **PL aumenta ou diminui**.\n\n> **Memorize:** compra à vista e pagamento de dívida pelo valor = permutativos; receita e despesa = modificativos."
+    },
+    {
+      "titulo": "Escrituração contábil: método das partidas dobradas, débito e crédito",
+      "resumo": "### Escrituração\n\n**Escrituração** é o registro ordenado dos fatos contábeis nos livros, em ordem cronológica, com clareza e na moeda nacional. Livros: **Diário** (obrigatório; registra cronologicamente) e **Razão** (agrupa por conta).\n\n**Método das partidas dobradas:** para cada fato há, no mínimo, **um débito e um crédito**, de **valores iguais** (**∑ débitos = ∑ créditos**).\n\n**Natureza das contas:**\n- **Ativo:** aumenta por **débito**, diminui por **crédito** (saldo devedor).\n- **Passivo e PL:** aumentam por **crédito**, diminuem por **débito** (saldo credor).\n- **Despesas:** aumentam por **débito** (saldo devedor).\n- **Receitas:** aumentam por **crédito** (saldo credor).\n\n**Exemplo (compra de mercadorias a prazo, R$ 1.000):** D — Estoques (ativo) 1.000; C — Fornecedores (passivo) 1.000.\n\n**Elementos do lançamento:** data, conta devedora, conta credora, valor e histórico. **Fórmulas de lançamento:** simples (um débito e um crédito) e composta (mais de duas contas).\n\n**Plano de contas:** relação de contas com código e nome; **contas redutoras** têm natureza contrária à da conta que reduzem (ex.: **depreciação acumulada** reduz o imobilizado; é conta do ativo com saldo **credor**).\n\n> **Atenção da banca:** **débito** não é sinônimo de aumento nem **crédito** de redução; depende da **natureza da conta**.\n\n> **Memorize:** ativo e despesa = devedoras; passivo, PL e receita = credoras."
+    },
+    {
+      "titulo": "Balancete de verificação",
+      "resumo": "### Balancete de verificação\n\n**Balancete** é a relação de **todas as contas** (do Razão) com seus **saldos** (e movimentos) em determinada data, para verificar a **igualdade entre os totais de débitos e créditos**.\n\n**Estrutura:** conta, **saldo devedor**, **saldo credor**. **Total dos saldos devedores = total dos saldos credores** (se há igualdade, o balancete está formalmente correto).\n\n**Limitação:** a igualdade **não garante** ausência de erros. Há erros que **não alteram** a igualdade: lançamento **omitido** (débito e crédito juntos), lançamento a **valor errado nos dois lados**, lançamento em **conta errada** com a mesma natureza e **lançamento duplicado**. Alteram a igualdade: lançamento de apenas um lado (débito sem crédito) ou valores diferentes em cada lado.\n\n**Uso:** o balancete serve de base para a **apuração do resultado** e a elaboração das **demonstrações contábeis**.\n\n**Contas de resultado** são **encerradas** no fim do exercício, transferindo-se o saldo para a conta **Apuração do Resultado do Exercício (ARE)** e, depois, para **Lucros ou Prejuízos Acumulados** no PL. Contas patrimoniais **não** são encerradas.\n\n> **Atenção da banca:** balancete **equilibrado** não é sinônimo de contabilidade **correta**.\n\n> **Memorize:** ∑ saldos devedores = ∑ saldos credores; contas de resultado são encerradas, as patrimoniais não."
+    },
+    {
+      "titulo": "Balanço patrimonial",
+      "resumo": "### Balanço patrimonial (BP)\n\nDemonstração contábil que evidencia, em determinada data, a **posição patrimonial e financeira** da entidade (**ATIVO = PASSIVO + PL**).\n\n**Estrutura (Lei 6.404/1976, art. 178):**\n\n**ATIVO** (por ordem decrescente de **liquidez**):\n- **Circulante:** disponibilidades (caixa, bancos), **clientes**, estoques, despesas antecipadas (realizáveis até o fim do exercício seguinte ou no ciclo operacional).\n- **Não circulante:** realizável a longo prazo, investimentos, **imobilizado**, intangível.\n\n**PASSIVO** (por ordem decrescente de **exigibilidade**):\n- **Circulante:** obrigações com vencimento até o fim do exercício seguinte (fornecedores, salários a pagar, tributos a recolher).\n- **Não circulante:** exigível a longo prazo.\n\n**PATRIMÔNIO LÍQUIDO:** capital social, reservas de capital, reservas de lucros, ajustes de avaliação patrimonial, ações em tesouraria (dedução), **prejuízos acumulados** (dedução).\n\n**Capital circulante líquido (CCL)** = Ativo Circulante − Passivo Circulante.\n**Índices de liquidez:** **corrente** = AC / PC; **seca** = (AC − Estoques) / PC; **imediata** = Disponível / PC; **geral** = (AC + RLP) / (PC + ELP).\n\n**Notas explicativas** complementam as demonstrações.\n\n> **Atenção da banca:** o ativo se ordena por **liquidez**; o passivo, por **exigibilidade**.\n\n> **Memorize:** liquidez corrente = AC/PC; seca desconta estoques."
+    },
+    {
+      "titulo": "Demonstração do Resultado do Exercício (DRE)",
+      "resumo": "### DRE (Lei 6.404/1976, art. 187)\n\nDemonstração vertical das **receitas, custos e despesas** do período, com apuração do **lucro ou prejuízo líquido**.\n\n**Estrutura simplificada:**\n\n1. **Receita Bruta de Vendas**\n2. (−) **Deduções** (devoluções, abatimentos, impostos sobre vendas)\n3. = **Receita Líquida**\n4. (−) **Custo das Mercadorias Vendidas (CMV) / Custo dos Produtos Vendidos (CPV) / Custo dos Serviços Prestados (CSP)**\n5. = **Lucro Bruto**\n6. (−) **Despesas operacionais** (vendas, administrativas, financeiras) (+) outras receitas operacionais\n7. = **Lucro Operacional (antes do IR e da CSLL)**\n8. (−) **Provisão para IR e CSLL**\n9. = **Lucro Líquido do exercício**\n\n**CMV (comércio):** CMV = Estoque Inicial + Compras Líquidas − Estoque Final.\n\n**Regime de competência:** as receitas e despesas entram na DRE no período em que ocorrem, independentemente do caixa.\n\n**Depreciação** é despesa/custo (**não** reduz diretamente o caixa); **provisões** reconhecem obrigações incertas.\n\n> **Atenção da banca:** **Lucro Bruto = Receita Líquida − CMV**, e **não** receita bruta menos custo.\n\n> **Memorize:** Receita Bruta − Deduções = Receita Líquida; Receita Líquida − CMV = Lucro Bruto."
+    },
+    {
+      "titulo": "Normas Brasileiras de Contabilidade (NBC) e estrutura conceitual",
+      "resumo": "### Normas Brasileiras de Contabilidade\n\nAs **NBC** são editadas pelo **Conselho Federal de Contabilidade (CFC)**, que também regula a profissão contábil. O **Comitê de Pronunciamentos Contábeis (CPC)** emite pronunciamentos técnicos, convergentes às **normas internacionais (IFRS)**, normalmente adotados pelo CFC como NBC TG.\n\n**Estrutura conceitual (NBC TG Estrutura Conceitual):**\n- **Objetivo:** fornecer informações úteis a investidores, credores e outros usuários.\n- **Características qualitativas fundamentais:** **relevância** e **representação fidedigna**.\n- **De melhoria:** **comparabilidade, verificabilidade, tempestividade e compreensibilidade**.\n\n**Elementos das demonstrações:** **ativo, passivo, patrimônio líquido, receitas e despesas**.\n- **Receitas:** aumentos nos benefícios econômicos durante o período, que resultam em **aumento do PL** (exceto contribuições dos proprietários).\n- **Despesas:** diminuições nos benefícios econômicos que resultam em **redução do PL** (exceto distribuições aos proprietários).\n\n**Conjunto completo de demonstrações contábeis (NBC TG 26):** **Balanço Patrimonial**, **DRE**, **Demonstração do Resultado Abrangente**, **Demonstração das Mutações do Patrimônio Líquido (DMPL)**, **Demonstração dos Fluxos de Caixa (DFC)**, **Demonstração do Valor Adicionado (DVA)** (quando exigida, para companhias abertas) e **Notas Explicativas**.\n\n**Pressuposto subjacente:** continuidade (a entidade segue em operação). O **regime de competência** rege o reconhecimento de receitas e despesas.\n\n> **Atenção da banca:** relevância e **representação fidedigna** são as características **fundamentais**; as demais são de **melhoria**.\n\n> **Memorize:** NBC = CFC; CPC emite pronunciamentos; fundamentais = relevância e representação fidedigna."
+    }
+  ],
+  "questoes": [
+    {
+      "topico": "Patrimônio: bens, direitos, obrigações e patrimônio líquido",
+      "enunciado": "Uma entidade possui os seguintes elementos patrimoniais: caixa R$ 5.000; estoques R$ 15.000; duplicatas a receber R$ 10.000; veículos R$ 30.000; fornecedores a pagar R$ 12.000; empréstimos bancários R$ 18.000. O valor do patrimônio líquido dessa entidade é igual a",
+      "alternativas": [
+        "R$ 60.000.",
+        "R$ 42.000.",
+        "R$ 30.000.",
+        "R$ 90.000.",
+        "R$ 48.000."
+      ],
+      "gabarito": "C",
+      "comentario": "O ativo soma 5.000 + 15.000 + 10.000 + 30.000 = 60.000. O passivo exigível soma 12.000 + 18.000 = 30.000. O patrimônio líquido é a diferença entre o ativo e o passivo: 60.000 − 30.000 = 30.000.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Fatos contábeis e variações patrimoniais",
+      "enunciado": "Entre os fatos a seguir, aquele que se classifica como permutativo, por não alterar o valor do patrimônio líquido, é",
+      "alternativas": [
+        "o pagamento de salários do mês, referentes a serviços prestados.",
+        "o recebimento de receita de aluguel.",
+        "a apropriação da depreciação do período.",
+        "o reconhecimento de uma perda por roubo de mercadorias.",
+        "a compra de mercadorias à vista, pelo valor de custo."
+      ],
+      "gabarito": "E",
+      "comentario": "A compra de mercadorias à vista troca um ativo (caixa) por outro (estoque), sem afetar o patrimônio líquido, o que a torna um fato permutativo. As demais situações reconhecem despesa, receita ou perda, e, por isso, são fatos modificativos.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Escrituração contábil: método das partidas dobradas, débito e crédito",
+      "enunciado": "Pelo método das partidas dobradas, na compra de mercadorias a prazo, pelo valor de R$ 1.000,00, o lançamento correto é",
+      "alternativas": [
+        "débito em Fornecedores e crédito em Estoques.",
+        "débito em Estoques e crédito em Fornecedores.",
+        "débito em Caixa e crédito em Estoques.",
+        "débito em Estoques e crédito em Caixa.",
+        "débito em Despesas e crédito em Fornecedores."
+      ],
+      "gabarito": "B",
+      "comentario": "A compra de mercadorias aumenta o ativo Estoques (conta de natureza devedora, que aumenta a débito) e gera a obrigação com Fornecedores (passivo, de natureza credora, que aumenta a crédito). Assim, debita-se Estoques e credita-se Fornecedores.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Escrituração contábil: método das partidas dobradas, débito e crédito",
+      "enunciado": "Acerca da natureza dos saldos das contas contábeis, assinale a opção correta.",
+      "alternativas": [
+        "As contas de receitas têm saldo devedor.",
+        "As contas de despesas têm saldo credor.",
+        "As contas do passivo têm saldo devedor.",
+        "A conta Depreciação Acumulada, redutora do ativo imobilizado, tem saldo credor.",
+        "A conta Capital Social tem saldo devedor."
+      ],
+      "gabarito": "D",
+      "comentario": "A depreciação acumulada é conta redutora do ativo, de natureza contrária à do imobilizado, e por isso tem saldo credor. As receitas, o passivo e o capital social têm saldo credor, enquanto as despesas têm saldo devedor.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Balancete de verificação",
+      "enunciado": "Acerca do balancete de verificação, assinale a opção correta.",
+      "alternativas": [
+        "A igualdade entre o total dos saldos devedores e o dos saldos credores não assegura a inexistência de erros nos lançamentos.",
+        "O balancete só pode ser elaborado ao final do exercício social.",
+        "Se o balancete está equilibrado, não há possibilidade de lançamento em conta errada.",
+        "O balancete é uma demonstração contábil de divulgação obrigatória ao público.",
+        "A omissão de um lançamento completo desequilibra o balancete."
+      ],
+      "gabarito": "A",
+      "comentario": "O equilíbrio do balancete mostra apenas que os totais de débitos e créditos são iguais. Erros como a omissão de um lançamento completo, o lançamento em conta errada de mesma natureza e o lançamento duplicado não alteram a igualdade. O balancete é um instrumento de controle, pode ser elaborado em qualquer data e não é demonstração de divulgação obrigatória.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Balanço patrimonial",
+      "enunciado": "Uma empresa apresenta ativo circulante de R$ 120.000,00, dos quais R$ 40.000,00 correspondem a estoques, e passivo circulante de R$ 80.000,00. O índice de liquidez seca dessa empresa é igual a",
+      "alternativas": [
+        "1,50.",
+        "0,50.",
+        "2,00.",
+        "1,00.",
+        "0,75."
+      ],
+      "gabarito": "D",
+      "comentario": "A liquidez seca é calculada por (Ativo Circulante − Estoques) ÷ Passivo Circulante = (120.000 − 40.000) ÷ 80.000 = 1,00. O índice de liquidez corrente seria 120.000 ÷ 80.000 = 1,50.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Demonstração do Resultado do Exercício (DRE)",
+      "enunciado": "Uma empresa comercial apresentou, no período, receita bruta de vendas de R$ 200.000,00, deduções (devoluções e impostos sobre vendas) de R$ 40.000,00 e custo das mercadorias vendidas de R$ 90.000,00. O lucro bruto dessa empresa é igual a",
+      "alternativas": [
+        "R$ 110.000,00.",
+        "R$ 70.000,00.",
+        "R$ 160.000,00.",
+        "R$ 30.000,00.",
+        "R$ 90.000,00."
+      ],
+      "gabarito": "B",
+      "comentario": "A receita líquida é a receita bruta menos as deduções: 200.000 − 40.000 = 160.000. O lucro bruto é a receita líquida menos o CMV: 160.000 − 90.000 = 70.000.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Demonstração do Resultado do Exercício (DRE)",
+      "enunciado": "Uma empresa tinha estoque inicial de mercadorias de R$ 20.000,00, realizou compras líquidas de R$ 60.000,00 no período e encerrou com estoque final de R$ 15.000,00. O custo das mercadorias vendidas (CMV) foi de",
+      "alternativas": [
+        "R$ 80.000,00.",
+        "R$ 55.000,00.",
+        "R$ 95.000,00.",
+        "R$ 60.000,00.",
+        "R$ 65.000,00."
+      ],
+      "gabarito": "E",
+      "comentario": "CMV = Estoque Inicial + Compras Líquidas − Estoque Final = 20.000 + 60.000 − 15.000 = 65.000.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Normas Brasileiras de Contabilidade (NBC) e estrutura conceitual",
+      "enunciado": "De acordo com a estrutura conceitual para elaboração e divulgação de relatório contábil-financeiro, as características qualitativas fundamentais da informação contábil útil são",
+      "alternativas": [
+        "a comparabilidade e a verificabilidade.",
+        "a tempestividade e a compreensibilidade.",
+        "a relevância e a representação fidedigna.",
+        "a prudência e a continuidade.",
+        "a competência e a oportunidade."
+      ],
+      "gabarito": "C",
+      "comentario": "As características qualitativas fundamentais são a relevância e a representação fidedigna. Comparabilidade, verificabilidade, tempestividade e compreensibilidade são características de melhoria. Continuidade é pressuposto subjacente e competência é regime de reconhecimento, e não características qualitativas.",
+      "dificuldade": "media"
+    }
+  ]
+}

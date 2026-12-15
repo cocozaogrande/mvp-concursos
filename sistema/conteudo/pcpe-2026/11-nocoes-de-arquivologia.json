@@ -1,0 +1,209 @@
+{
+  "disciplina": "Noções de Arquivologia (exclusivo Escrivão)",
+  "ordem": 11,
+  "cargos": [
+    "Escrivão de Polícia"
+  ],
+  "topicos": [
+    {
+      "titulo": "Arquivística: conceitos, princípios e funções arquivísticas",
+      "resumo": "### Arquivística\n\n**Arquivo** é o conjunto de documentos produzidos ou recebidos por uma pessoa, órgão ou entidade, no exercício de suas atividades, **qualquer que seja o suporte** (papel, digital, filme) e independentemente da natureza dos documentos. **Arquivística** (ou **Arquivologia**) é a disciplina que estuda as funções do arquivo e os princípios e técnicas a serem observados na produção, organização, guarda, preservação e utilização dos documentos.\n\n**Documento arquivístico:** produzido ou recebido no curso de uma atividade, e **mantido como prova ou testemunho** dessa atividade.\n\n### Princípios arquivísticos\n\n- **Princípio da proveniência (respeito aos fundos):** os documentos de uma mesma origem (produtor) **não devem ser misturados** aos de outra origem.\n- **Princípio da organicidade:** os documentos refletem a estrutura, as funções e as atividades do seu produtor, e se **relacionam entre si**.\n- **Princípio da unicidade:** cada documento tem **caráter único** no conjunto a que pertence, qualquer que seja a cópia.\n- **Princípio da indivisibilidade (integridade):** o fundo é **indivisível**; não se deve fragmentá-lo nem desfalcá-lo.\n- **Princípio da cumulatividade:** o arquivo é uma **formação progressiva e natural**, que se acumula continuamente.\n\n### Funções arquivísticas\n\n**Criação (produção), classificação, avaliação, aquisição, descrição, conservação (preservação) e difusão (acesso).**\n\n### Classificação dos arquivos\n\nQuanto à **entidade**: públicos (federais, estaduais, municipais), institucionais, comerciais, familiares, pessoais. Quanto à **extensão da atuação**: setoriais e gerais (centrais). Quanto aos **gêneros** dos documentos: textual, iconográfico, cartográfico, sonoro, audiovisual e informático.\n\n> **Atenção da banca:** distinguir **proveniência** (origem do documento) de **organicidade** (relação entre os documentos).\n\n> **Memorize:** proveniência = não misturar origens; indivisibilidade = não fragmentar o fundo."
+    },
+    {
+      "titulo": "Legislação arquivística",
+      "resumo": "### Constituição Federal\n\n**Art. 216, § 2º:** cabem à administração pública, na forma da lei, a **gestão da documentação governamental** e as providências para **franquear sua consulta** a quantos dela necessitem. **Art. 5º, XXXIII:** todos têm direito a receber dos órgãos públicos informações de seu interesse particular, ou de interesse coletivo ou geral, ressalvadas as sigilosas (imprescindíveis à segurança da sociedade e do Estado).\n\n### Lei nº 8.159/1991 (Política Nacional de Arquivos Públicos e Privados)\n\n- **Art. 1º:** é dever do Poder Público a **gestão documental** e a proteção especial a documentos de arquivos, como instrumento de apoio à administração, à cultura, ao desenvolvimento científico e como elementos de prova e informação.\n- **Art. 2º:** conceito de **arquivos**.\n- **Art. 3º:** **gestão de documentos** é o conjunto de procedimentos e operações técnicas referentes à **produção, tramitação, uso, avaliação e arquivamento** em fase corrente e intermediária, visando à **eliminação ou ao recolhimento** para guarda permanente.\n- **Art. 8º:** os documentos públicos são identificados como **correntes, intermediários e permanentes**.\n- **Art. 9º:** a **eliminação** de documentos produzidos por instituições públicas e de caráter público será realizada mediante **autorização da instituição arquivística pública**, na sua esfera de competência.\n- **Art. 10:** os documentos de **valor permanente** são **inalienáveis e imprescritíveis**.\n- **Art. 25:** quem desfigurar ou destruir documentos de valor permanente ou de interesse público e social responde nas esferas **penal, civil e administrativa**.\n\n### Outras normas\n\n- **Decreto nº 4.073/2002:** regulamenta a Lei 8.159; cria o **CONARQ** (Conselho Nacional de Arquivos), órgão colegiado vinculado ao Arquivo Nacional, que define a política nacional de arquivos e o **SINAR** (Sistema Nacional de Arquivos).\n- **Lei nº 12.527/2011 (Lei de Acesso à Informação)**: regula o acesso a informações públicas (ver tópico sobre acesso e sigilo).\n- **Lei nº 12.682/2012** e **Decreto nº 10.278/2020**: digitalização de documentos.\n- **Lei nº 5.433/1968** e **Decreto nº 1.799/1996**: microfilmagem de documentos.\n- **Resoluções do CONARQ** (por exemplo, nº 14/2001 — código de classificação e tabela de temporalidade para atividades-meio; nº 40/2014 — eliminação de documentos).\n\n> **Nota editorial:** o órgão pode adotar também **normas estaduais** de gestão documental. Confira, no edital e na legislação estadual, se há norma específica cobrada além da legislação federal acima.\n\n> **Atenção da banca:** a eliminação de documentos públicos depende de **autorização da instituição arquivística pública** (art. 9º da Lei 8.159).\n\n> **Memorize:** Lei 8.159/1991 = política de arquivos; CONARQ = Decreto 4.073/2002; LAI = Lei 12.527/2011."
+    },
+    {
+      "titulo": "Sistemas de arquivo e teoria das três idades",
+      "resumo": "### Ciclo vital dos documentos (teoria das três idades)\n\n- **Arquivo corrente (1ª idade):** documentos em **uso frequente** pelo produtor, para fins administrativos e legais; ficam próximos ao setor que os produziu.\n- **Arquivo intermediário (2ª idade):** documentos que **já cumpriram a atividade-fim**, de **consulta pouco frequente**, que aguardam a **destinação final** (eliminação ou guarda permanente).\n- **Arquivo permanente (3ª idade):** documentos de **valor histórico, probatório ou informativo**, a serem **conservados em caráter definitivo**.\n\n**Valores dos documentos:** **valor primário** (administrativo, legal, fiscal — relacionado ao motivo da criação) e **valor secundário** (probatório e informativo, para pesquisa e história).\n\n**Teoria das três idades:** corresponde à **gestão** do ciclo vital, cuja ideia é a do **ciclo contínuo**, em que as fases se ligam por meio de **prazos de guarda e destinação**.\n\n### Sistemas e tipos de arquivo\n\n- **Sistema de arquivos:** conjunto de arquivos de uma mesma entidade, com relações de acordo com a estrutura da instituição, que **funcionam de forma integrada**.\n- **Arquivo centralizado:** documentos reunidos em **um único local**. **Descentralizado:** guardados nos setores. **Misto (parcialmente centralizado)**: combinação de ambos.\n- **Arquivo setorial:** vinculado a um setor ou departamento; **arquivo geral (central)**.\n\n**Recolhimento:** passagem dos documentos do arquivo **corrente** (ou intermediário) a arquivo **permanente**. **Transferência:** passagem do **corrente para o intermediário**.\n\n> **Atenção da banca:** **transferência** = corrente → intermediário; **recolhimento** = ao arquivo permanente.\n\n> **Memorize:** corrente = uso frequente; intermediário = aguarda destino; permanente = valor histórico."
+    },
+    {
+      "titulo": "Gestão de documentos",
+      "resumo": "### Gestão de documentos\n\nConforme o **art. 3º da Lei 8.159/1991**, é o conjunto de procedimentos e operações técnicas referentes à **produção, tramitação, uso, avaliação e arquivamento** de documentos em fase **corrente e intermediária**, visando à sua **eliminação ou ao recolhimento** para guarda permanente.\n\n**Objetivos:** racionalizar a produção, assegurar o acesso à informação, reduzir custos de guarda, eliminar o que não tem valor e preservar o que tem valor permanente.\n\n### Fases da gestão documental\n\n1. **Produção:** elaboração de documentos (padronização, controle de formulários, redação, normatização).\n2. **Utilização:** protocolo, **tramitação**, expedição, organização e arquivamento, recuperação e acesso.\n3. **Destinação:** **avaliação**, definição de prazos de guarda por tabela de temporalidade, eliminação ou recolhimento ao arquivo permanente.\n\n**Programa de gestão documental:** envolve **Comissão Permanente de Avaliação de Documentos (CPAD)**, **plano de classificação**, **tabela de temporalidade e destinação (TTD)** e protocolo organizado.\n\n**Gestão de documentos × arquivos permanentes:** a gestão se concentra nas **idades corrente e intermediária**; a **fase permanente** trata da preservação, descrição e difusão.\n\n> **Atenção da banca:** a gestão de documentos **não se restringe** ao arquivo corrente: abrange também a fase **intermediária** e a **destinação**.\n\n> **Memorize:** gestão = produção, tramitação, uso, avaliação e arquivamento (fase corrente e intermediária)."
+    },
+    {
+      "titulo": "Protocolo",
+      "resumo": "### Protocolo\n\n**Protocolo** é o setor (ou o conjunto de atividades) responsável pelo **recebimento, registro, classificação, distribuição, controle da tramitação e expedição** de documentos. Também denominado **serviço de comunicações administrativas**.\n\n### Atividades principais\n\n- **Recebimento:** abertura de correspondência (exceto a de caráter pessoal ou sigiloso), conferência de anexos e conferência da integridade.\n- **Registro:** atribuição de **número de protocolo**, data, interessado, assunto e demais dados, em sistema ou livro.\n- **Classificação:** atribuição de **código** segundo o **plano de classificação**.\n- **Distribuição:** encaminhamento ao setor competente.\n- **Autuação:** **formação do processo** (capa, numeração, termo de abertura).\n- **Numeração das folhas (paginação).**\n- **Tramitação:** curso do documento **desde a sua produção ou recepção até o cumprimento de sua função administrativa**, incluindo o controle por **guias de remessa** e sistemas.\n- **Expedição:** envio de documentos a destinatários externos.\n\n**Documento × processo:** **processo** é o conjunto de documentos que se acumulam no decurso de uma ação administrativa ou judicial, **oficialmente reunidos e ordenados**, de modo a constituir uma unidade de informação. **Apensação** (reunião definitiva de processos) e **juntada** (anexação de documento a processo).\n\n**Tipos de protocolo:** **centralizado** (um setor para toda a organização), **descentralizado** (em cada setor), **misto**.\n\n> **Nota editorial:** o âmbito federal tem a Portaria Interministerial nº 1.677/2015 (procedimentos de produção, tramitação e controle de documentos e processos). Verifique se há norma estadual equivalente.\n\n> **Atenção da banca:** **tramitação** é o curso do documento até **cumprir sua função administrativa**, e não apenas o envio a outro setor.\n\n> **Memorize:** protocolo = recebe, registra, classifica, distribui, controla e expede."
+    },
+    {
+      "titulo": "Avaliação, classificação, arquivamento e ordenação",
+      "resumo": "### Classificação\n\n**Classificação** é a organização dos documentos de um arquivo, de acordo com um **plano de classificação** (também chamado **código de classificação**), baseado nas **funções, atividades e estrutura** do órgão, e não apenas em assunto. Atribui um **código** a cada documento. Os planos distinguem **atividades-meio** (apoio, como administração, pessoal, material) e **atividades-fim** (as que caracterizam a missão do órgão).\n\n### Avaliação\n\n**Avaliação** é o processo de análise dos documentos de arquivo, com vistas a estabelecer **prazos de guarda** e **destinação**, de acordo com os **valores** (primário e secundário) que lhes são atribuídos. É conduzida pela **Comissão Permanente de Avaliação de Documentos (CPAD)**, com o produto principal na **tabela de temporalidade e destinação (TTD)**.\n\n**Tabela de temporalidade e destinação (TTD):** instrumento de destinação que **registra os prazos de guarda** nas fases corrente e intermediária e a **destinação final** (**eliminação** ou **guarda permanente**), para cada tipo ou série documental. A **eliminação** exige **listagem**, **edital de ciência de eliminação** e **termo de eliminação**, com autorização do arquivo público competente.\n\n### Arquivamento e ordenação\n\n**Arquivamento:** guarda dos documentos em seus lugares, de acordo com o método. **Ordenação:** disposição dos documentos dentro do arquivo.\n\n**Métodos básicos de arquivamento:**\n- **Alfabético:** pela ordem alfabética do nome.\n- **Geográfico:** por localidade (estado, cidade, região).\n- **Numérico:** por números. **Simples** (ordem numérica crescente de entrada), **cronológico** (por datas) e **dígito-terminal** (número lido em grupos de dois algarismos, **da direita para a esquerda**, com distribuição uniforme).\n- **Ideográfico:** por **assunto** (alfabético, numérico, decimal).\n\n**Regras de ordenação alfabética de nomes de pessoas:** inverte-se o nome: **sobrenome, prenome**; **desconsideram-se** os **artigos e preposições** (*de, da, do, dos*) e os **títulos** (*Dr., Sr., Prof.*); **grau de parentesco** (*Filho, Júnior, Neto, Sobrinho*) não é considerado como sobrenome e é lido depois do nome; **sobrenomes com prefixos** (*Mac, Mc*) seguem a grafia.\n\n> **Atenção da banca:** o método **dígito-terminal** lê os números **da direita para a esquerda**, em grupos de dois algarismos.\n\n> **Memorize:** TTD = prazos de guarda + destinação final; dígito-terminal = grupos de 2 dígitos, da direita para a esquerda."
+    },
+    {
+      "titulo": "Acondicionamento, preservação e conservação",
+      "resumo": "### Preservação e conservação\n\n**Preservação:** conjunto de medidas e estratégias de ordem administrativa, política e operacional que contribuem direta ou indiretamente para a **preservação da integridade** dos materiais. **Conservação:** conjunto de procedimentos que visam **prolongar a vida útil** do suporte. **Conservação preventiva** atua no **ambiente e no uso**, antes do dano; **restauração** intervém no objeto já danificado.\n\n### Agentes de degradação\n\n- **Físicos:** **temperatura** e **umidade** inadequadas ou **oscilantes**, **luz** (principalmente ultravioleta), **poluentes**.\n- **Químicos:** acidez do papel, tintas ácidas, oxidação de metais, poluição.\n- **Biológicos:** **fungos, insetos (cupins, brocas, traças, baratas) e roedores**.\n- **Antrópicos (humanos):** manuseio inadequado, **clipes e grampos metálicos** (oxidam), fita adesiva comum, dobras, descuido.\n- **Desastres:** incêndio, inundação.\n\n**Condições recomendadas:** ambiente **limpo**, **ventilado**, com **temperatura e umidade relativa estáveis** (em geral, entre 18 °C e 22 °C e 45% a 60% de umidade relativa), **sem incidência direta de luz solar**, com iluminação artificial adequada. O que mais danifica são as **variações bruscas**.\n\n### Acondicionamento\n\nGuarda em **caixas, pastas, envelopes e mapotecas** de material **quimicamente estável** (papel e papelão **livres de ácido**), em **estantes** de aço com tratamento antioxidante, longe do piso, com **espaço** para circulação de ar. Evitar madeira não tratada e plásticos instáveis.\n\n**Plano de contingência (emergência):** prevê **brigada**, equipamentos de combate a incêndio (**não usar água em excesso**), sinalização e prioridades de salvamento.\n\n> **Atenção da banca:** variações **bruscas** de temperatura e umidade são mais danosas que valores levemente fora da faixa **estáveis**.\n\n> **Memorize:** estabilidade ambiental + luz controlada + materiais livres de ácido + retirada de clipes metálicos."
+    },
+    {
+      "titulo": "Análise tipológica",
+      "resumo": "### Tipologia documental\n\n**Diplomática** estuda a estrutura formal dos documentos; a **tipologia documental** é a ampliação da diplomática, voltada à **gênese documental** (**atividade que o produz**) e seu contexto de produção.\n\n**Espécie documental:** a **configuração** que assume um documento, de acordo com a **disposição e a natureza das informações nele contidas** (ex.: ata, ofício, certidão, relatório, requerimento, laudo, contrato).\n\n**Tipo documental:** a **configuração que assume uma espécie documental**, de acordo com a **atividade que a gerou** (espécie + atividade), ex.: **ata de reunião**, **certidão de nascimento**, **laudo pericial**, **ofício de requisição**.\n\n**Gênero documental:** reunião de espécies documentais por **similaridade de forma ou suporte**: textual, iconográfico, cartográfico, sonoro, audiovisual, informático.\n\n**Série documental:** conjunto de documentos **do mesmo tipo**, acumulados por uma função ou atividade (ex.: série de *boletins de ocorrência*).\n\n**Elementos de análise:** **proveniência, função, atividade, tipo documental, data, assunto e forma**. A **identificação** da espécie e do tipo permite **classificar, avaliar e descrever** corretamente.\n\n**Documentos originais, cópias e minutas:** **original** (primeira via com a assinatura); **cópia** (reprodução); **minuta** (rascunho); **cópia autenticada**.\n\n> **Atenção da banca:** **espécie** = forma (ata); **tipo** = espécie + atividade (ata de reunião).\n\n> **Memorize:** tipo documental = espécie + atividade."
+    },
+    {
+      "titulo": "Políticas de acesso e sigilo",
+      "resumo": "### Acesso à informação (Lei nº 12.527/2011 — LAI)\n\n**Regra:** o **acesso é a regra e o sigilo, a exceção** (princípio da publicidade máxima). **Transparência ativa** (divulgação independentemente de solicitação) e **transparência passiva** (atendimento a pedidos). O pedido **não precisa ser motivado**. O **prazo de resposta** é de **20 dias**, prorrogável por mais **10**, mediante justificativa.\n\n### Classificação de informações quanto ao grau de sigilo (art. 24)\n\nInformações cuja divulgação ou acesso irrestrito possa **pôr em risco a segurança da sociedade ou do Estado** são classificadas como:\n- **Ultrassecreta:** prazo máximo de restrição de **25 anos**.\n- **Secreta:** **15 anos**.\n- **Reservada:** **5 anos**.\n\nA classificação **ultrassecreta** pode ser **prorrogada uma única vez** por período não superior a **25 anos** (art. 35, §1º, III, pela Comissão Mista de Reavaliação de Informações). As informações **pessoais** relativas à intimidade, vida privada, honra e imagem têm **acesso restrito** por **100 anos**, independentemente de classificação de sigilo, a agentes públicos autorizados e à pessoa a que se referirem.\n\n**Competência de classificação:** ultrassecreta (Presidente, Vice, ministros, comandantes militares, chefes de missões diplomáticas); secreta (as anteriores e titulares de autarquias, fundações, empresas públicas e sociedades de economia mista); reservada (as anteriores e as que exerçam funções de direção, comando ou chefia, DAS 101.5 ou superior).\n\n### Sigilo no processo\n\n**Documentos de investigação** policial têm sigilo próprio (inquérito policial) e o advogado tem acesso aos elementos já documentados (Súmula Vinculante 14 do STF).\n\n**Políticas de acesso nos arquivos:** **restrições** estabelecidas por **lei, normas internas e doação**; **instrumentos de pesquisa** e **sala de consulta** devem ser regulados.\n\n> **Atenção da banca:** os prazos do **art. 24** (25, 15 e 5 anos) são **máximos**; informações pessoais têm **100 anos**.\n\n> **Memorize:** ultrassecreta 25, secreta 15, reservada 5; pessoais 100 anos."
+    },
+    {
+      "titulo": "Sistemas informatizados e documentos digitais",
+      "resumo": "### Documentos arquivísticos digitais\n\n**Documento digital:** documento **codificado em dígitos binários**, acessível por meio de sistema computacional. **Documento eletrônico:** gerado ou armazenado em **formato eletrônico** (conceito mais amplo, que inclui o digital).\n\n**Requisitos de confiabilidade:** **autenticidade** (o documento é o que diz ser, mantendo **identidade** e **integridade**), **fidedignidade (confiabilidade)**, **fixidez** (forma estável), **organicidade**, **acessibilidade** e **legibilidade ao longo do tempo**.\n\n### Sistemas informatizados\n\n- **SIGAD (Sistema Informatizado de Gestão Arquivística de Documentos):** conjunto de procedimentos e operações técnicas, **sustentados por software**, que implementa a **gestão arquivística** de documentos digitais e convencionais. Tem de **aplicar o plano de classificação, a TTD, o controle de versões, a tramitação e a trilha de auditoria**.\n- **e-ARQ Brasil:** **modelo de requisitos** do **CONARQ** para SIGAD.\n- **RDC-Arq (Repositório Arquivístico Digital Confiável):** ambiente de **preservação e acesso** a documentos digitais **em longo prazo**, preservando autenticidade e organicidade (ligado ao modelo OAIS).\n\n### Preservação digital\n\n**Obsolescência de hardware, software e formatos** é o principal risco. Estratégias: **migração** de formatos, **emulação**, **cópias de segurança (backup)** e **redundância**, **metadados de preservação**, uso de **formatos abertos** (PDF/A) e **verificação de integridade** (hash).\n\n**Certificação e assinatura digital** (ICP-Brasil) conferem **autenticidade e integridade** e não repúdio. **Digitalização** gera representantes digitais; a Lei 12.682/2012 e o Decreto 10.278/2020 tratam do tema.\n\n> **Atenção da banca:** **digitalizar não significa necessariamente eliminar** o original; a eliminação segue a **TTD** e a autorização do arquivo público.\n\n> **Memorize:** SIGAD = gestão; RDC-Arq = preservação em longo prazo; e-ARQ Brasil = requisitos."
+    },
+    {
+      "titulo": "Microfilmagem",
+      "resumo": "### Microfilmagem\n\n**Microfilmagem** é a técnica de **reprodução fotográfica de documentos em tamanho bastante reduzido**, em suporte de filme (**microfilme**), com **alta densidade de informação**. Os formatos mais comuns são **rolo (16 mm e 35 mm)**, **microficha** e **jaqueta**.\n\n**Finalidades:** **preservar** documentos de uso frequente (microfilme de **segurança**), **reduzir espaço**, facilitar a **difusão** (microfilme de **utilização**) e **substituir** o original, quando permitido.\n\n### Base legal\n\n- **Lei nº 5.433/1968:** regula a microfilmagem de documentos oficiais.\n- **Decreto nº 1.799/1996:** regulamenta a Lei 5.433. Os documentos microfilmados e as cópias obtidas do microfilme, **observados os requisitos legais** (autenticação, termos de abertura e encerramento), **produzem os mesmos efeitos legais dos originais**.\n\n**Etapas:** preparação dos documentos, **higienização**, **microfilmagem**, **controle de qualidade**, **autenticação** e **guarda**. A **eliminação** dos originais, quando admitida, depende de **autorização** e do cumprimento dos requisitos, e **não se aplica** aos documentos de **valor permanente** (histórico).\n\n**Vantagens:** economia de espaço, durabilidade (cerca de **500 anos**, em condições ideais, segundo normas técnicas), valor legal. **Desvantagens:** necessidade de **equipamento de leitura**, custo e **menor flexibilidade** em relação aos documentos digitais.\n\n> **Atenção da banca:** a microfilmagem **não autoriza** a eliminação indiscriminada de documentos de **valor histórico**.\n\n> **Memorize:** microfilme autenticado = efeitos legais do original; Lei 5.433/1968 e Decreto 1.799/1996."
+    }
+  ],
+  "questoes": [
+    {
+      "topico": "Sistemas de arquivo e teoria das três idades",
+      "enunciado": "Na teoria das três idades, a fase em que os documentos já cumpriram sua atividade-fim, são pouco consultados e aguardam a destinação final (eliminação ou guarda permanente) corresponde ao arquivo",
+      "alternativas": [
+        "corrente.",
+        "permanente.",
+        "intermediário.",
+        "setorial.",
+        "central."
+      ],
+      "gabarito": "C",
+      "comentario": "O arquivo intermediário reúne documentos de consulta pouco frequente que aguardam a destinação final. No arquivo corrente, o uso é frequente; no permanente, os documentos têm valor histórico, probatório ou informativo e são guardados em caráter definitivo. 'Setorial' e 'central' referem-se à localização e à abrangência, e não à idade.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Arquivística: conceitos, princípios e funções arquivísticas",
+      "enunciado": "O princípio arquivístico segundo o qual os documentos de uma determinada origem (produtor) não devem ser misturados aos de outra origem é denominado princípio da",
+      "alternativas": [
+        "organicidade.",
+        "unicidade.",
+        "cumulatividade.",
+        "ordem original.",
+        "proveniência."
+      ],
+      "gabarito": "E",
+      "comentario": "O princípio da proveniência (ou respeito aos fundos) veda a mistura de documentos de produtores diferentes. A organicidade trata da relação dos documentos entre si e com as atividades do produtor, a unicidade, do caráter único de cada documento, e a cumulatividade, da formação progressiva do arquivo.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Gestão de documentos",
+      "enunciado": "De acordo com a Lei nº 8.159/1991, considera-se gestão de documentos o conjunto de procedimentos e operações técnicas referentes à",
+      "alternativas": [
+        "descrição, difusão e restauração de documentos de valor permanente, exclusivamente.",
+        "produção, tramitação, uso, avaliação e arquivamento de documentos em fase corrente e intermediária, visando à sua eliminação ou ao seu recolhimento para guarda permanente.",
+        "guarda de documentos históricos em arquivos permanentes, sem relação com a fase corrente.",
+        "produção de documentos, apenas, sem abranger a avaliação e a destinação.",
+        "microfilmagem e digitalização de todos os documentos, independentemente de seu valor."
+      ],
+      "gabarito": "B",
+      "comentario": "O art. 3º da Lei 8.159/1991 define a gestão de documentos como o conjunto de procedimentos e operações técnicas de produção, tramitação, uso, avaliação e arquivamento em fase corrente e intermediária, com vistas à eliminação ou ao recolhimento para guarda permanente. Não se restringe à produção nem à fase permanente.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Políticas de acesso e sigilo",
+      "enunciado": "De acordo com a Lei de Acesso à Informação (Lei nº 12.527/2011), o prazo máximo de restrição de acesso a uma informação classificada como secreta é de",
+      "alternativas": [
+        "cinco anos.",
+        "vinte e cinco anos.",
+        "trinta anos.",
+        "quinze anos.",
+        "cem anos."
+      ],
+      "gabarito": "D",
+      "comentario": "Os prazos máximos de restrição de acesso, contados da data de produção da informação, são de 25 anos para a ultrassecreta, 15 anos para a secreta e 5 anos para a reservada. O prazo de 100 anos aplica-se às informações pessoais relativas à intimidade, vida privada, honra e imagem, que têm regime próprio.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Avaliação, classificação, arquivamento e ordenação",
+      "enunciado": "A tabela de temporalidade e destinação de documentos é o instrumento que",
+      "alternativas": [
+        "registra os prazos de guarda nas fases corrente e intermediária e define a destinação final dos documentos, que pode ser a eliminação ou a guarda permanente.",
+        "organiza os documentos por assunto, atribuindo um código a cada pasta do arquivo permanente.",
+        "estabelece o plano de emergência para casos de incêndio e inundação nos depósitos.",
+        "registra apenas os documentos recebidos pelo protocolo, em ordem cronológica.",
+        "define as regras de ordenação alfabética de nomes de pessoas nos arquivos."
+      ],
+      "gabarito": "A",
+      "comentario": "A tabela de temporalidade e destinação (TTD) é o instrumento de destinação que fixa os prazos de guarda nas fases corrente e intermediária e indica a destinação final: eliminação ou guarda permanente. O plano de classificação é que atribui códigos às funções e atividades.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Avaliação, classificação, arquivamento e ordenação",
+      "enunciado": "No método de arquivamento numérico denominado dígito-terminal, a leitura do número de identificação do documento é feita",
+      "alternativas": [
+        "da esquerda para a direita, em grupos de dois algarismos.",
+        "da esquerda para a direita, algarismo por algarismo, em ordem crescente.",
+        "em ordem cronológica, pela data do documento.",
+        "da direita para a esquerda, em grupos de dois algarismos.",
+        "pela ordem alfabética do assunto, convertida em código numérico."
+      ],
+      "gabarito": "D",
+      "comentario": "No dígito-terminal, o número é dividido em grupos de dois algarismos, lidos da direita para a esquerda, e o grupo terminal determina a pasta principal de arquivamento. Esse método distribui os documentos de forma uniforme no arquivo.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Avaliação, classificação, arquivamento e ordenação",
+      "enunciado": "Na ordenação alfabética de nomes de pessoas em arquivos, é correto o seguinte procedimento:",
+      "alternativas": [
+        "considerar o prenome em primeiro lugar e as preposições como parte do sobrenome.",
+        "inverter o nome, colocando o sobrenome em primeiro lugar, e desconsiderar preposições (de, da, do, dos) e títulos como 'Dr.'.",
+        "considerar os títulos, como 'Dr.' e 'Prof.', na ordem de arquivamento.",
+        "considerar 'Filho', 'Júnior' e 'Neto' como sobrenomes principais.",
+        "ordenar pelo ano de nascimento da pessoa, e não pelo nome."
+      ],
+      "gabarito": "B",
+      "comentario": "Na ordenação alfabética, o nome é invertido (sobrenome, prenome); artigos, preposições e títulos são desconsiderados na ordenação; e os termos de parentesco (Filho, Júnior, Neto) não são considerados como sobrenomes e vêm depois do nome.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Acondicionamento, preservação e conservação",
+      "enunciado": "Para a conservação de documentos em suporte papel, é recomendável",
+      "alternativas": [
+        "armazenar os documentos em ambientes úmidos, para evitar o ressecamento do papel.",
+        "reparar rasgos com fita adesiva comum, para garantir a fixação.",
+        "expor os documentos à luz solar, a fim de eliminar fungos.",
+        "manter a temperatura e a umidade variando ao longo do dia, para estimular a circulação de ar.",
+        "manter temperatura e umidade relativa estáveis, evitar a incidência direta de luz solar e retirar clipes e grampos metálicos."
+      ],
+      "gabarito": "E",
+      "comentario": "A conservação preventiva exige ambiente estável, controle da luz e retirada de clipes e grampos metálicos, que oxidam e danificam o papel. A umidade elevada favorece fungos, a fita adesiva comum deteriora o papel, a luz solar acelera a degradação e as variações bruscas são prejudiciais.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Análise tipológica",
+      "enunciado": "Em arquivologia, o conceito que designa a configuração assumida por uma espécie documental de acordo com a atividade que a gerou, como no caso de 'ata de reunião' e 'certidão de nascimento', é o de",
+      "alternativas": [
+        "gênero documental.",
+        "série documental.",
+        "tipo documental.",
+        "fundo documental.",
+        "suporte documental."
+      ],
+      "gabarito": "C",
+      "comentario": "O tipo documental resulta da espécie (ata, certidão) somada à atividade que a produziu (reunião, nascimento). O gênero agrupa documentos por forma ou suporte (textual, iconográfico), a série reúne documentos do mesmo tipo e o fundo é o conjunto de documentos de um produtor.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Sistemas informatizados e documentos digitais",
+      "enunciado": "No contexto dos documentos arquivísticos digitais, a autenticidade corresponde à qualidade de o documento",
+      "alternativas": [
+        "ser o que afirma ser, mantendo sua identidade e sua integridade.",
+        "ser produzido exclusivamente em formato PDF.",
+        "ser acessível apenas a usuários com certificado digital.",
+        "estar armazenado em nuvem pública.",
+        "ter sido digitalizado a partir de um original em papel."
+      ],
+      "gabarito": "A",
+      "comentario": "A autenticidade é a qualidade de o documento ser o que diz ser, sem adulteração, o que envolve identidade e integridade. O formato, a nuvem ou a digitalização não definem autenticidade, e o certificado digital é um dos meios de assegurá-la, e não sua definição.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Protocolo",
+      "enunciado": "Em um protocolo, a tramitação de documentos corresponde ao",
+      "alternativas": [
+        "ato de reunir definitivamente processos distintos em um só.",
+        "envio de documentos para o arquivo permanente.",
+        "arquivamento de documentos em ordem alfabética.",
+        "processo de digitalização de documentos em papel.",
+        "curso do documento desde a sua produção ou recepção até o cumprimento de sua função administrativa."
+      ],
+      "gabarito": "E",
+      "comentario": "A tramitação é o curso do documento desde a produção ou recepção até o cumprimento de sua função administrativa, passando pelos setores competentes. A reunião definitiva de processos é a apensação, o envio ao arquivo permanente é o recolhimento, e arquivamento e digitalização são atividades distintas.",
+      "dificuldade": "facil"
+    }
+  ]
+}

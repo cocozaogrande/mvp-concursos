@@ -10,9 +10,10 @@ const PERFIS: Record<string, PerfilBanca> = {
     nome: 'Cebraspe',
     formatoPadrao: 'certo_errado',
     estilo:
-      'Cebraspe (ex-CESPE): afirmativas longas e técnicas, com pegadinhas por troca de palavras-chave (sempre/nunca/apenas), ' +
-      'cobrança literal de texto de lei e de jurisprudência dominante dos tribunais superiores, e interpretação cuidadosa. ' +
-      'Em itens Certo/Errado, o erro costuma estar em um único termo; distribua gabaritos de forma equilibrada.',
+      'Cebraspe (ex-CESPE): enunciados técnicos e precisos; em múltipla escolha usa comandos como "Assinale a opção correta", ' +
+      '"Acerca de X, assinale a opção correta" e "Com base em Y, assinale a opção incorreta"; alternativas longas e plausíveis, com erro ' +
+      'por troca de uma palavra-chave (sempre/nunca/apenas/somente) ou por exceção omitida; cobra literalidade da lei e jurisprudência ' +
+      'dominante dos tribunais superiores, e interpretação cuidadosa. Distribua o gabarito entre A–E.',
   },
   fgv: {
     nome: 'FGV',

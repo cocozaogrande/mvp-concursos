@@ -11,8 +11,8 @@ export async function seedPcpe(db: Db) {
     inscricao_inicio: '2026-10-15', inscricao_fim: '2026-12-16', data_prova: '2027-03-07',
     data_prova_obs: 'Agente e Escrivão em 07/03/2027; Delegado em 14/03/2027',
     url_edital: 'seed:pcpe-2026-edital-1',
-    formato_questao: 'certo_errado',   // CONFIRMAR no edital: Cebraspe costuma usar Certo/Errado
-    dados_extras: { formato_prova_agente_escrivao: '60 questões: 20 Noções de Direito + 40 Conhecimentos Específicos' },
+    formato_questao: 'multipla_escolha_5',   // confirmado no item 8.2 do edital (A–E, uma correta)
+    dados_extras: { prova_agente_escrivao: { P1_objetiva_nocoes_de_direito: 20, P2_objetiva_conhecimentos_especificos: 40, P3_discursiva_redacao: 1 } },
     cargos: [
       { nome: 'Agente de Polícia', vagas: 1200, salario: 5667.92, taxa_inscricao: 250, data_prova: '2027-03-07' },
       { nome: 'Escrivão de Polícia', vagas: 70, salario: 5667.92, taxa_inscricao: 250, data_prova: '2027-03-07' },

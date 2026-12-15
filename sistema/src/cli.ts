@@ -9,6 +9,7 @@ import { gerarPlano } from './pipeline/plano.js';
 import { gerarPdf } from './pipeline/pdf.js';
 import { gerarAnuncios } from './pipeline/copy.js';
 import { ingerirUrl, varrer, baixarPdfEdital } from './radar/ingest.js';
+import { importarConteudo, pendencias } from './conteudo/importar.js';
 import { montarPacote, registrarPublicacao } from './kiwify/pack.js';
 
 const [, , cmd, ...args] = process.argv;
@@ -20,7 +21,10 @@ const AJUDA = `Uso: npm run cli -- <comando>
   seed:pcpe                               cria o edital PC-PE 2026 (dados reais informados)
   editais                                 lista editais
   extrair <editalId> [--pdf f.pdf|--texto f.txt|--json programa.json]
-  apostila <editalId> [--questoes 20]     cria apostila (todos os cargos)
+  apostila <editalId> [--cargos 1,2] [--questoes 20]   cria apostila
+  conteudo:importar <apostilaId> <arq.json>...   importa conteúdo redigido pelo agente (sem API)
+  conteudo:pendencias <apostilaId>        o que falta por disciplina
+  plano <apostilaId>                      (re)gera o plano de estudos
   gerar <apostilaId>                      resumos + questões + plano (idempotente: retoma de onde parou)
   aprovar <apostilaId>                    aprova todo o conteúdo (após revisão)
   pdf <apostilaId> [--rascunho]           monta o PDF
@@ -50,7 +54,15 @@ try {
       const r = await extrairPrograma(db, id, { texto: texto ? fs.readFileSync(texto, 'utf8') : undefined });
       console.log(JSON.stringify(r.dados, null, 1).slice(0, 1500)); break;
     }
-    case 'apostila': console.log('apostila id =', await criarApostila(db, Number(args[0]), null, num(flag('questoes')) ?? 20)); break;
+    case 'apostila': console.log('apostila id =', await criarApostila(db, Number(args[0]), flag('cargos') ? flag('cargos')!.split(',').map(Number) : null, num(flag('questoes')) ?? 20)); break;
+    case 'conteudo:importar': {        // arquivos com o mesmo prefixo numérico (04a-, 04b-) pertencem à mesma disciplina
+      const grupos = new Map<string, string[]>();
+      for (const f of args.slice(1)) { const k = path.basename(f).match(/^\d+/)?.[0] ?? f; grupos.set(k, [...(grupos.get(k) ?? []), f]); }
+      for (const fs_ of grupos.values()) console.log(await importarConteudo(db, Number(args[0]), fs_.sort()));
+      break;
+    }
+    case 'conteudo:pendencias': console.table(await pendencias(db, Number(args[0]))); break;
+    case 'plano': console.log((await gerarPlano(db, Number(args[0]))).length, 'semanas'); break;
     case 'gerar': {
       const id = Number(args[0]);
       console.log('resumos:', await gerarResumos(db, id));

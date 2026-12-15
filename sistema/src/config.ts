@@ -15,10 +15,10 @@ export const config = {
   databaseUrl: process.env.DATABASE_URL || '',                 // Supabase/Postgres. Vazio => PGlite local
   pgliteDir: process.env.PGLITE_DIR || path.join(ROOT, '.data', 'pglite'),
   anthropicKey: process.env.ANTHROPIC_API_KEY || '',
-  // Um modelo por etapa. Padrão: Opus 5.5. Para baratear o volume, troque GERACAO por claude-sonnet-5-5.
+  // Um modelo por etapa. Começa em Sonnet (mais barato); suba para claude-opus-5-5 por etapa se a qualidade não bastar.
   modelos: {
-    extracao: process.env.MODEL_EXTRACAO || 'claude-opus-5-5',
-    geracao: process.env.MODEL_GERACAO || 'claude-opus-5-5',
+    extracao: process.env.MODEL_EXTRACAO || 'claude-sonnet-5-5',
+    geracao: process.env.MODEL_GERACAO || 'claude-sonnet-5-5',
     copy: process.env.MODEL_COPY || 'claude-sonnet-5-5',
   },
   usdBrl: Number(process.env.USD_BRL || 5.5),

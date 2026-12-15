@@ -1,0 +1,226 @@
+{
+  "disciplina": "Língua Portuguesa",
+  "ordem": 6,
+  "cargos": [
+    "Agente de Polícia",
+    "Escrivão de Polícia"
+  ],
+  "topicos": [
+    {
+      "titulo": "Compreensão e interpretação de textos",
+      "resumo": "### Compreensão e interpretação de textos\n\nA banca (Cebraspe) cobra, em geral, a capacidade de **extrair o que o texto diz** (compreensão) e **o que ele permite concluir** (interpretação), sem acrescentar informações externas.\n\n**Níveis de leitura:**\n- **Informação explícita:** o que está dito literalmente (localizar, identificar).\n- **Informação implícita:** pressupostos e subentendidos que o texto sugere.\n- **Inferência:** conclusão **autorizada** pelo texto. Não é opinião do leitor.\n\n**Ideia central e ideias secundárias:** a ideia central costuma aparecer na introdução ou na conclusão; as secundárias a sustentam por exemplos, dados e explicações.\n\n**Pressuposto e subentendido:** o **pressuposto** vem marcado por palavras (verbos como *continuar, deixar de, voltar a*; advérbios como *já, ainda*) e é verdadeiro para o autor; o **subentendido** é uma insinuação, de responsabilidade do leitor.\n\n**Sentido denotativo e conotativo; ironia e figuras:** a banca testa se o candidato percebe quando a palavra foi usada em sentido figurado.\n\n**Estratégia para a prova:** leia primeiro o comando da questão; releia o trecho citado; descarte alternativas que **extrapolam** o texto (generalizações com *sempre, nunca, todos, apenas*), que **invertem** a relação lógica ou que **atribuem ao autor** opinião que ele não expressou.\n\n> **Atenção da banca:** a alternativa errada costuma ser **parcialmente verdadeira**, mas altera uma relação de causa, oposição ou condição do texto.\n\n> **Memorize:** interpretar é concluir **do texto**, nunca **além do texto**."
+    },
+    {
+      "titulo": "Tipologia e gêneros textuais",
+      "resumo": "### Tipos textuais (sequências)\n\n- **Narrativo:** relata fatos em sequência temporal, com personagens, tempo e espaço (verbos de ação no pretérito).\n- **Descritivo:** caracteriza seres, objetos ou ambientes (predominam adjetivos e verbos de ligação).\n- **Dissertativo-expositivo:** apresenta e explica um tema de forma objetiva, sem defender um ponto de vista.\n- **Dissertativo-argumentativo:** defende uma **tese** por meio de **argumentos**, com intenção de convencer.\n- **Injuntivo (instrucional):** orienta, ordena ou instrui o leitor (receitas, manuais, editais; verbos no imperativo ou infinitivo).\n\n### Gêneros textuais\n\nOs **gêneros** são formas concretas, socialmente reconhecidas, em que os tipos se realizam: notícia, reportagem, artigo de opinião, editorial, crônica, carta, ofício, requerimento, edital, bula, resumo, resenha etc. Um mesmo gênero pode combinar vários tipos.\n\n**Função da linguagem:** *referencial* (informar), *emotiva* (expressar o emissor), *conativa* (convencer o receptor), *poética*, *fática* (manter o contato) e *metalinguística* (falar do próprio código).\n\n> **Atenção da banca:** distinguir **tipo** (estrutura predominante) de **gênero** (forma social). O artigo de opinião é um gênero; a argumentação é o tipo predominante nele.\n\n> **Memorize:** convencer = argumentativo; instruir = injuntivo; relatar = narrativo; caracterizar = descritivo."
+    },
+    {
+      "titulo": "Ortografia oficial e acentuação gráfica",
+      "resumo": "### Ortografia oficial (Acordo Ortográfico de 1990, em vigor no Brasil desde 2009)\n\n**Alfabeto:** 26 letras, com *k*, *w* e *y*.\n\n**Trema:** abolido em palavras portuguesas (*linguiça, frequência, sequestro*); mantido em nomes próprios estrangeiros e derivados.\n\n**Acentuação:** deixam de ser acentuados os ditongos abertos **éi** e **ói** em paroxítonas (*ideia, heroico, paranoico, assembleia*); mantêm-se em oxítonas e monossílabos (*papéis, herói, anéis*). Deixam de ser acentuados o **i** e o **u** tônicos após ditongo em paroxítonas (*feiura, baiuca*); o **hiato** **oo** e **ee** (*voo, enjoo, leem, veem, creem*); e os acentos diferenciais *pára, péla, pólo* (mantém-se *pôr*, verbo, e *pôde*, passado).\n\n**Regras gerais de acentuação:**\n- **Oxítonas** terminadas em *a, e, o, em, ens* (*sofá, você, avô, também*);\n- **Paroxítonas** terminadas em *l, n, r, x, ps, i(s), um, uns, ão(s), ã(s), us, ditongo* (*fácil, hífen, caráter, tórax, bíceps, lápis, álbum, órgão, ímã, vírus, jóquei*);\n- **Proparoxítonas**: todas são acentuadas (*médico, rápido*).\n\n**Hífen (síntese):** prefixos *ex-, sota-, soto-, vice-, pós-, pré-, pró-* usam hífen (*ex-diretor, vice-presidente, pós-graduação*); *anti-, inter-, super-, hiper-* + vogal igual ou *h/r* (*anti-inflamatório, inter-racial, super-homem*); prefixo terminado em vogal + palavra iniciada por *r* ou *s*: duplica-se a consoante (*antirracismo, ultrassom, contrarregra*).\n\n**Parônimos e homônimos frequentes:** *acender/ascender; cessão/seção/sessão; concerto/conserto; emigrar/imigrar; infligir/infringir; mal/mau; a fim/afim; há/a.*\n\n> **Atenção da banca:** a prova cobra os **grupos de grafia confundível** (ç, ss, sc, sç, xc) e **hífen**.\n\n> **Memorize:** *ideia, voo, leem, vê, veem, frequência, ultrassom* — sem acento nem trema nas formas novas."
+    },
+    {
+      "titulo": "Coesão e coerência textuais",
+      "resumo": "### Coesão textual\n\n**Coesão** é a ligação entre as partes do texto por **elementos linguísticos**. Dois grandes mecanismos:\n\n**1) Referenciação (retomada):** pronomes (*ele, este, aquele, o qual*), sinônimos, hiperônimos, nominalizações, elipses. **Anáfora** retoma o que já foi dito; **catáfora** antecipa o que vem.\n\n**2) Sequenciação (conectivos):** conjunções, preposições e locuções que expressam relações lógicas:\n- **Adição:** e, nem, além disso, ademais.\n- **Oposição (adversidade):** mas, porém, contudo, todavia, entretanto, no entanto.\n- **Concessão:** embora, ainda que, apesar de, mesmo que, conquanto.\n- **Causa:** porque, pois, já que, visto que, uma vez que.\n- **Conclusão:** logo, portanto, por conseguinte, então.\n- **Condição:** se, caso, desde que, a menos que, contanto que.\n- **Finalidade:** para que, a fim de que.\n- **Explicação:** pois (posposto ao verbo), porque, isto é, ou seja.\n\n### Coerência textual\n\n**Coerência** é a **unidade de sentido** do texto: ausência de contradição, progressão lógica das ideias, adequação ao contexto e à situação comunicativa. Um texto pode ter coesão e não ter coerência.\n\n> **Atenção da banca:** trocar um conectivo de **concessão** por um de **oposição** ou de **causa** costuma alterar o sentido do período.\n\n> **Memorize:** coesão = costura gramatical; coerência = sentido lógico."
+    },
+    {
+      "titulo": "Morfossintaxe: classes de palavras, termos da oração e pontuação",
+      "resumo": "### Classes de palavras\n\nVariáveis: **substantivo, adjetivo, artigo, numeral, pronome, verbo**. Invariáveis: **advérbio, preposição, conjunção, interjeição**.\n\n### Termos da oração\n\n- **Essenciais:** **sujeito** (simples, composto, oculto, indeterminado, oração sem sujeito) e **predicado** (verbal, nominal, verbo-nominal).\n- **Integrantes:** **objeto direto** (sem preposição obrigatória), **objeto indireto** (com preposição), **complemento nominal**, **agente da passiva**.\n- **Acessórios:** **adjunto adnominal**, **adjunto adverbial**, **aposto**.\n- **Vocativo:** termo independente.\n\n**Predicativo do sujeito** liga-se ao sujeito por verbo de ligação (*ser, estar, parecer, permanecer*).\n\n### Período composto\n\n- **Coordenação:** orações independentes (aditivas, adversativas, alternativas, conclusivas, explicativas).\n- **Subordinação:** substantivas (subjetiva, objetiva direta/indireta, completiva nominal, predicativa, apositiva), adjetivas (restritivas, explicativas) e adverbiais (causal, concessiva, condicional, final, temporal, etc.).\n\n### Pontuação (emprego da vírgula)\n\nUsa-se a vírgula para: separar elementos de **enumeração**; isolar **aposto explicativo**, **vocativo** e **adjunto adverbial deslocado**; separar orações coordenadas assindéticas; isolar **oração adjetiva explicativa**.\n\n**Não se usa** vírgula entre **sujeito e verbo**, entre **verbo e complemento**, nem entre o nome e o complemento nominal. A vírgula antes de **e** só ocorre quando os sujeitos das orações são diferentes ou há ênfase.\n\n> **Atenção da banca:** a **oração adjetiva restritiva não tem vírgula**; a explicativa vem entre vírgulas e muda o sentido do período.\n\n> **Memorize:** vírgula nunca separa sujeito de verbo nem verbo de complemento."
+    },
+    {
+      "titulo": "Concordância, regência, crase e colocação pronominal",
+      "resumo": "### Concordância verbal\n\n**Regra geral:** o verbo concorda com o núcleo do sujeito em número e pessoa.\n\n**Casos recorrentes:** os verbos **haver** (no sentido de existir) e **fazer** (tempo decorrido) são **impessoais** e ficam na 3ª pessoa do singular: *Havia muitos candidatos*; *Faz dois anos*. Nas locuções verbais, **o verbo auxiliar** recebe a flexão: *Deve haver vagas*. **Sujeito composto posposto** admite concordância com o mais próximo. Com **a maioria de, parte de, grande número de** + substantivo plural, admite-se singular ou plural. **Se apassivador** e **índice de indeterminação**: *Vendem-se casas* (apassivador, concorda); *Precisa-se de funcionários* (indeterminado, singular).\n\n### Concordância nominal\n\n**Anexo, obrigado, mesmo, próprio, meio** concordam com o substantivo a que se referem; **meio** (advérbio) é invariável (*ela está meio cansada*). **É proibido, é necessário** (sem artigo): invariáveis; com artigo, concordam (*É proibida a entrada*).\n\n### Regência\n\n- **Assistir** (presenciar): **a** (*assistiu ao jogo*); **assistir** (dar assistência): objeto direto.\n- **Aspirar** (almejar): **a**; **aspirar** (cheirar): objeto direto.\n- **Preferir**: *preferir uma coisa a outra* (sem *mais do que*).\n- **Chegar/ir**: **a** (*chegou ao fórum*).\n- **Namorar**: transitivo direto (sem *com*).\n- **Obedecer/desobedecer**: **a**.\n- **Visar** (almejar): **a**; (apontar, pôr visto): direto.\n\n### Crase\n\nFusão da preposição **a** com o artigo **a(s)** ou com os pronomes demonstrativos *aquele(s), aquela(s), aquilo*. **Ocorre** antes de palavra feminina determinada regida por preposição **a**; em **locuções adverbiais, prepositivas e conjuntivas femininas** (*às pressas, à noite, à medida que, à frente de*). **Não ocorre** antes de palavra masculina (*a pé, a cavalo*), de verbo, de pronome pessoal, de pronome de tratamento (exceto *senhora, senhorita, dona*), de numeral cardinal e de expressões repetidas (*cara a cara*).\n\n### Colocação pronominal\n\nA **próclise** é obrigatória com **palavras atrativas**: negação (*não, nunca, jamais*), conjunções subordinativas, pronomes relativos, indefinidos e interrogativos, advérbios (sem pausa) (*Não se esqueça; Alguém lhe disse*). A **ênclise** é de regra no início da oração e com verbo no imperativo afirmativo e infinitivo impessoal (*Entregue-me o documento*).\n\n> **Atenção da banca:** não confundir **haver** impessoal (*Houve inscrições*) com **ter** pessoal (*Têm inscrições*).\n\n> **Memorize:** haver/fazer (tempo) = 3ª pessoa do singular; a pé = sem crase; negação atrai o pronome."
+    },
+    {
+      "titulo": "Reescrita de frases e significação das palavras",
+      "resumo": "### Reescrita de frases\n\nA banca pede que se avalie se a reescrita **mantém o sentido** e **a correção gramatical** do texto-base. Pontos de controle:\n\n- **Voz ativa ↔ passiva:** o sentido se mantém; o agente da passiva é preposicionado (*O delegado instaurou o inquérito* = *O inquérito foi instaurado pelo delegado*).\n- **Orações coordenadas ↔ subordinadas:** troca de conectivo deve preservar a **relação lógica** (oposição, causa, condição, concessão).\n- **Deslocamento de termos:** verifique **vírgulas** e **crase**; o deslocamento do adjunto adverbial exige vírgula.\n- **Substituição de termos** por sinônimos ou pronomes: confira **regência**, **concordância** e **referência** (a quem o pronome se refere).\n- **Orações adjetivas** restritivas e explicativas **não** são equivalentes.\n- **Negação:** *Não serão eliminados os que não...* altera o sentido em relação a *Serão eliminados os que não...*.\n\n### Significação das palavras\n\n**Sinonímia, antonímia, paronímia, homonímia, polissemia, hiperonímia/hiponímia**; **denotação e conotação**; **figuras de linguagem** (metáfora, metonímia, antítese, hipérbole, eufemismo, ironia, personificação).\n\n> **Atenção da banca:** a reescrita que **troca o conectivo** por outro de valor diferente é a armadilha clássica.\n\n> **Memorize:** reescrever é preservar o **sentido**, a **ordem das relações lógicas** e a **norma-padrão**."
+    },
+    {
+      "titulo": "Redação oficial (Manual de Redação da Presidência da República)",
+      "resumo": "### Redação oficial\n\nSegundo o **Manual de Redação da Presidência da República**, a redação oficial deve seguir os princípios de **impessoalidade, clareza, concisão, formalidade, uniformidade e uso da norma-padrão**. **Não** comporta marcas de pessoalidade, regionalismos, gírias nem linguagem rebuscada ou burocrática.\n\n**Atos de comunicação:** **ofício** (comunicação entre autoridades e destinatários externos), **memorando** (comunicação interna), **requerimento**, **ata**, **mensagem**, **telegrama**, **e-mail** e **exposição de motivos**.\n\n**Estrutura básica do ofício:** timbre, identificação (tipo, numeração e sigla do órgão), local e data, destinatário, assunto, vocativo, texto, fecho e assinatura.\n\n**Pronomes de tratamento:** concordam na **terceira pessoa** (*Vossa Excelência solicitou...*). Emprega-se **Vossa** quando se **fala com** a pessoa (*Vossa Excelência determinou...*) e **Sua** quando se **fala sobre** ela (*Sua Excelência, o Governador, determinou...*). **Vossa Excelência**: Presidente da República, ministros, governadores, deputados, senadores, juízes, oficiais-generais. **Vossa Senhoria**: demais autoridades e particulares. **Vossa Magnificência**: reitores.\n\n**Vocativo:** *Senhor Governador,* (conforme o cargo; o Manual não adota mais *Excelentíssimo Senhor*).\n\n**Fechos (Manual de 2018):** **Respeitosamente**, para autoridades **superiores**; **Atenciosamente**, para autoridades de **mesma hierarquia ou inferiores**.\n\n**Siglas e abreviaturas:** na primeira menção, escreve-se por extenso e a sigla entre parênteses.\n\n> **Atenção da banca:** o texto oficial é **impessoal** (evita *eu acho, acredito*) e **não** admite abreviações pouco conhecidas.\n\n> **Memorize:** Vossa = falar **com**; Sua = falar **sobre**; verbo sempre na 3ª pessoa."
+    }
+  ],
+  "questoes": [
+    {
+      "topico": "Concordância, regência, crase e colocação pronominal",
+      "enunciado": "Assinale a opção em que a concordância verbal está de acordo com a norma-padrão da língua portuguesa.",
+      "alternativas": [
+        "Fazem dois anos que o edital foi publicado.",
+        "Houveram muitas inscrições no último dia.",
+        "Faz dois anos que o edital foi publicado.",
+        "Existe muitos candidatos para poucas vagas.",
+        "Devem haver mais vagas no próximo concurso."
+      ],
+      "gabarito": "C",
+      "comentario": "O verbo fazer, indicando tempo decorrido, é impessoal e fica na terceira pessoa do singular. Haver no sentido de existir também é impessoal (o correto seria 'Houve muitas inscrições'); o verbo existir concorda com o sujeito (existem muitos candidatos); e, na locução 'deve haver', o auxiliar acompanha o verbo impessoal e permanece no singular.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Concordância, regência, crase e colocação pronominal",
+      "enunciado": "Assinale a opção em que o emprego do sinal indicativo de crase está correto.",
+      "alternativas": [
+        "Os candidatos foram à pé até o local da prova.",
+        "Refiro-me à qualquer candidato que tenha dúvidas.",
+        "O escrivão entregou o laudo à ele.",
+        "O concurso foi anunciado à partir de segunda-feira.",
+        "Os documentos foram entregues às pressas."
+      ],
+      "gabarito": "E",
+      "comentario": "Em 'às pressas' há locução adverbial feminina, em que o acento grave é obrigatório. Não há crase diante de palavra masculina ('a pé'), de pronome indefinido ('qualquer'), de pronome pessoal ('ele') nem na expressão 'a partir de'.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Concordância, regência, crase e colocação pronominal",
+      "enunciado": "Assinale a opção em que a regência verbal está de acordo com a norma-padrão.",
+      "alternativas": [
+        "Prefiro estudar do que trabalhar.",
+        "O candidato assistiu ao julgamento do recurso.",
+        "O servidor namorava com a colega de repartição.",
+        "Aspiro o cargo de agente de polícia.",
+        "Chegamos no fórum às oito horas da manhã."
+      ],
+      "gabarito": "B",
+      "comentario": "Assistir, no sentido de presenciar, exige a preposição 'a'. Preferir pede a preposição 'a' ('prefiro estudar a trabalhar'); namorar é transitivo direto; aspirar, no sentido de almejar, rege 'a' ('aspiro ao cargo'); e chegar exige 'a' ('chegamos ao fórum').",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Concordância, regência, crase e colocação pronominal",
+      "enunciado": "Assinale a opção em que a colocação do pronome átono está de acordo com a norma-padrão.",
+      "alternativas": [
+        "Me entregue o documento, por favor.",
+        "Nunca entregaram-se ao cansaço.",
+        "Ninguém tinha-lhe avisado do prazo.",
+        "Não se esqueça de assinar o termo de posse.",
+        "Alguém disse-lhe a verdade sobre o caso."
+      ],
+      "gabarito": "D",
+      "comentario": "A palavra de negação atrai o pronome, que fica em próclise ('não se esqueça'). Na norma-padrão, não se inicia a oração com pronome átono; as palavras 'nunca', 'ninguém' e 'alguém' também são atrativas e exigem a próclise ('nunca se entregaram', 'ninguém lhe tinha avisado', 'alguém lhe disse').",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Ortografia oficial e acentuação gráfica",
+      "enunciado": "Assinale a opção em que todas as palavras estão grafadas de acordo com a ortografia oficial.",
+      "alternativas": [
+        "exceção, ascensão, concessão",
+        "excessão, ascensão, concessão",
+        "exeção, ascensão, concessão",
+        "exceção, ascenção, concessão",
+        "exceção, ascensão, consessão"
+      ],
+      "gabarito": "A",
+      "comentario": "As grafias oficiais são 'exceção' (de exceto, com c), 'ascensão' (de ascender, com sc e s) e 'concessão' (de conceder, com ss). Nas demais opções aparecem 'excessão', 'exeção', 'ascenção' e 'consessão', todas incorretas.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Compreensão e interpretação de textos",
+      "enunciado": "Considere o trecho: 'A tecnologia ampliou o acesso à informação, mas não garantiu, por si só, a qualidade do que se consome.' Com base nesse trecho, assinale a opção correta.",
+      "alternativas": [
+        "O trecho afirma que a tecnologia piorou a qualidade da informação disponível.",
+        "O trecho conclui que o acesso à informação é irrelevante para a sociedade.",
+        "O trecho apresenta a qualidade da informação como consequência automática do acesso.",
+        "O trecho estabelece oposição entre a ampliação do acesso e a garantia de qualidade da informação consumida.",
+        "O trecho defende que a tecnologia restringiu o acesso à informação."
+      ],
+      "gabarito": "D",
+      "comentario": "O conectivo 'mas' marca oposição: houve ampliação do acesso, porém isso, por si só, não assegura qualidade. Não se pode concluir que a qualidade piorou, que o acesso é irrelevante, que a qualidade seja automática nem que o acesso tenha sido restringido; tais ideias extrapolam ou invertem o texto.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Coesão e coerência textuais",
+      "enunciado": "No período 'O candidato estudou muito; entretanto, não foi aprovado', o termo 'entretanto' pode ser substituído, sem prejuízo do sentido, por",
+      "alternativas": [
+        "portanto.",
+        "contudo.",
+        "porque.",
+        "além disso.",
+        "logo."
+      ],
+      "gabarito": "B",
+      "comentario": "'Entretanto' é conjunção adversativa e expressa oposição entre estudar muito e não ser aprovado; 'contudo' tem o mesmo valor. 'Portanto' e 'logo' indicam conclusão, 'porque' indica causa e 'além disso' indica adição.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Morfossintaxe: classes de palavras, termos da oração e pontuação",
+      "enunciado": "No período 'O agente entregou o relatório ao delegado', os termos 'o relatório' e 'ao delegado' exercem, respectivamente, a função sintática de",
+      "alternativas": [
+        "sujeito e objeto direto.",
+        "objeto indireto e adjunto adnominal.",
+        "complemento nominal e objeto indireto.",
+        "predicativo do sujeito e adjunto adverbial.",
+        "objeto direto e objeto indireto."
+      ],
+      "gabarito": "E",
+      "comentario": "O verbo 'entregar' é transitivo direto e indireto: 'o relatório' é o que se entrega (complemento sem preposição, objeto direto) e 'ao delegado' é a quem se entrega (complemento com preposição, objeto indireto).",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Morfossintaxe: classes de palavras, termos da oração e pontuação",
+      "enunciado": "Assinale a opção em que a pontuação está correta.",
+      "alternativas": [
+        "Os candidatos, farão a prova objetiva em março.",
+        "O delegado disse, que o prazo havia acabado.",
+        "Em março de 2027, os candidatos farão a prova objetiva.",
+        "Maria, e João foram aprovados no concurso.",
+        "Levei, canetas, lápis e borrachas para a prova."
+      ],
+      "gabarito": "C",
+      "comentario": "O adjunto adverbial deslocado para o início da frase é isolado por vírgula. Não se separa o sujeito do verbo, o verbo de seu complemento oracional, os sujeitos ligados por 'e' quando formam um sujeito composto, nem o verbo do primeiro elemento da enumeração.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Reescrita de frases e significação das palavras",
+      "enunciado": "Assinale a opção que reescreve o período 'Os candidatos que não apresentarem o documento serão eliminados' mantendo o sentido original e a correção gramatical.",
+      "alternativas": [
+        "Serão eliminados os candidatos que deixarem de apresentar o documento.",
+        "Os candidatos serão eliminados, desde que apresentem o documento.",
+        "Os candidatos que apresentarem o documento serão eliminados.",
+        "Será eliminado os candidatos que não apresentarem o documento.",
+        "Não serão eliminados os candidatos que não apresentarem o documento."
+      ],
+      "gabarito": "A",
+      "comentario": "A reescrita preserva a mesma condição de eliminação: não apresentar o documento. As demais invertem o sentido (eliminação de quem apresenta, ou de quem não é eliminado) ou contêm erro de concordância ('será eliminado os candidatos' em vez de 'serão eliminados').",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Redação oficial (Manual de Redação da Presidência da República)",
+      "enunciado": "De acordo com o Manual de Redação da Presidência da República, quanto ao emprego dos pronomes de tratamento, assinale a opção correta.",
+      "alternativas": [
+        "A concordância é feita na segunda pessoa do plural, por respeito à autoridade.",
+        "A forma 'Sua Excelência' é empregada sempre que se dirige diretamente ao interlocutor.",
+        "O pronome 'Vossa Senhoria' é de uso exclusivo para o Presidente da República.",
+        "O pronome 'Vossa Magnificência' é de uso exclusivo para ministros de Estado.",
+        "A concordância é feita na terceira pessoa, empregando-se 'Vossa' ao falar com a autoridade e 'Sua' ao falar sobre ela."
+      ],
+      "gabarito": "E",
+      "comentario": "Os pronomes de tratamento levam o verbo à terceira pessoa. Usa-se 'Vossa' quando se fala diretamente com a pessoa e 'Sua' quando se fala a respeito dela. 'Vossa Senhoria' é de uso geral e 'Vossa Magnificência' é o tratamento dado a reitores.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Redação oficial (Manual de Redação da Presidência da República)",
+      "enunciado": "De acordo com o Manual de Redação da Presidência da República (edição de 2018), quanto aos fechos das comunicações oficiais, é correto afirmar que",
+      "alternativas": [
+        "'Respeitosamente' é empregado para autoridades superiores, e 'Atenciosamente', para autoridades de mesma hierarquia ou inferiores.",
+        "'Atenciosamente' é empregado apenas para o Presidente da República.",
+        "'Respeitosamente' é empregado apenas para destinatários particulares.",
+        "os fechos devem ser variados conforme o grau de simpatia do remetente.",
+        "o fecho foi abolido, não se admitindo mais saudação final nas comunicações oficiais."
+      ],
+      "gabarito": "A",
+      "comentario": "A edição de 2018 simplificou os fechos: 'Respeitosamente' para autoridades superiores e 'Atenciosamente' para as de mesma hierarquia ou inferiores. Os fechos não variam conforme a afinidade pessoal nem foram abolidos.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Tipologia e gêneros textuais",
+      "enunciado": "Texto cujo objetivo principal é defender uma tese e convencer o leitor por meio de argumentos é classificado, quanto à sequência textual predominante, como",
+      "alternativas": [
+        "narrativo.",
+        "descritivo.",
+        "dissertativo-argumentativo.",
+        "injuntivo.",
+        "dissertativo-expositivo."
+      ],
+      "gabarito": "C",
+      "comentario": "O texto dissertativo-argumentativo defende um ponto de vista e busca convencer o leitor. O narrativo relata fatos, o descritivo caracteriza, o injuntivo instrui ou ordena, e o expositivo apenas apresenta e explica, sem defender tese.",
+      "dificuldade": "facil"
+    }
+  ]
+}

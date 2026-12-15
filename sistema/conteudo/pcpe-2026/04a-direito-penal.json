@@ -1,0 +1,180 @@
+{
+  "disciplina": "Noções de Direito — Direito Penal",
+  "ordem": 4,
+  "cargos": [
+    "Agente de Polícia",
+    "Escrivão de Polícia"
+  ],
+  "topicos": [
+    {
+      "titulo": "Princípios básicos do Direito Penal",
+      "resumo": "### Princípios do Direito Penal\n\n- **Legalidade (art. 1º, CP; art. 5º, XXXIX, CF):** não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal. Desdobra-se em **reserva legal** (só lei formal em sentido estrito define crimes e penas), **anterioridade**, **taxatividade** (lei clara e precisa) e **proibição de analogia *in malam partem***.\n- **Irretroatividade da lei penal mais gravosa**; **retroatividade da lei mais benéfica** (art. 5º, XL, CF).\n- **Intervenção mínima:** o Direito Penal é a *ultima ratio*. Dela decorrem a **fragmentariedade** (só protege alguns bens, contra certas ofensas) e a **subsidiariedade**.\n- **Lesividade (ofensividade):** não há crime sem lesão ou perigo concreto a bem jurídico de terceiro.\n- **Culpabilidade:** não há pena sem culpa; vedada a responsabilidade penal objetiva.\n- **Humanidade:** vedadas penas cruéis, de morte (salvo guerra declarada), perpétuas, de banimento e trabalhos forçados.\n- **Proporcionalidade:** a pena deve ser proporcional à gravidade do fato.\n- **Insignificância (bagatela):** afasta a **tipicidade material**. Requisitos fixados pelo STF: **mínima ofensividade da conduta, nenhuma periculosidade social da ação, reduzidíssimo grau de reprovabilidade do comportamento e inexpressividade da lesão jurídica**.\n- **Pessoalidade (intranscendência):** a pena não passa da pessoa do condenado.\n\n> **Atenção da banca:** a insignificância exclui a **tipicidade material** (e portanto o fato é atípico), não a ilicitude ou a culpabilidade.\n\n> **Memorize:** legalidade = lei, anterior, escrita, estrita e certa; analogia só em favor do réu."
+    },
+    {
+      "titulo": "Crime e contravenção: teoria do crime, tentativa, concurso de pessoas e penas",
+      "resumo": "### Teoria do crime e penas\n\n**Crime x contravenção:** pela LICP, **crime** é infração com pena de **reclusão ou detenção**, isolada, alternativa ou cumulativamente com multa; **contravenção** tem **prisão simples e/ou multa**.\n\n**Conceito analítico (teoria tripartida, majoritária):** crime = **fato típico + ilícito + culpável**.\n- **Fato típico:** conduta (dolosa ou culposa), resultado, nexo causal e tipicidade.\n- **Dolo** (art. 18, I): **direto** (quer o resultado) ou **eventual** (assume o risco de produzi-lo). **Culpa:** **imprudência, negligência ou imperícia** — só há crime culposo se previsto em lei.\n- **Ilicitude — causas de exclusão (art. 23):** **estado de necessidade, legítima defesa, estrito cumprimento do dever legal e exercício regular de direito**.\n  - **Legítima defesa (art. 25):** repelir **injusta agressão, atual ou iminente**, a direito próprio ou alheio, usando **moderadamente** dos **meios necessários**. Considera-se também em legítima defesa o **agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém** durante a prática de crimes.\n- **Culpabilidade:** **imputabilidade** (menores de 18 anos são inimputáveis), **potencial consciência da ilicitude** e **exigibilidade de conduta diversa**.\n\n**Tentativa (art. 14, II):** início da execução sem consumação por circunstâncias alheias à vontade; pena **reduzida de 1/3 a 2/3**. **Desistência voluntária e arrependimento eficaz (art. 15):** o agente responde só pelos atos já praticados. **Arrependimento posterior (art. 16):** reparação do dano ou restituição da coisa **até o recebimento da denúncia**, em crime **sem violência ou grave ameaça**; redução de **1/3 a 2/3**. **Crime impossível (art. 17):** meio absolutamente ineficaz ou objeto absolutamente impróprio.\n\n**Concurso de pessoas (art. 29):** quem concorre para o crime incide nas penas a ele cominadas, **na medida de sua culpabilidade** (teoria monista temperada).\n\n**Penas:** privativas de liberdade (**reclusão**: fechado, semiaberto ou aberto; **detenção**: semiaberto ou aberto, salvo necessidade de transferência ao fechado), **restritivas de direitos** e **multa**. **Regime inicial (art. 33, §2º):** pena **> 8 anos** → fechado; **> 4 e ≤ 8** (não reincidente) → semiaberto; **≤ 4** (não reincidente) → aberto. **Dosimetria trifásica (art. 68):** pena-base → agravantes/atenuantes → causas de aumento e diminuição.\n\n> **Atenção da banca:** dolo eventual **não** é culpa consciente: no dolo eventual o agente **aceita** o resultado.\n\n> **Memorize:** crime = fato típico + ilícito + culpável; tentativa reduz de 1/3 a 2/3."
+    },
+    {
+      "titulo": "Aplicação da lei penal no tempo e no espaço",
+      "resumo": "### Lei penal no tempo\n\n- **Tempus regit actum (art. 4º):** considera-se praticado o crime **no momento da ação ou omissão**, ainda que outro seja o do resultado (**teoria da atividade**).\n- **Abolitio criminis (art. 2º):** lei posterior que **deixa de considerar o fato como crime** faz cessar a execução e os **efeitos penais** da condenação (permanecem os efeitos civis).\n- **Novatio legis in mellius:** lei posterior mais favorável **retroage**, inclusive sobre a **coisa julgada**. **Novatio legis in pejus:** não retroage.\n- **Leis temporárias e excepcionais (art. 3º):** são **ultra-ativas** — aplicam-se aos fatos praticados durante sua vigência, ainda que cessadas as circunstâncias.\n- **Súmula 711 do STF:** a lei penal mais grave aplica-se ao **crime continuado ou permanente** se a sua vigência é anterior à cessação da continuidade ou da permanência.\n\n### Lei penal no espaço\n\n- **Territorialidade temperada (art. 5º):** aplica-se a lei brasileira aos crimes cometidos no território nacional, **sem prejuízo de convenções, tratados e regras de direito internacional**.\n- **Lugar do crime (art. 6º):** **teoria da ubiquidade** — lugar da ação ou omissão, no todo ou em parte, bem como onde se produziu ou deveria produzir-se o resultado.\n- **Extraterritorialidade (art. 7º):**\n  - **incondicionada:** crimes contra a vida ou a liberdade do **Presidente da República**; contra o patrimônio ou a fé pública da União, Estado, Município e entidades públicas; **contra a administração pública, por quem está a seu serviço**; e de **genocídio**, quando o agente for brasileiro ou domiciliado no Brasil;\n  - **condicionada:** crimes que, por tratado, o Brasil se obrigou a reprimir; praticados por brasileiro; praticados em aeronaves ou embarcações brasileiras privadas, quando em território estrangeiro e aí não julgados.\n\n> **Atenção da banca:** tempo do crime = **ação** (atividade); lugar do crime = **ubiquidade**.\n\n> **Memorize:** lei mais benéfica retroage sempre; a mais grave nunca."
+    },
+    {
+      "titulo": "Crimes contra a pessoa",
+      "resumo": "### Crimes contra a pessoa (Título I do CP)\n\n**Contra a vida:**\n- **Homicídio simples (art. 121):** reclusão de **6 a 20 anos**. **Qualificado (§2º):** reclusão de **12 a 30 anos** — motivo torpe ou fútil, meio cruel ou insidioso, recurso que dificulte ou impossibilite a defesa, para assegurar a execução, ocultação, impunidade ou vantagem de outro crime, e **homicídio funcional** (contra autoridade ou agente de segurança pública e integrantes do sistema prisional, em razão da função, ou contra seus familiares). O **homicídio qualificado é crime hediondo**.\n- **Feminicídio (art. 121-A):** matar mulher por **razões da condição do sexo feminino**, ou seja, em contexto de **violência doméstica e familiar** ou de **menosprezo ou discriminação à condição de mulher**. É tipo **autônomo**, com reclusão de **20 a 40 anos**.\n- **Infanticídio (art. 123):** mãe que mata o próprio filho, **durante o parto ou logo após**, sob a influência do estado puerperal. **Aborto (arts. 124 a 128):** é lícito o aborto necessário (risco de vida da gestante) e o decorrente de estupro; o STF admite a interrupção de gestação de feto anencéfalo (ADPF 54).\n- **Induzimento, instigação ou auxílio a suicídio ou automutilação (art. 122).**\n\n**Lesão corporal (art. 129):** leve (detenção, 3 meses a 1 ano); **grave** (incapacidade para ocupações habituais por mais de 30 dias, perigo de vida, debilidade permanente, aceleração do parto); **gravíssima** (incapacidade permanente, enfermidade incurável, perda ou inutilização de membro, sentido ou função, deformidade permanente, aborto); **seguida de morte** (preterdolo).\n\n**Periclitação da vida e da saúde:** perigo de contágio, abandono de incapaz, **omissão de socorro (art. 135)**.\n\n**Contra a honra (arts. 138 a 140):** **calúnia** (imputar falsamente **fato definido como crime**), **difamação** (imputar **fato ofensivo à reputação**) e **injúria** (ofender a **dignidade ou o decoro**). Calúnia e difamação atingem a honra **objetiva**; a injúria, a **subjetiva**.\n\n**Contra a liberdade individual:** constrangimento ilegal (146), ameaça (147), sequestro e cárcere privado (148), violação de domicílio (150).\n\n> **Atenção da banca:** só a **calúnia** exige imputação de fato **definido como crime**; a difamação trata de fato **ofensivo**, ainda que não criminoso.\n\n> **Memorize:** homicídio 6–20; qualificado 12–30; feminicídio 20–40 (art. 121-A)."
+    },
+    {
+      "titulo": "Crimes contra o patrimônio",
+      "resumo": "### Crimes contra o patrimônio\n\n- **Furto (art. 155):** subtrair, para si ou para outrem, **coisa alheia móvel**; reclusão de **1 a 4 anos** e multa. **Qualificado (§4º, reclusão de 2 a 8 anos):** destruição ou rompimento de obstáculo, abuso de confiança, fraude, escalada ou destreza, chave falsa, concurso de duas ou mais pessoas. **Furto de veículo levado para outro Estado ou exterior (§5º):** reclusão de 3 a 8 anos.\n- **Roubo (art. 157):** subtrair coisa alheia móvel **mediante grave ameaça ou violência a pessoa**, ou depois de havê-la, por qualquer meio, reduzido à impossibilidade de resistência; reclusão de **4 a 10 anos** e multa. **Roubo impróprio (§1º):** a violência ou grave ameaça é empregada **logo depois** da subtração, para assegurar a impunidade ou a detenção da coisa. **Causas de aumento (§2º):** concurso de pessoas, vítima em serviço de transporte de valores, veículo levado para outro Estado ou exterior, restrição da liberdade da vítima e outras. **Com arma de fogo (§2º-A):** aumento de **2/3**. **Lesão grave (§3º, I):** reclusão de 7 a 18 anos; **latrocínio — morte (§3º, II):** reclusão de **20 a 30 anos** (hediondo).\n- **Extorsão (art. 158):** constranger alguém, mediante violência ou grave ameaça, com o intuito de obter vantagem econômica indevida, a fazer, tolerar que se faça ou deixar de fazer alguma coisa. **Sequestro relâmpago (§3º):** restrição da liberdade da vítima como condição necessária para a obtenção da vantagem. **Extorsão mediante sequestro (art. 159):** reclusão de 8 a 15 anos (**hediondo**).\n- **Estelionato (art. 171):** obter vantagem ilícita, induzindo ou mantendo alguém em erro, mediante **artifício, ardil ou qualquer outro meio fraudulento**; reclusão de 1 a 5 anos e multa. Como regra, a ação penal é **pública condicionada à representação**.\n- **Apropriação indébita (art. 168):** a posse é **lícita** e **desvigiada**; o dolo surge **depois**. **Receptação (art. 180):** adquirir, receber, transportar, conduzir ou ocultar, em proveito próprio ou alheio, coisa que sabe ser produto de crime; reclusão de 1 a 4 anos e multa.\n\n> **Atenção da banca:** no furto não há violência nem grave ameaça; no roubo há. Se a violência ocorre **após a subtração**, para garantir a impunidade, é **roubo impróprio**.\n\n> **Memorize:** furto 1–4; roubo 4–10; latrocínio 20–30; receptação 1–4."
+    },
+    {
+      "titulo": "Crimes contra a dignidade sexual",
+      "resumo": "### Crimes contra a dignidade sexual (Título VI do CP)\n\n- **Estupro (art. 213):** constranger alguém, mediante **violência ou grave ameaça**, a ter **conjunção carnal** ou a praticar ou permitir que com ele se pratique **outro ato libidinoso**; reclusão de **6 a 10 anos**. Qualquer pessoa pode ser sujeito ativo ou passivo. É **hediondo**.\n- **Estupro de vulnerável (art. 217-A):** ter conjunção carnal ou praticar outro ato libidinoso com **menor de 14 anos** (reclusão de **8 a 15 anos**). Incorre na mesma pena quem pratica o ato com alguém que, por enfermidade ou deficiência mental, **não tem o necessário discernimento**, ou que, **por qualquer outra causa, não pode oferecer resistência**. A **Súmula 593 do STJ** afirma que o crime se configura com a conjunção carnal ou outro ato libidinoso com menor de 14 anos, sendo **irrelevante o consentimento da vítima, a experiência sexual anterior ou a existência de relacionamento amoroso com o agente**. É **hediondo**.\n- **Violação sexual mediante fraude (art. 215)**: conjunção carnal ou ato libidinoso com alguém, mediante fraude ou outro meio que impeça ou dificulte a livre manifestação de vontade.\n- **Importunação sexual (art. 215-A):** praticar contra alguém, **sem a sua anuência**, ato libidinoso com o objetivo de satisfazer a própria lascívia ou a de terceiro; reclusão de **1 a 5 anos**, **se o ato não constitui crime mais grave**.\n- **Assédio sexual (art. 216-A):** constranger alguém com o intuito de obter **vantagem ou favorecimento sexual**, prevalecendo-se o agente da condição de **superior hierárquico ou ascendência** inerentes ao exercício de emprego, cargo ou função.\n- **Ação penal:** nos crimes contra a dignidade sexual, a ação penal é **pública incondicionada**.\n\n> **Atenção da banca:** o estupro **não** exige conjunção carnal: qualquer ato libidinoso diverso, mediante violência ou grave ameaça, o configura.\n\n> **Memorize:** estupro = 6–10; estupro de vulnerável (menor de 14) = 8–15, consentimento irrelevante."
+    },
+    {
+      "titulo": "Crimes contra a administração pública",
+      "resumo": "### Crimes contra a administração pública (Título XI do CP)\n\n**Conceito de funcionário público (art. 327):** quem, embora transitoriamente ou sem remuneração, exerce **cargo, emprego ou função pública**. Equipara-se a quem trabalha em **entidade paraestatal** ou em empresa prestadora de **serviço contratada ou conveniada** para a execução de atividade típica da Administração.\n\n**Praticados por funcionário público contra a administração em geral:**\n- **Peculato (art. 312):** apropriar-se de dinheiro, valor ou outro bem móvel, público ou particular, de que tem a **posse em razão do cargo**, ou desviá-lo; reclusão de **2 a 12 anos** e multa. **Peculato-furto (§1º):** subtrair, valendo-se da facilidade que a qualidade de funcionário lhe proporciona. **Peculato culposo (§2º).** A **reparação do dano**, no peculato culposo, antes da sentença irrecorrível, **extingue a punibilidade**; se posterior, reduz a pena pela metade.\n- **Concussão (art. 316):** **exigir**, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida; reclusão de 2 a 12 anos e multa.\n- **Corrupção passiva (art. 317):** **solicitar ou receber**, para si ou para outrem, vantagem indevida, ou **aceitar promessa** de tal vantagem; reclusão de **2 a 12 anos** e multa.\n- **Prevaricação (art. 319):** retardar ou deixar de praticar, indevidamente, ato de ofício, ou praticá-lo contra disposição expressa de lei, **para satisfazer interesse ou sentimento pessoal**; detenção de 3 meses a 1 ano e multa.\n\n**Praticados por particular contra a administração:**\n- **Resistência (art. 329):** opor-se à execução de ato legal, mediante **violência ou ameaça** a funcionário competente ou a quem lhe esteja prestando auxílio.\n- **Desobediência (art. 330):** desobedecer a ordem legal de funcionário público.\n- **Desacato (art. 331):** desacatar funcionário público no exercício da função ou em razão dela (o STF considerou o tipo **compatível com a Constituição**).\n- **Corrupção ativa (art. 333):** **oferecer ou prometer** vantagem indevida a funcionário público para determiná-lo a praticar, omitir ou retardar ato de ofício.\n\n> **Atenção da banca:** na **concussão** o funcionário **exige**; na corrupção passiva, **solicita ou recebe** (sem exigência). A corrupção ativa é crime de **particular**.\n\n> **Memorize:** peculato, concussão e corrupção passiva = 2–12 anos."
+    }
+  ],
+  "questoes": [
+    {
+      "topico": "Princípios básicos do Direito Penal",
+      "enunciado": "Acerca dos princípios do direito penal, assinale a opção correta.",
+      "alternativas": [
+        "O princípio da legalidade admite o uso de analogia para ampliar o alcance do tipo penal incriminador, desde que haja lacuna.",
+        "O princípio da intervenção mínima autoriza o legislador a criminalizar qualquer lesão a bem jurídico, ainda que de pequena monta.",
+        "A aplicação do princípio da insignificância afasta a tipicidade material da conduta, tornando o fato atípico.",
+        "O princípio da culpabilidade admite a responsabilização penal objetiva em crimes de perigo abstrato.",
+        "Em razão do princípio da pessoalidade, a pena pode ser estendida aos herdeiros até o limite do patrimônio transferido."
+      ],
+      "gabarito": "C",
+      "comentario": "A insignificância afasta a tipicidade material, e por isso o fato é atípico. A analogia *in malam partem* é vedada em decorrência da legalidade; a intervenção mínima, ao contrário, restringe a criminalização ao que for necessário (ultima ratio); a culpabilidade veda a responsabilidade penal objetiva; e a intranscendência da pena impede que ela passe da pessoa do condenado (a obrigação de reparar o dano e o perdimento de bens podem ser estendidos aos sucessores, nos limites do patrimônio transferido, mas não a pena).",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Crime e contravenção: teoria do crime, tentativa, concurso de pessoas e penas",
+      "enunciado": "Um agente de segurança pública, em ação para a libertação de vítima mantida refém durante a prática de crime, repele risco de agressão a essa vítima, causando lesões em um dos criminosos. Nessa situação, segundo o Código Penal, o agente",
+      "alternativas": [
+        "age em estado de necessidade agressivo, que exclui a culpabilidade.",
+        "age em exercício regular de direito, mas responde pelo excesso culposo.",
+        "responde por lesão corporal, mas com pena reduzida pelo privilégio.",
+        "age em legítima defesa putativa, que exclui o dolo.",
+        "age em legítima defesa, que exclui a ilicitude da conduta."
+      ],
+      "gabarito": "E",
+      "comentario": "O art. 25, parágrafo único, do CP considera em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes. A legítima defesa é causa de exclusão da ilicitude. As demais alternativas apontam figuras inadequadas à hipótese descrita (a conduta é reconhecida expressamente como legítima defesa, e não há erro quanto à situação de fato).",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Crime e contravenção: teoria do crime, tentativa, concurso de pessoas e penas",
+      "enunciado": "Um condenado por crime de roubo à pena de 6 anos de reclusão, não reincidente, deverá iniciar o cumprimento da pena em regime",
+      "alternativas": [
+        "aberto, pois a pena não supera oito anos.",
+        "semiaberto, nos termos do art. 33, §2º, do Código Penal, observadas as circunstâncias judiciais.",
+        "fechado, pois o roubo é crime praticado com violência ou grave ameaça.",
+        "aberto, desde que haja substituição por penas restritivas de direitos.",
+        "fechado, em razão da natureza hedionda do roubo simples."
+      ],
+      "gabarito": "B",
+      "comentario": "Para o não reincidente, a pena superior a 4 e não excedente a 8 anos pode ser cumprida inicialmente em regime semiaberto (art. 33, §2º, b, do CP). O regime aberto exige pena igual ou inferior a 4 anos. O regime fechado inicial é para pena superior a 8 anos ou nos casos em que as circunstâncias do art. 59 o justifiquem (com fundamentação adequada). O roubo simples não é crime hediondo.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Aplicação da lei penal no tempo e no espaço",
+      "enunciado": "Com relação à aplicação da lei penal, assinale a opção correta.",
+      "alternativas": [
+        "A lei penal mais benéfica não retroage quando já houver sentença penal condenatória transitada em julgado.",
+        "Considera-se lugar do crime exclusivamente aquele em que se produziu o resultado.",
+        "A lei excepcional ou temporária deixa de se aplicar aos fatos praticados durante sua vigência após cessadas as circunstâncias que a determinaram.",
+        "Considera-se praticado o crime no momento da ação ou omissão, ainda que outro seja o momento do resultado.",
+        "O Brasil adota o princípio da extraterritorialidade absoluta, sendo irrelevante o local de prática do crime."
+      ],
+      "gabarito": "D",
+      "comentario": "Art. 4º do CP: teoria da atividade quanto ao tempo do crime. A lei mais benéfica retroage, mesmo diante de sentença transitada em julgado (art. 2º, parágrafo único); o lugar do crime segue a teoria da ubiquidade (art. 6º); leis temporárias e excepcionais são ultra-ativas (art. 3º); e a territorialidade é a regra, com extraterritorialidade apenas nas hipóteses do art. 7º.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Crimes contra a pessoa",
+      "enunciado": "Acerca dos crimes contra a honra, assinale a opção correta.",
+      "alternativas": [
+        "A calúnia consiste em imputar falsamente a alguém fato definido como crime.",
+        "A difamação consiste em imputar a alguém a prática de fato definido como crime, ainda que verdadeiro.",
+        "A injúria consiste em imputar a alguém fato ofensivo à reputação, atingindo a honra objetiva.",
+        "A calúnia atinge a honra subjetiva, relacionada ao sentimento da vítima sobre si mesma.",
+        "A difamação exige que a imputação seja falsa e se refira a fato criminoso."
+      ],
+      "gabarito": "A",
+      "comentario": "Calúnia (art. 138): imputar falsamente fato definido como crime. Difamação (art. 139): imputar fato ofensivo à reputação, atingindo a honra objetiva, sem exigir que o fato seja criminoso. Injúria (art. 140): ofensa à dignidade ou ao decoro, atingindo a honra subjetiva. Por isso a calúnia atinge a honra objetiva e a difamação não exige imputação de crime.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Crimes contra a pessoa",
+      "enunciado": "Em relação aos crimes contra a vida, assinale a opção correta.",
+      "alternativas": [
+        "O feminicídio é circunstância qualificadora do homicídio, com pena de 12 a 30 anos, prevista no art. 121, §2º, do CP.",
+        "O homicídio simples tem pena de reclusão de 12 a 30 anos, sendo qualificado o praticado por mais de uma pessoa.",
+        "O infanticídio caracteriza-se pela morte de recém-nascido praticada por qualquer pessoa durante o parto.",
+        "O homicídio praticado por motivo torpe é qualificado e sujeita o autor à pena de reclusão de 12 a 30 anos.",
+        "O homicídio qualificado não é considerado crime hediondo, ao contrário do homicídio praticado em atividade típica de grupo de extermínio."
+      ],
+      "gabarito": "D",
+      "comentario": "O motivo torpe qualifica o homicídio (art. 121, §2º, I), com pena de reclusão de 12 a 30 anos. O feminicídio é tipo autônomo (art. 121-A), com reclusão de 20 a 40 anos; o homicídio simples tem pena de 6 a 20 anos e o concurso de pessoas não o qualifica; o infanticídio é crime próprio da mãe, sob influência do estado puerperal, durante o parto ou logo após; e o homicídio qualificado é hediondo.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Crimes contra o patrimônio",
+      "enunciado": "Após subtrair a bolsa de uma pessoa sem violência ou ameaça, o agente, ao ser perseguido por policiais, aponta a arma de fogo contra eles para assegurar a posse da bolsa e a fuga. Nessa situação, o agente praticou",
+      "alternativas": [
+        "furto simples em concurso material com ameaça.",
+        "roubo impróprio, com a incidência da causa de aumento pelo emprego de arma de fogo.",
+        "furto qualificado pelo emprego de arma de fogo.",
+        "roubo próprio, pois a violência foi empregada durante a fuga.",
+        "apenas resistência, pois a subtração já se consumara sem violência."
+      ],
+      "gabarito": "B",
+      "comentario": "O roubo impróprio (art. 157, §1º) ocorre quando a violência ou grave ameaça é empregada logo depois da subtração, para assegurar a impunidade do crime ou a detenção da coisa. Há incidência da majorante do emprego de arma de fogo (§2º-A). Não se trata de furto, pois o uso da grave ameaça converte a conduta em roubo; e não é roubo próprio, em que a violência antecede ou acompanha a subtração.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Crimes contra a dignidade sexual",
+      "enunciado": "Um adulto manteve relação sexual consentida com adolescente de 13 anos de idade, com quem mantinha relacionamento afetivo. Nessa situação, de acordo com o Código Penal e a jurisprudência do STJ,",
+      "alternativas": [
+        "o fato é atípico, em razão do consentimento da vítima e do relacionamento amoroso.",
+        "o agente praticou estupro simples, pois não houve violência real.",
+        "o agente praticou o crime de corrupção de menores, uma vez que a vítima é adolescente.",
+        "o fato admite perdão judicial, em razão da existência de vínculo afetivo.",
+        "o agente praticou estupro de vulnerável, sendo irrelevante o consentimento da vítima ou o relacionamento afetivo."
+      ],
+      "gabarito": "E",
+      "comentario": "A conjunção carnal ou outro ato libidinoso com menor de 14 anos configura estupro de vulnerável (art. 217-A), sendo irrelevantes o consentimento, a experiência sexual anterior e o relacionamento amoroso (Súmula 593 do STJ). A vulnerabilidade é presumida de forma absoluta, e não se aplica o tipo do estupro simples, que exige violência ou grave ameaça.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Crimes contra a administração pública",
+      "enunciado": "Um servidor público estadual exige de um particular determinada quantia em dinheiro para deixar de lavrar um auto de infração. Nessa situação hipotética, o servidor praticou o crime de",
+      "alternativas": [
+        "corrupção passiva, na modalidade de aceitar promessa.",
+        "prevaricação, pois deixou de praticar ato de ofício para satisfazer interesse pessoal.",
+        "concussão, pois exigiu vantagem indevida em razão da função.",
+        "peculato-desvio, pois desviou a verba que deveria ser arrecadada.",
+        "corrupção ativa, pois ofereceu vantagem ao particular."
+      ],
+      "gabarito": "C",
+      "comentario": "Na concussão (art. 316), o funcionário exige, em razão da função, vantagem indevida. Na corrupção passiva (art. 317), solicita ou recebe a vantagem, ou aceita promessa, sem exigência (conduta de pedir, e não de impor). A prevaricação visa satisfazer interesse ou sentimento pessoal, sem vantagem indevida; o peculato envolve a posse de bem em razão do cargo; e a corrupção ativa é praticada pelo particular.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Crimes contra a administração pública",
+      "enunciado": "Para os efeitos penais, considera-se funcionário público, nos termos do art. 327 do Código Penal,",
+      "alternativas": [
+        "quem exerce cargo, emprego ou função pública, ainda que transitoriamente ou sem remuneração.",
+        "apenas quem ocupa cargo efetivo, aprovado em concurso público.",
+        "somente o servidor estatutário ocupante de cargo de provimento efetivo.",
+        "quem exerce cargo público remunerado, excluídos os temporários e os comissionados.",
+        "apenas quem pertence à administração direta, excluindo-se as autarquias e entidades paraestatais."
+      ],
+      "gabarito": "A",
+      "comentario": "O art. 327 adota conceito amplo: considera-se funcionário público quem exerce cargo, emprego ou função pública, ainda que transitoriamente ou sem remuneração, e equipara-se a ele quem trabalha em entidade paraestatal ou em empresa prestadora de serviço contratada ou conveniada para a execução de atividade típica da Administração Pública. Esse conceito é mais amplo que o de servidor no direito administrativo.",
+      "dificuldade": "facil"
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "disciplina": "Noções de Direito — Processo Penal",
+  "ordem": 5,
+  "cargos": [
+    "Agente de Polícia",
+    "Escrivão de Polícia"
+  ],
+  "topicos": [
+    {
+      "titulo": "Lei processual penal no tempo e no espaço",
+      "resumo": "### Lei processual penal no espaço (CPP, art. 1º)\n\nO processo penal reger-se-á, em todo o território brasileiro, pelo CPP (**princípio da territorialidade**), ressalvados os tratados, as convenções e regras de direito internacional, as prerrogativas constitucionais do Presidente da República, Ministros de Estado nos crimes de responsabilidade, Ministros do STF e outras previstas na Constituição, e os crimes de responsabilidade e militares.\n\n### Lei processual penal no tempo (art. 2º)\n\nA lei processual penal aplicar-se-á **desde logo**, sem prejuízo da validade dos atos realizados sob a vigência da lei anterior (**tempus regit actum processual** / aplicação imediata). \n\n**Normas de natureza mista (híbrida):** contêm regras **processuais e penais** (ex.: as que tratam de **prisão, fiança, prescrição, perdão e ação penal**). Nesses casos, aplica-se o **critério da lei penal**: a lei mais gravosa **não retroage**, a mais benéfica **retroage**.\n\n**Interpretação:** a lei processual penal admite **interpretação extensiva** e **aplicação analógica**, bem como o suplemento dos **princípios gerais de direito** (art. 3º do CPP).\n\n> **Atenção da banca:** a regra da aplicação imediata vale para a lei **puramente processual**; para a **mista**, vale a regra da lei penal.\n\n> **Memorize:** lei processual = aplicação imediata; lei mista = benéfica retroage, gravosa não."
+    },
+    {
+      "titulo": "Inquérito policial",
+      "resumo": "### Inquérito policial (CPP, arts. 4º a 23)\n\n**Conceito e natureza:** procedimento **administrativo**, **inquisitório**, preparatório, presidido pelo **delegado de polícia**, destinado à apuração de **autoria e materialidade** de infração penal, para formar a *opinio delicti* do titular da ação penal. É **dispensável** (a ação penal pode ser proposta sem ele).\n\n**Características:** **escrito**, **sigiloso** (sigilo externo; o advogado tem acesso aos elementos já documentados, conforme a **Súmula Vinculante 14 do STF**), **inquisitivo**, **discricionário** (quanto à condução das diligências), **oficioso** (nos crimes de ação pública incondicionada) e **indisponível** (o delegado **não pode arquivar** o inquérito, art. 17).\n\n**Início do inquérito (art. 5º):** de **ofício** (portaria ou auto de prisão em flagrante); por **requisição do Ministério Público ou do juiz**; a **requerimento do ofendido**; por **representação** (nos crimes de ação condicionada). A denúncia anônima, por si só, não autoriza a instauração, mas serve como **notícia** para investigação preliminar.\n\n**Prazo (art. 10):** **10 dias**, se o indiciado estiver **preso** (contado da prisão), e **30 dias**, quando estiver **solto** (prorrogável pelo juiz). \n\n**Indiciamento:** ato **privativo do delegado de polícia**, por despacho fundamentado, mediante análise técnico-jurídica (Lei 12.830/2013, art. 2º, §6º).\n\n**Arquivamento:** é ato do **Ministério Público**, como titular da ação penal; **vício no inquérito não contamina a ação penal** (ele é peça informativa).\n\n**Diligências (art. 6º):** dirigir-se ao local, preservando o estado e a conservação das coisas; apreender objetos; colher provas; ouvir o ofendido, o indiciado e as testemunhas; determinar o exame de corpo de delito; ordenar a identificação do indiciado; averiguar a vida pregressa.\n\n> **Atenção da banca:** o inquérito é **inquisitório** (sem contraditório pleno), mas o investigado tem **direitos** (silêncio, assistência de advogado).\n\n> **Memorize:** 10 dias preso; 30 dias solto; delegado não arquiva; indiciamento = ato do delegado."
+    },
+    {
+      "titulo": "Provas e perícias",
+      "resumo": "### Provas (CPP, arts. 155 a 250)\n\n**Sistema de apreciação:** **livre convencimento motivado** (persuasão racional): o juiz forma sua convicção pela livre apreciação da prova produzida em contraditório judicial, **não podendo fundamentar sua decisão exclusivamente nos elementos informativos do inquérito**, ressalvadas as provas **cautelares, não repetíveis e antecipadas**.\n\n**Provas ilícitas (art. 157, CPP; art. 5º, LVI, CF):** são **inadmissíveis** as obtidas em violação a normas constitucionais ou legais; devem ser **desentranhadas**. **Teoria dos frutos da árvore envenenada:** as provas derivadas das ilícitas também são **contaminadas**, salvo se não evidenciado o nexo de causalidade ou se puderem ser obtidas por **fonte independente** (e se a descoberta fosse inevitável).\n\n**Exame de corpo de delito (art. 158):** **indispensável** quando a infração deixa vestígios, **não podendo supri-lo a confissão**. **Perícia (art. 159):** realizada, em regra, por **perito oficial**, portador de **diploma de curso superior**. A **cadeia de custódia** (arts. 158-A a 158-F) é o conjunto de procedimentos para manter e documentar a **história cronológica do vestígio**, desde seu reconhecimento até o descarte.\n\n**Interrogatório:** **direito de silêncio** (o silêncio não importa em confissão nem pode ser interpretado em prejuízo da defesa). **Confissão:** é **retratável** e **divisível**, e valorada em confronto com as demais provas.\n\n**Reconhecimento de pessoas (art. 226):** deve observar as **formalidades legais** (descrição prévia da pessoa, colocação ao lado de outras com semelhança, auto pormenorizado). O STJ considera a inobservância causa de nulidade da prova.\n\n**Busca e apreensão domiciliar:** por **mandado judicial**, durante o **dia** (salvo consentimento do morador ou flagrante, desastre ou socorro). O mandado deve indicar o local e a finalidade.\n\n**Interceptação telefônica (Lei 9.296/96):** **ordem judicial**, para prova em investigação criminal e instrução processual penal; prazo de **15 dias**, **renovável por igual tempo**. **Não** é admitida quando: não houver **indícios razoáveis de autoria ou participação**; a prova puder ser feita por **outros meios**; o fato investigado constituir infração punida, no máximo, com pena de **detenção**.\n\n> **Atenção da banca:** a **confissão não substitui** o exame de corpo de delito quando há vestígios.\n\n> **Memorize:** interceptação = 15 dias renovável; ilícita = inadmissível e contamina as derivadas."
+    },
+    {
+      "titulo": "Prisão em flagrante, prisão preventiva e liberdade provisória",
+      "resumo": "### Prisão em flagrante (arts. 301 a 310)\n\n**Quem prende:** qualquer do povo **poderá** (flagrante facultativo) e as autoridades policiais e seus agentes **deverão** (flagrante obrigatório) prender quem quer que seja encontrado em flagrante delito (art. 301).\n\n**Espécies (art. 302):** **próprio** (está cometendo ou acaba de cometer a infração); **impróprio/quase flagrante** (perseguido, logo após, em situação que faça presumir ser autor); **presumido/ficto** (encontrado, logo depois, com instrumentos, armas, objetos ou papéis que façam presumir ser autor).\n\n**Flagrante preparado (provocado):** o agente induz o crime e impede a consumação — configura **crime impossível** (**Súmula 145 do STF**). **Flagrante esperado:** a polícia apenas aguarda a prática — é **válido**. **Flagrante forçado:** é ilícito.\n\n**Procedimento:** comunicação **imediata** ao juiz, ao MP e à família; **em até 24 horas** após a prisão, remessa do auto de prisão em flagrante ao juiz, e, se o autuado não informar o nome de seu advogado, cópia à **Defensoria Pública**; entrega ao preso, no mesmo prazo, da **nota de culpa**.\n\n**Audiência de custódia (art. 310):** em até **24 horas**, o juiz deve **relaxar** a prisão ilegal, **converter em preventiva** (se presentes os requisitos e insuficientes as medidas cautelares) ou **conceder liberdade provisória**, com ou sem fiança.\n\n### Prisão preventiva (arts. 311 a 316)\n\nPode ser decretada em qualquer fase da investigação ou do processo, a requerimento do **Ministério Público**, do querelante ou do assistente, ou por **representação da autoridade policial**; **o juiz não a decreta de ofício**.\n\n**Requisitos (art. 312):** prova da **existência do crime** e indício suficiente de **autoria** (*fumus comissi delicti*) **e** perigo gerado pelo estado de liberdade do imputado (*periculum libertatis*), para garantia da **ordem pública, da ordem econômica, da conveniência da instrução criminal** ou para assegurar a **aplicação da lei penal**.\n\n**Admissibilidade (art. 313):** crimes dolosos punidos com pena máxima **superior a 4 anos**; reincidente em crime doloso; crime envolvendo violência doméstica e familiar, para garantir medidas protetivas; dúvida quanto à identidade civil. **Revisão a cada 90 dias** da necessidade de manutenção (art. 316, parágrafo único).\n\n### Fiança (arts. 322 a 350)\n\nO **delegado** pode arbitrá-la nas infrações cuja pena privativa de liberdade máxima **não seja superior a 4 anos**; nos demais, só o **juiz**. **Não cabe** nos crimes de **racismo, tortura, tráfico, terrorismo, hediondos** e **ação de grupos armados** contra a ordem constitucional.\n\n> **Atenção da banca:** a prisão preventiva **não** é decretada de ofício; o delegado **representa**, o MP **requer**.\n\n> **Memorize:** flagrante → 24 h: comunicar ao juiz e nota de culpa; custódia em 24 h; preventiva = pena máxima > 4 anos."
+    },
+    {
+      "titulo": "Medidas cautelares diversas da prisão",
+      "resumo": "### Medidas cautelares pessoais (CPP, art. 319)\n\nSão alternativas à prisão preventiva, aplicáveis conforme **necessidade** (para aplicação da lei penal, investigação ou instrução, ou para evitar a prática de novas infrações) e **adequação** (gravidade do crime, circunstâncias do fato e condições pessoais do indiciado ou acusado). Só se aplicam a infrações para as quais seja **cominada pena privativa de liberdade** (art. 283, §1º).\n\n**Rol do art. 319:**\n1. **Comparecimento periódico em juízo**, para informar e justificar atividades;\n2. **Proibição de acesso ou frequência** a determinados lugares;\n3. **Proibição de manter contato** com pessoa determinada;\n4. **Proibição de ausentar-se da comarca**;\n5. **Recolhimento domiciliar no período noturno e nos dias de folga**;\n6. **Suspensão do exercício de função pública** ou de atividade de natureza econômica ou financeira;\n7. **Internação provisória** do acusado nas hipóteses de crimes praticados com violência ou grave ameaça, quando os peritos concluírem ser inimputável ou semi-imputável;\n8. **Fiança**, nas infrações que a admitem;\n9. **Monitoração eletrônica.**\n\n**Quem decreta:** o **juiz**, a requerimento das partes ou por **representação da autoridade policial** ou do Ministério Público, durante a investigação.\n\n**Descumprimento:** o juiz pode **substituir** a medida, **impor outra em cumulação** ou, em último caso, decretar a **prisão preventiva** (art. 282, §4º).\n\n> **Atenção da banca:** as cautelares diversas **não** dependem de a pena máxima ser superior a 4 anos; basta que o crime tenha **pena privativa de liberdade**.\n\n> **Memorize:** art. 319 = 9 medidas; descumprimento pode levar à preventiva."
+    },
+    {
+      "titulo": "Prisão temporária (Lei nº 7.960/1989)",
+      "resumo": "### Prisão temporária (Lei nº 7.960/1989)\n\n**Finalidade:** assegurar o êxito da **investigação criminal** (cabe **apenas na fase de inquérito**, não no processo).\n\n**Cabimento (art. 1º)** — quando:\n- I — **imprescindível** para as investigações do inquérito policial;\n- II — o indiciado **não tem residência fixa** ou não fornece elementos necessários ao esclarecimento de sua identidade;\n- III — houver **fundadas razões**, de acordo com qualquer prova admitida na legislação penal, de **autoria ou participação** do indiciado nos crimes do **rol legal** (homicídio doloso, sequestro e cárcere privado, roubo, extorsão, extorsão mediante sequestro, estupro, epidemia, envenenamento de água potável, quadrilha ou bando, genocídio, tráfico de drogas, crimes contra o sistema financeiro, entre outros).\n\nA doutrina majoritária exige a **conjugação** do inciso III com o inciso I ou o II.\n\n**Quem decreta:** o **juiz**, **mediante representação da autoridade policial** ou **requerimento do Ministério Público**. **Não** pode ser decretada de ofício. O juiz tem **24 horas** para decidir, a contar do recebimento da representação ou do requerimento.\n\n**Prazo:** **5 dias**, prorrogável por mais **5**, em caso de extrema e comprovada necessidade. Nos **crimes hediondos e equiparados**, o prazo é de **30 dias**, prorrogável por igual período (Lei 8.072/90, art. 2º, §4º).\n\n**Término do prazo:** o preso deve ser **colocado imediatamente em liberdade**, salvo se decretada prisão preventiva. Os presos temporários devem permanecer **separados dos demais detentos**.\n\n> **Atenção da banca:** a prisão temporária **só existe na investigação**; **não** pode ser decretada de ofício.\n\n> **Memorize:** temporária = 5 + 5 dias (hediondo: 30 + 30)."
+    },
+    {
+      "titulo": "Juizados Especiais Criminais (Lei nº 9.099/1995)",
+      "resumo": "### Juizados Especiais Criminais (Lei nº 9.099/1995)\n\n**Competência:** conciliação, julgamento e execução das **infrações penais de menor potencial ofensivo** — as **contravenções penais** e os **crimes com pena máxima não superior a 2 anos**, cumulada ou não com multa (art. 61).\n\n**Princípios (art. 62):** **oralidade, simplicidade, informalidade, economia processual e celeridade**, buscando a **reparação dos danos** e a aplicação de pena **não privativa de liberdade**.\n\n**Fase preliminar:**\n- **Termo circunstanciado de ocorrência (TCO):** a autoridade policial que toma conhecimento da ocorrência o lavra e encaminha ao juizado, com o autor e a vítima. **Não** se impõe prisão em flagrante, nem se exige fiança, ao autor que for imediatamente encaminhado ao juizado ou assumir o compromisso de a ele comparecer (art. 69, parágrafo único).\n- **Composição civil dos danos (art. 74):** homologada, acarreta a **renúncia ao direito de queixa ou representação**.\n- **Transação penal (art. 76):** proposta pelo **Ministério Público** — aplicação **imediata de pena restritiva de direitos ou multa**, sem discussão de culpa; não gera reincidência.\n\n**Suspensão condicional do processo (art. 89):** crimes com **pena mínima igual ou inferior a 1 ano**, cabível se o acusado não está sendo processado nem foi condenado por outro crime, com **período de prova de 2 a 4 anos** e condições.\n\n**Ação penal (art. 88):** nos crimes de **lesão corporal leve** e **lesão culposa**, depende de **representação**.\n\n**Exceções:** a lei **não se aplica** a crimes praticados com **violência doméstica e familiar contra a mulher** (Lei 11.340/2006, art. 41).\n\n> **Atenção da banca:** infração de menor potencial ofensivo = pena máxima de **até 2 anos**; suspensão condicional = pena mínima de **até 1 ano**.\n\n> **Memorize:** TCO substitui o inquérito e a prisão em flagrante se o autor comparece."
+    },
+    {
+      "titulo": "Investigação criminal (Lei nº 12.830/2013)",
+      "resumo": "### Investigação criminal conduzida pelo delegado de polícia (Lei nº 12.830/2013)\n\n**Natureza das funções (art. 2º):** as funções de **polícia judiciária e a apuração de infrações penais** exercidas pelo delegado de polícia são de **natureza jurídica**, **essenciais e exclusivas de Estado**.\n\n**Condução da investigação (§1º):** cabe ao delegado de polícia, na qualidade de **autoridade policial**, a condução da investigação criminal por meio de **inquérito policial** ou outro procedimento previsto em lei, que tem como objetivo a **apuração das circunstâncias, da materialidade e da autoria** das infrações penais.\n\n**Poderes (§2º):** durante a investigação criminal, cabe ao delegado a **requisição de perícia, informações, documentos e dados** que interessem à apuração dos fatos.\n\n**Indiciamento (§6º):** ato **privativo do delegado de polícia**, que deve ser **fundamentado**, mediante **análise técnico-jurídica do fato**, indicando a **autoria, a materialidade e suas circunstâncias**.\n\n**Independência funcional e garantias:** a **remoção** do delegado de polícia dar-se-á somente por **ato fundamentado** (§5º); o inquérito policial **não pode ser avocado ou redistribuído** por superior hierárquico, salvo por **despacho fundamentado**, por motivo de interesse público ou nas hipóteses de inobservância dos procedimentos previstos em regulamento da corporação (§4º).\n\n**Requisitos do cargo e tratamento:** o cargo de delegado de polícia é **privativo de bacharel em Direito**, devendo-lhe ser dispensado o **mesmo tratamento protocolar** que recebem os magistrados, os membros da Defensoria Pública e do Ministério Público e os advogados (§9º).\n\n> **Atenção da banca:** o indiciamento é **ato privativo do delegado**: o juiz e o MP **não** o determinam.\n\n> **Memorize:** delegado = autoridade policial; indiciamento fundamentado; avocação só por despacho fundamentado."
+    },
+    {
+      "titulo": "Normas constitucionais aplicáveis ao processo penal",
+      "resumo": "### Princípios constitucionais do processo penal\n\n- **Devido processo legal (art. 5º, LIV):** ninguém será privado da liberdade ou de seus bens sem o devido processo legal.\n- **Contraditório e ampla defesa (LV):** aplicam-se também aos procedimentos administrativos; no inquérito, o contraditório é **diferido/mitigado**.\n- **Presunção de inocência (LVII):** ninguém será considerado culpado até o **trânsito em julgado**. O STF reafirmou, no julgamento das ADCs 43, 44 e 54, que a execução da pena só ocorre após o trânsito em julgado.\n- **Juiz natural (XXXVII e LIII):** vedados o **juízo ou tribunal de exceção**; ninguém será processado nem sentenciado senão pela **autoridade competente**.\n- **Vedação de prova ilícita (LVI)**.\n- **Publicidade e motivação (art. 93, IX):** os julgamentos são públicos e as decisões **fundamentadas**, sob pena de nulidade; o sigilo é admitido para preservar a intimidade, quando não prejudicar o interesse público à informação.\n- **Duração razoável do processo (LXXVIII).**\n- **Direito ao silêncio (LXIII)** e à **assistência de advogado** e da família.\n- **Ação penal pública:** **privativa do Ministério Público** (art. 129, I); **ação privada subsidiária da pública** se a ação não for intentada no prazo legal (LIX).\n- **Tribunal do Júri (XXXVIII):** **plenitude de defesa**, **sigilo das votações**, **soberania dos veredictos** e competência para os **crimes dolosos contra a vida**.\n- **Proibição de prisão civil por dívida** (exceto a do responsável pelo inadimplemento voluntário e inescusável de **obrigação alimentícia**).\n- ***Habeas corpus*** (LXVIII): sempre que alguém sofrer ou se achar ameaçado de sofrer violência ou coação em sua liberdade de locomoção.\n\n> **Atenção da banca:** o **juiz natural** é o juiz previamente designado por lei; **tribunal de exceção** é vedado, mas **foro por prerrogativa de função** é admitido.\n\n> **Memorize:** presunção de inocência = trânsito em julgado; júri = plenitude de defesa, sigilo, soberania, crimes dolosos contra a vida."
+    }
+  ],
+  "questoes": [
+    {
+      "topico": "Inquérito policial",
+      "enunciado": "Acerca do inquérito policial, assinale a opção correta.",
+      "alternativas": [
+        "O inquérito policial é indispensável ao oferecimento da denúncia, sob pena de inépcia da inicial acusatória.",
+        "Os vícios do inquérito policial contaminam a ação penal, causando sua nulidade.",
+        "O delegado de polícia não pode determinar o arquivamento do inquérito policial.",
+        "O prazo para conclusão do inquérito é de dez dias, quer o indiciado esteja preso, quer esteja solto.",
+        "O inquérito policial é regido pelo contraditório e pela ampla defesa em sua plenitude, como o processo penal."
+      ],
+      "gabarito": "C",
+      "comentario": "Art. 17 do CPP: a autoridade policial não poderá mandar arquivar autos de inquérito. O inquérito é dispensável; seus vícios, por ser peça informativa, não contaminam a ação penal; o prazo é de 10 dias se preso e 30 dias se solto; e o procedimento é inquisitório, sem contraditório pleno.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Inquérito policial",
+      "enunciado": "Conforme o Código de Processo Penal, o prazo para a conclusão do inquérito policial, quando o indiciado estiver preso, é de",
+      "alternativas": [
+        "trinta dias, contados da instauração do inquérito.",
+        "cinco dias, prorrogáveis por mais cinco.",
+        "quinze dias, prorrogáveis por igual período, mediante autorização do juiz.",
+        "sessenta dias, contados da prisão em flagrante.",
+        "dez dias, contados do dia em que se executar a ordem de prisão."
+      ],
+      "gabarito": "E",
+      "comentario": "Art. 10 do CPP: o inquérito deverá terminar no prazo de 10 dias, se o indiciado tiver sido preso em flagrante, ou estiver preso preventivamente, contado o prazo, nesta hipótese, do dia em que se executar a ordem de prisão, ou no prazo de 30 dias, quando estiver solto. Os prazos de 5 + 5 são da prisão temporária.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Provas e perícias",
+      "enunciado": "Quanto às provas no processo penal, assinale a opção correta.",
+      "alternativas": [
+        "A confissão do acusado dispensa o exame de corpo de delito, por ser a rainha das provas.",
+        "Quando a infração deixar vestígios, será indispensável o exame de corpo de delito, direto ou indireto, não podendo supri-lo a confissão do acusado.",
+        "As provas derivadas das ilícitas são sempre admissíveis, pois o vício não as contamina.",
+        "O juiz pode fundamentar sua decisão exclusivamente nos elementos informativos colhidos no inquérito policial.",
+        "O interrogatório é meio de prova obrigatório, sendo o silêncio do acusado interpretado em seu desfavor."
+      ],
+      "gabarito": "B",
+      "comentario": "Art. 158 do CPP: quando a infração deixar vestígios, será indispensável o exame de corpo de delito, direto ou indireto, não podendo supri-lo a confissão do acusado. As provas derivadas das ilícitas são inadmissíveis, salvo fonte independente; o juiz não pode fundamentar a decisão exclusivamente em elementos do inquérito (art. 155), exceto provas cautelares, não repetíveis e antecipadas; e o silêncio é direito e não pode prejudicar a defesa.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Provas e perícias",
+      "enunciado": "Nos termos da Lei nº 9.296/1996, a interceptação de comunicações telefônicas não será admitida quando",
+      "alternativas": [
+        "o fato investigado for crime punido com pena de reclusão, ainda que haja outros meios de prova.",
+        "existirem indícios razoáveis da autoria ou participação em infração penal.",
+        "a ordem for requerida pelo delegado de polícia durante a investigação criminal.",
+        "o fato investigado constituir infração penal punida, no máximo, com pena de detenção.",
+        "o prazo de quinze dias ainda não houver se esgotado."
+      ],
+      "gabarito": "D",
+      "comentario": "Art. 2º da Lei 9.296/96: não será admitida a interceptação quando não houver indícios razoáveis da autoria ou participação, a prova puder ser feita por outros meios disponíveis ou o fato investigado constituir infração penal punida, no máximo, com pena de detenção. A ordem pode ser requerida pelo delegado (representação) ou pelo MP, e o prazo é de 15 dias, renovável por igual tempo.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Prisão em flagrante, prisão preventiva e liberdade provisória",
+      "enunciado": "Policiais instigam o agente a vender entorpecentes a um policial disfarçado, e o prendem no momento da venda, sem que houvesse qualquer prévia intenção de traficar. Nessa situação, trata-se de flagrante",
+      "alternativas": [
+        "preparado ou provocado, o que configura crime impossível, nos termos da Súmula 145 do STF.",
+        "esperado, hipótese em que a prisão é plenamente válida.",
+        "retardado, que depende de autorização judicial prévia.",
+        "próprio, em que o agente é preso quando acaba de cometer o crime.",
+        "impróprio, em que o agente é perseguido logo após a infração."
+      ],
+      "gabarito": "A",
+      "comentario": "No flagrante preparado ou provocado, a polícia induz o agente a praticar o crime e adota providências para impedir sua consumação, o que configura crime impossível (Súmula 145 do STF: não há crime, quando a preparação do flagrante pela polícia torna impossível a sua consumação). No flagrante esperado, a polícia apenas aguarda a prática do crime, sem induzir.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Prisão em flagrante, prisão preventiva e liberdade provisória",
+      "enunciado": "De acordo com o Código de Processo Penal, após a prisão em flagrante, a autoridade policial deverá, em até vinte e quatro horas, encaminhar ao juiz competente",
+      "alternativas": [
+        "o inquérito policial concluído, com o relatório final e o indiciamento do preso.",
+        "apenas a nota de culpa, ficando o auto de prisão em flagrante para ser entregue ao Ministério Público.",
+        "o pedido de decretação de prisão temporária, em substituição ao flagrante.",
+        "o auto de prisão em flagrante, para a realização da audiência de custódia e a análise da legalidade e da necessidade da prisão.",
+        "o laudo pericial completo, sob pena de relaxamento automático da prisão."
+      ],
+      "gabarito": "D",
+      "comentario": "Art. 306 do CPP: a prisão de qualquer pessoa e o local onde se encontre serão comunicados imediatamente ao juiz, ao MP e à família; em até 24 horas após a realização da prisão, será encaminhado ao juiz o auto de prisão em flagrante (e, se não informado advogado, cópia à Defensoria). Em seguida, o juiz realiza a audiência de custódia (art. 310) para relaxar, converter ou conceder liberdade provisória.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Prisão em flagrante, prisão preventiva e liberdade provisória",
+      "enunciado": "Acerca da prisão preventiva, assinale a opção correta.",
+      "alternativas": [
+        "Pode ser decretada de ofício pelo juiz em qualquer fase do processo ou da investigação.",
+        "Não pode ser decretada de ofício pelo juiz, dependendo de requerimento do Ministério Público, do querelante ou do assistente, ou de representação da autoridade policial.",
+        "Admite-se em qualquer crime, inclusive nos punidos com pena de multa.",
+        "Uma vez decretada, não está sujeita a reavaliação periódica, subsistindo até o trânsito em julgado.",
+        "Pode ser decretada somente nos crimes hediondos e equiparados."
+      ],
+      "gabarito": "B",
+      "comentario": "Com a Lei 13.964/2019, o juiz não pode decretar a preventiva de ofício; exige-se requerimento do MP, do querelante ou do assistente, ou representação da autoridade policial (art. 311). A preventiva admite-se, em regra, nos crimes dolosos com pena máxima superior a 4 anos (art. 313), e deve ser revista a cada 90 dias (art. 316, parágrafo único).",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Prisão em flagrante, prisão preventiva e liberdade provisória",
+      "enunciado": "Quanto à fiança no processo penal, assinale a opção correta.",
+      "alternativas": [
+        "O delegado de polícia pode arbitrar fiança em qualquer infração, inclusive nos crimes hediondos.",
+        "A fiança é cabível nos crimes de tortura e de tráfico ilícito de entorpecentes, por serem de ação penal pública.",
+        "Somente o juiz pode arbitrar fiança, vedada qualquer atribuição à autoridade policial.",
+        "O delegado de polícia pode arbitrar fiança nos crimes com pena máxima superior a oito anos.",
+        "O delegado de polícia pode arbitrar fiança nos casos de infração cuja pena privativa de liberdade máxima não seja superior a quatro anos."
+      ],
+      "gabarito": "E",
+      "comentario": "Art. 322 do CPP: a autoridade policial somente poderá conceder fiança nos casos de infração cuja pena privativa de liberdade máxima não seja superior a 4 anos; nos demais, a fiança será requerida ao juiz. Não cabe fiança nos crimes de racismo, tortura, tráfico, terrorismo, hediondos e ação de grupos armados (art. 323).",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Prisão temporária (Lei nº 7.960/1989)",
+      "enunciado": "Acerca da prisão temporária, assinale a opção correta.",
+      "alternativas": [
+        "Pode ser decretada de ofício pelo juiz em qualquer fase do processo penal.",
+        "Tem prazo de trinta dias, prorrogável por igual período, para todos os crimes.",
+        "Tem prazo de cinco dias, prorrogável por igual período, em caso de extrema e comprovada necessidade, e não pode ser decretada de ofício pelo juiz.",
+        "Cabe em qualquer crime, inclusive contravenções penais, para garantir a ordem pública.",
+        "É decretada pelo delegado de polícia, que comunica a decisão ao juiz em vinte e quatro horas."
+      ],
+      "gabarito": "C",
+      "comentario": "Art. 2º da Lei 7.960/89: a prisão temporária terá prazo de 5 dias, prorrogável por igual período em caso de extrema e comprovada necessidade; é decretada pelo juiz, em face da representação da autoridade policial ou de requerimento do MP, e não de ofício. Nos crimes hediondos e equiparados, o prazo é de 30 dias, prorrogável por igual período. Só cabe em crimes do rol legal e na fase de investigação.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Juizados Especiais Criminais (Lei nº 9.099/1995)",
+      "enunciado": "Segundo a Lei nº 9.099/1995, consideram-se infrações penais de menor potencial ofensivo",
+      "alternativas": [
+        "as contravenções penais e os crimes a que a lei comine pena máxima não superior a dois anos, cumulada ou não com multa.",
+        "somente as contravenções penais, excluídos todos os crimes.",
+        "os crimes com pena mínima de até quatro anos, independentemente da pena máxima.",
+        "os crimes com pena máxima não superior a quatro anos, ainda que cometidos com violência doméstica.",
+        "os crimes de ação penal privada, independentemente da pena."
+      ],
+      "gabarito": "A",
+      "comentario": "Art. 61 da Lei 9.099/95 (com a redação da Lei 11.313/2006): consideram-se infrações de menor potencial ofensivo as contravenções penais e os crimes a que a lei comine pena máxima não superior a 2 anos, cumulada ou não com multa. Nos crimes com violência doméstica contra a mulher, a Lei 9.099/95 não se aplica (Lei 11.340/2006, art. 41).",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Investigação criminal (Lei nº 12.830/2013)",
+      "enunciado": "De acordo com a Lei nº 12.830/2013, o indiciamento é",
+      "alternativas": [
+        "ato do Ministério Público, que o determina ao delegado de polícia por requisição.",
+        "ato do juiz, que o determina de ofício ao receber o inquérito policial.",
+        "ato discricionário do delegado, dispensando fundamentação, por ser ato administrativo interno.",
+        "ato que depende de prévia homologação judicial, sob pena de nulidade.",
+        "ato privativo do delegado de polícia, que deve ser fundamentado mediante análise técnico-jurídica do fato, indicando autoria, materialidade e circunstâncias."
+      ],
+      "gabarito": "E",
+      "comentario": "Art. 2º, §6º, da Lei 12.830/2013: o indiciamento, privativo do delegado de polícia, dar-se-á por ato fundamentado, mediante análise técnico-jurídica do fato, que deverá indicar a autoria, materialidade e suas circunstâncias. Não depende de determinação do MP ou do juiz nem de homologação judicial.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Normas constitucionais aplicáveis ao processo penal",
+      "enunciado": "Com base na Constituição Federal, no que se refere ao Tribunal do Júri, assinale a opção correta.",
+      "alternativas": [
+        "É assegurada a plenitude de defesa, o sigilo das votações e a soberania dos veredictos, sendo competente para o julgamento dos crimes dolosos contra a vida.",
+        "É assegurada a ampla defesa, a publicidade das votações e a competência para julgar crimes culposos contra a vida.",
+        "Tem competência para julgar todos os crimes hediondos, em razão de sua gravidade.",
+        "A soberania dos veredictos impede qualquer recurso contra a decisão dos jurados.",
+        "O sigilo das votações impede a motivação das decisões dos jurados, mas assegura a publicidade do plenário."
+      ],
+      "gabarito": "A",
+      "comentario": "Art. 5º, XXXVIII, da CF: é reconhecida a instituição do júri, com a organização que lhe der a lei, assegurados a plenitude de defesa, o sigilo das votações, a soberania dos veredictos e a competência para o julgamento dos crimes dolosos contra a vida. A soberania não impede todo recurso (cabe, por exemplo, apelação por decisão manifestamente contrária à prova dos autos, com limites).",
+      "dificuldade": "media"
+    }
+  ]
+}

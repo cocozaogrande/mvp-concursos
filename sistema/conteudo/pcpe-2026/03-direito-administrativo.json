@@ -1,0 +1,228 @@
+{
+  "disciplina": "Noções de Direito — Direito Administrativo",
+  "ordem": 3,
+  "cargos": [
+    "Agente de Polícia",
+    "Escrivão de Polícia"
+  ],
+  "topicos": [
+    {
+      "titulo": "Estado, governo e administração pública: conceitos",
+      "resumo": "### Estado, governo e administração\n\n**Estado:** pessoa jurídica de direito público formada por **povo, território e governo soberano**. Seus Poderes (Legislativo, Executivo e Judiciário) são independentes e harmônicos.\n\n**Governo x administração:** **governo** é a função política de comando e de fixação de diretrizes; **administração pública** é o aparelho (órgãos, entidades e agentes) que executa as decisões, de forma **técnica, hierarquizada e subordinada à lei**.\n\n**Sentidos de administração pública:**\n- **subjetivo (formal/orgânico):** o conjunto de órgãos, agentes e pessoas jurídicas que exercem a função administrativa;\n- **objetivo (material):** a própria **atividade administrativa**: fomento, polícia administrativa, serviço público e intervenção.\n\n**Divisões:** administração **direta** (União, Estados, DF e Municípios, por meio de seus órgãos) e **indireta** (autarquias, fundações públicas, empresas públicas e sociedades de economia mista).\n\n**Direito administrativo:** ramo do direito público que disciplina a função administrativa. Em regra, é **não codificado** e tem fontes como a lei, a jurisprudência, a doutrina e os costumes.\n\n> **Atenção da banca:** polícia administrativa (preventiva, incide sobre bens, direitos e atividades) não se confunde com polícia judiciária (repressiva, incide sobre pessoas).\n\n> **Memorize:** Estado = povo + território + governo soberano; administração = quem executa a função administrativa."
+    },
+    {
+      "titulo": "Regime jurídico-administrativo e princípios",
+      "resumo": "### Regime jurídico-administrativo\n\nÉ o conjunto de **prerrogativas e sujeições** que diferencia a Administração do particular. Tem como pilares:\n- **Supremacia do interesse público** sobre o privado: justifica as prerrogativas (poder de polícia, cláusulas exorbitantes, autoexecutoriedade);\n- **Indisponibilidade do interesse público:** a Administração **não é dona** do interesse que gere; deve agir nos limites da lei.\n\n**Princípios expressos (art. 37, CF) — LIMPE:** legalidade, impessoalidade, moralidade, publicidade e eficiência.\n\n**Outros princípios (Lei nº 9.784/1999, art. 2º):** finalidade, motivação, razoabilidade, proporcionalidade, ampla defesa, contraditório, segurança jurídica e interesse público.\n\n**Legalidade administrativa:** o particular pode fazer tudo que a lei **não proíbe**; a Administração só pode fazer o que a lei **autoriza ou determina**.\n\n**Autotutela:** a Administração controla seus próprios atos (Súmulas 346 e 473 do STF): **anula** os ilegais e **revoga** os inconvenientes.\n\n**Razoabilidade e proporcionalidade:** vedam excessos; a medida deve ser **adequada, necessária e proporcional** ao fim buscado.\n\n> **Atenção da banca:** a CF não cita expressamente supremacia do interesse público como princípio do art. 37; é princípio **implícito**.\n\n> **Memorize:** legalidade para o particular = pode o que a lei não proíbe; para a Administração = só o que a lei permite."
+    },
+    {
+      "titulo": "Atos administrativos: elementos, atributos e extinção",
+      "resumo": "### Ato administrativo\n\n**Elementos (requisitos de validade) — CO-FI-FO-MO-OB:**\n- **Co**mpetência (sujeito); **Fi**nalidade (o fim legal); **Fo**rma; **Mo**tivo (a situação que justifica o ato); **Ob**jeto (o conteúdo).\n- Competência, finalidade e forma são **sempre vinculados**; motivo e objeto podem ser discricionários (**mérito administrativo**).\n\n**Atributos:** **presunção de legitimidade** (relativa, admite prova em contrário); **imperatividade** (impõe obrigações unilateralmente); **autoexecutoriedade** (executa-se sem ordem judicial, quando a lei prevê ou na urgência); **tipicidade**.\n\n**Vinculado x discricionário:** no vinculado a lei fixa todos os requisitos; no discricionário há margem de escolha (conveniência e oportunidade).\n\n**Extinção:**\n- **Anulação:** por **ilegalidade**; pode ser feita pela Administração ou pelo Judiciário; efeitos **retroativos (ex tunc)**; o direito da Administração de anular atos favoráveis aos destinatários **decai em 5 anos** (Lei 9.784/99, art. 54), salvo má-fé.\n- **Revogação:** por **conveniência e oportunidade**; só a Administração revoga; efeitos **para o futuro (ex nunc)**; respeitam-se os direitos adquiridos.\n- **Convalidação:** saneamento de vícios sanáveis (competência quanto à pessoa e forma não essencial).\n\n**Teoria dos motivos determinantes:** o motivo declarado vincula a validade do ato.\n\n> **Atenção da banca:** desvio de **finalidade** (agir com fim diverso do legal) é vício que torna o ato nulo; o Judiciário **não revoga** ato administrativo.\n\n> **Memorize:** anula = ilegalidade, ex tunc; revoga = conveniência, ex nunc."
+    },
+    {
+      "titulo": "Poderes administrativos: hierárquico, disciplinar, regulamentar e de polícia",
+      "resumo": "### Poderes administrativos\n\n**Poder hierárquico:** escalonamento das funções dentro da Administração. Permite **ordenar, coordenar, controlar, corrigir, avocar e delegar**. Subordinados devem cumprir ordens, **exceto as manifestamente ilegais**.\n\n**Poder disciplinar:** apurar infrações e punir **servidores e particulares ligados à Administração por vínculo específico** (ex.: contratados). Exige **processo com contraditório e ampla defesa**; a Administração tem o **dever** de apurar quando ciente da irregularidade.\n\n**Poder regulamentar (art. 84, IV, CF):** edição de decretos e regulamentos para **fiel execução das leis**; o regulamento **não pode inovar** na ordem jurídica nem contrariar a lei.\n\n**Poder de polícia (CTN, art. 78):** atividade que **limita ou disciplina direito, interesse ou liberdade**, em razão de interesse público, regulando a prática de ato ou a abstenção de fato. **Atributos:** **discricionariedade** (em regra), **autoexecutoriedade** e **coercibilidade**. **Ciclo:** ordem de polícia, consentimento, fiscalização e sanção.\n\n**Abuso de poder:** gênero que compreende o **excesso de poder** (agente atua além da competência) e o **desvio de finalidade** (agente atua com fim diverso do legal). O ato abusivo é **ilegal**.\n\n> **Atenção da banca:** poder de polícia **administrativa** é preventivo e incide sobre bens, direitos e atividades; a polícia judiciária (investigação criminal) é repressiva e incide sobre pessoas.\n\n> **Memorize:** excesso de poder = vício de competência; desvio de poder = vício de finalidade."
+    },
+    {
+      "titulo": "Responsabilidade civil do Estado",
+      "resumo": "### Responsabilidade civil do Estado (art. 37, §6º, CF)\n\n**Regra:** as pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos respondem **objetivamente** pelos danos que seus agentes, **nessa qualidade**, causarem a terceiros. Basta provar **conduta, dano e nexo causal** — dispensa-se a prova de culpa.\n\n**Teoria adotada:** **risco administrativo** — admite **excludentes**: **culpa exclusiva da vítima**, **caso fortuito** ou **força maior** e **fato exclusivo de terceiro**. (Não se confunde com a teoria do **risco integral**, que não admite excludentes e é aplicada em hipóteses excepcionais, como dano nuclear.)\n\n**Direito de regresso:** o Estado pode cobrar do **agente** o que pagou, desde que comprovado **dolo ou culpa**. A responsabilidade do agente é **subjetiva**.\n\n**Condutas omissivas:** em regra, aplica-se a responsabilidade **subjetiva** (culpa do serviço, ou falha na prestação do serviço); em casos de **omissão específica**, em que o Estado tinha o dever concreto de agir, a jurisprudência admite a responsabilização objetiva.\n\n**Prescrição:** em regra, **5 anos** (Decreto 20.910/32; Lei 9.494/97) para ação de indenização contra a Fazenda Pública.\n\n**Ação do lesado:** pode propor ação contra o **Estado** (responsabilidade objetiva), e este, em regresso, contra o agente. O STF entende que o particular **não** pode ajuizar a ação direta contra o agente (garantia dupla).\n\n> **Atenção da banca:** responsabilidade do Estado = objetiva; do agente = subjetiva.\n\n> **Memorize:** conduta + dano + nexo causal; regresso só com dolo ou culpa."
+    },
+    {
+      "titulo": "Serviços públicos",
+      "resumo": "### Serviços públicos\n\n**Conceito:** atividade material de **utilidade ou comodidade** fruível diretamente pelos administrados, prestada pelo Estado ou por quem lhe faça as vezes, **sob regime predominantemente de direito público**.\n\n**Princípios (Lei 8.987/95, art. 6º):** **continuidade**, **generalidade**, **modicidade das tarifas**, **eficiência/atualidade**, **segurança**, **cortesia** e **mutabilidade do regime jurídico**.\n\n**Classificações úteis:**\n- **próprios** (só o Estado executa, ex.: segurança pública) x **impróprios**;\n- **uti singuli** (usuários determinados, divisíveis) x **uti universi** (indivisíveis, mantidos por impostos).\n\n**Formas de prestação:**\n- **centralizada:** pelo próprio ente, por seus órgãos;\n- **descentralizada:** por **outorga** (transfere titularidade e execução à administração indireta, **por lei**) ou **delegação** (transfere só a execução, por **contrato** — concessão/permissão — ou **ato** — autorização);\n- **desconcentrada:** distribuição interna entre órgãos.\n\n**Concessão** exige **licitação**; é por **prazo determinado**; o concessionário responde por sua conta e risco (e o poder concedente fiscaliza). A **encampação** é retomada do serviço durante a concessão por razões de interesse público, mediante **lei autorizativa e prévia indenização**.\n\n> **Atenção da banca:** o **serviço público pode ser interrompido** em caso de inadimplemento, **após aviso prévio**, ou em situação de emergência (Lei 8.987, art. 6º, §3º), preservado o atendimento a unidades essenciais.\n\n> **Memorize:** outorga = por lei, à administração indireta; delegação = por contrato ou ato, a particulares."
+    },
+    {
+      "titulo": "Organização administrativa: centralização, descentralização e administração indireta",
+      "resumo": "### Organização administrativa\n\n**Centralização:** o Estado executa suas funções **diretamente**, por seus órgãos.\n**Descentralização:** a função é transferida a **outra pessoa jurídica** (administração indireta) ou a particulares.\n**Desconcentração:** distribuição **interna** de competências entre órgãos da **mesma** pessoa jurídica, sem criar nova pessoa.\n\n**Administração indireta (pessoas jurídicas):**\n- **Autarquias:** pessoas jurídicas de **direito público**, criadas por **lei específica**; prestam serviço público típico; patrimônio, receitas e **autonomia** próprios. **Agências reguladoras** são autarquias em regime especial.\n- **Fundações públicas:** podem ter personalidade de direito público (autarquias fundacionais) ou privado; sua **criação** em direito privado é **autorizada por lei**, com registro de seus atos constitutivos.\n- **Empresas públicas:** pessoas de direito **privado**, **capital 100% público**, **qualquer forma societária**; criadas por **autorização legal**.\n- **Sociedades de economia mista:** pessoas de direito **privado**, capital **misto** (com **maioria votante** do poder público), constituídas **obrigatoriamente como sociedades anônimas**; criação **autorizada por lei**.\n\n**Relação com a administração direta:** **vinculação** (supervisão/controle finalístico), **não há hierarquia**.\n\n**Exploração de atividade econômica:** só em caso de relevante interesse coletivo ou imperativo de segurança nacional (art. 173, CF); empresas estatais sujeitam-se ao regime próprio das empresas privadas.\n\n> **Atenção da banca:** autarquia é **criada** por lei; empresa pública e SEM têm criação **autorizada** por lei.\n\n> **Memorize:** EP = 100% público, qualquer forma; SEM = capital misto, S.A."
+    },
+    {
+      "titulo": "Controle da administração pública",
+      "resumo": "### Controle da administração\n\n**Quanto ao órgão controlador:**\n- **Administrativo (interno):** a própria Administração controla seus atos, por **autotutela**, de ofício ou por provocação — sob os aspectos de **legalidade e mérito**; pode anular e revogar.\n- **Legislativo (externo):** exercido pelo Congresso Nacional (e pelas Assembleias e Câmaras) com **auxílio dos Tribunais de Contas**: controle político e financeiro. As **CPIs** têm poder de investigação.\n- **Judicial (externo):** exercido pelo **Poder Judiciário**, que controla apenas a **legalidade** (inclusive a razoabilidade e a proporcionalidade); **não substitui** o mérito administrativo.\n\n**Quanto ao momento:** **prévio**, **concomitante** e **posterior**.\n\n**Instrumentos:** recursos e representações administrativas, direito de petição (art. 5º, XXXIV), *habeas corpus*, mandado de segurança, ação popular, ação civil pública, ação de improbidade.\n\n**Tribunal de Contas:** **órgão auxiliar** do Poder Legislativo; **não integra** o Poder Judiciário; julga as contas dos administradores e demais responsáveis por dinheiros públicos.\n\n**Controle social:** qualquer cidadão pode **denunciar irregularidades**.\n\n> **Atenção da banca:** o Judiciário **anula** ato ilegal, mas **não revoga** nem altera o mérito (conveniência e oportunidade).\n\n> **Memorize:** o TC auxilia o Legislativo; o Judiciário controla legalidade, não mérito."
+    },
+    {
+      "titulo": "Processo administrativo",
+      "resumo": "### Processo administrativo (Lei nº 9.784/1999 — âmbito federal)\n\n*Aviso:* a Lei 9.784/99 aplica-se à Administração federal e serve de referência geral. Verifique se o Estado possui lei própria de processo administrativo.\n\n**Princípios:** legalidade, finalidade, **motivação**, razoabilidade, proporcionalidade, moralidade, **ampla defesa e contraditório**, segurança jurídica, interesse público e eficiência.\n\n**Fases:** instauração (de ofício ou a pedido) → **instrução** (provas) → **defesa** → relatório → **decisão**.\n\n**Prazos importantes:** a decisão deve ser proferida em até **30 dias** após o término da instrução, prorrogável por igual período, com motivação (art. 49). O prazo para **recurso administrativo** é de **10 dias**, contados da ciência ou da divulgação oficial da decisão (art. 59), salvo disposição legal específica.\n\n**Recurso:** em regra, dirigido à **autoridade que proferiu a decisão**, que pode reconsiderar em 5 dias; se não o fizer, encaminha à autoridade superior.\n\n**Processo disciplinar:** a Súmula Vinculante nº 5 do STF afirma que a **falta de defesa técnica por advogado** no processo administrativo disciplinar **não ofende** a Constituição, desde que assegurada a defesa do acusado.\n\n**Motivação:** é obrigatória nos atos que neguem, limitem ou afetem direitos.\n\n> **Atenção da banca:** recurso administrativo: regra de **10 dias**; decisão: **30 + 30**.\n\n> **Memorize:** contraditório e ampla defesa valem em todo processo punitivo."
+    },
+    {
+      "titulo": "Licitações e contratos administrativos (Lei nº 14.133/2021)",
+      "resumo": "### Licitações e contratos (Lei nº 14.133/2021)\n\nA **Lei 8.666/93 foi revogada** (a Lei 14.133/2021 é a regra geral de licitações e contratos).\n\n**Modalidades (art. 28):** **pregão**, **concorrência**, **concurso**, **leilão** e **diálogo competitivo**. **Convite e tomada de preços foram extintos.**\n- **Pregão:** obrigatório para **bens e serviços comuns**; critério de julgamento menor preço ou maior desconto; **não** se aplica a obras e serviços de engenharia, salvo os comuns.\n- **Concorrência:** demais casos (obras, serviços especiais).\n\n**Princípios (art. 5º):** legalidade, impessoalidade, moralidade, publicidade, eficiência, **interesse público, probidade administrativa, igualdade, planejamento, transparência, eficácia, segregação de funções, motivação, vinculação ao edital, julgamento objetivo, segurança jurídica, razoabilidade, competitividade, proporcionalidade, celeridade, economicidade e desenvolvimento nacional sustentável**.\n\n**Fases (art. 17):** preparatória → divulgação do edital → apresentação de propostas e lances → **julgamento** → habilitação → recursal → homologação. Como regra, o **julgamento antecede a habilitação**.\n\n**Contratação direta:** **inexigibilidade** (art. 74) quando há **inviabilidade de competição**; **dispensa** (art. 75) nos casos taxativos em que a competição é possível, mas a lei autoriza afastá-la.\n\n**Cláusulas exorbitantes (prerrogativas):** alterar e rescindir unilateralmente, fiscalizar, aplicar sanções e ocupar provisoriamente bens e serviços.\n\n**Sanções (art. 156):** advertência, multa, **impedimento de licitar e contratar**, **declaração de inidoneidade**.\n\n> **Atenção da banca:** as modalidades são **cinco**; não existem mais convite e tomada de preços.\n\n> **Memorize:** inexigibilidade = competição inviável; dispensa = competição viável, mas a lei dispensa."
+    },
+    {
+      "titulo": "Agentes públicos",
+      "resumo": "### Agentes públicos\n\n**Conceito:** toda pessoa que exerce, **ainda que transitória ou sem remuneração**, função pública.\n\n**Espécies:**\n- **Agentes políticos:** exercem funções de direção e comando de Estado (chefes do Executivo, Ministros e Secretários, parlamentares); vínculo político, não profissional.\n- **Servidores estatais:** **servidores públicos** (**estatutários**, em cargo público, regidos por estatuto) e **empregados públicos** (celetistas, em emprego público); e **temporários** (art. 37, IX: contratação por **tempo determinado** para atender a necessidade temporária de excepcional interesse público).\n- **Particulares em colaboração:** requisitados (ex.: jurado e mesário), voluntários, delegatários (ex.: notários e registradores) e gestores de negócios.\n\n**Direitos e deveres dos servidores:** **estatutários** seguem o estatuto de cada ente; regras de **estabilidade** e **concurso** têm base constitucional.\n\n**Responsabilidades:** civil, penal e administrativa, **independentes**.\n\n**Crimes contra a administração:** o Código Penal define como **funcionário público**, para efeitos penais, quem exerce cargo, emprego ou função pública, ainda que transitoriamente e sem remuneração (art. 327), conceito **mais amplo** que o do direito administrativo.\n\n**Vedação de acumulação:** regra geral, salvo as exceções constitucionais, com compatibilidade de horários e **observância do teto remuneratório**.\n\n> **Atenção da banca:** o conceito penal de funcionário público equipara a ele quem trabalha em **entidade paraestatal** ou em empresa prestadora de **serviço típico da Administração** (art. 327, §1º, CP).\n\n> **Memorize:** estatutário = cargo e estatuto; empregado público = CLT; temporário = contrato por excepcional interesse público."
+    },
+    {
+      "titulo": "Cargos, empregos e funções públicas",
+      "resumo": "### Cargos, empregos e funções públicas\n\n**Cargo público:** conjunto de atribuições e responsabilidades, **criado por lei**, com denominação própria, número certo e pagamento pelos cofres públicos. É ocupado por servidores sob **regime estatutário**.\n**Emprego público:** vínculo **celetista** (CLT) com a Administração; exige **concurso público**.\n**Função pública:** **atribuição** ou conjunto de atribuições; pode ou não corresponder a um cargo. A **função de confiança** (art. 37, V, CF) é **exercida exclusivamente por servidores ocupantes de cargo efetivo**, destinando-se apenas a **direção, chefia e assessoramento**.\n\n**Cargos em comissão:** de **livre nomeação e exoneração**, para direção, chefia e assessoramento; devem ser preenchidos por servidores de carreira nos casos, condições e **percentuais mínimos** previstos em lei.\n\n**Provimento (ingresso):**\n- **originário:** **nomeação**;\n- **derivado:** promoção, reintegração, reversão, aproveitamento, recondução (conforme o estatuto de cada ente).\n\n**Vacância (saída):** exoneração, demissão, promoção, aposentadoria, falecimento etc.\n\n**Ocupação:** o **efetivo exercício** é o momento em que o servidor passa a desempenhar as atribuições.\n\n> **Atenção da banca:** **exoneração não é penalidade**; **demissão é** penalidade.\n\n> **Memorize:** função de confiança = só servidor efetivo; cargo em comissão = livre nomeação e exoneração."
+    }
+  ],
+  "questoes": [
+    {
+      "topico": "Atos administrativos: elementos, atributos e extinção",
+      "enunciado": "Um agente público competente edita ato administrativo com a forma exigida em lei, mas com o objetivo de perseguir desafeto político, fim diverso do previsto no ordenamento. Nessa situação, o ato padece de vício quanto ao elemento",
+      "alternativas": [
+        "competência, configurando excesso de poder.",
+        "forma, configurando vício de formalização.",
+        "finalidade, configurando desvio de poder.",
+        "objeto, configurando impossibilidade jurídica.",
+        "motivo, configurando ausência de causa material."
+      ],
+      "gabarito": "C",
+      "comentario": "O desvio de finalidade (ou desvio de poder) ocorre quando o agente, embora competente, pratica o ato com fim diverso do previsto em lei, ferindo o elemento finalidade. Excesso de poder é vício de competência; os demais elementos (forma, objeto e motivo) não foram descritos como viciados no enunciado.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Atos administrativos: elementos, atributos e extinção",
+      "enunciado": "Acerca da extinção dos atos administrativos, assinale a opção correta.",
+      "alternativas": [
+        "A anulação é privativa da Administração e produz efeitos exclusivamente para o futuro.",
+        "O Poder Judiciário pode revogar atos administrativos discricionários quando entender inconvenientes.",
+        "A anulação fundamenta-se em conveniência e oportunidade e produz efeitos retroativos.",
+        "A revogação de ato vinculado é permitida sempre que houver alteração do entendimento da autoridade.",
+        "A revogação fundamenta-se em razões de conveniência e oportunidade, produz efeitos para o futuro e é prerrogativa da própria Administração."
+      ],
+      "gabarito": "E",
+      "comentario": "A revogação decorre do juízo de conveniência e oportunidade, tem efeitos ex nunc e só é feita pela Administração. A anulação decorre de ilegalidade, pode ser feita pela Administração ou pelo Judiciário e tem efeitos ex tunc. O Judiciário não revoga atos de outro Poder, e atos vinculados não admitem revogação por juízo de conveniência.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Poderes administrativos: hierárquico, disciplinar, regulamentar e de polícia",
+      "enunciado": "Com relação aos atributos do poder de polícia administrativa, assinale a opção correta.",
+      "alternativas": [
+        "Sua característica essencial é a dependência de prévia autorização judicial para qualquer medida restritiva.",
+        "Caracteriza-se, em regra, pela discricionariedade, pela autoexecutoriedade e pela coercibilidade.",
+        "Incide exclusivamente sobre pessoas, e não sobre bens, direitos e atividades.",
+        "É sempre vinculado, não havendo margem de escolha para a autoridade administrativa.",
+        "É poder repressivo, não admitindo medidas preventivas de fiscalização."
+      ],
+      "gabarito": "B",
+      "comentario": "O poder de polícia administrativa, em regra, é discricionário, autoexecutório e coercitivo. Não depende de prévia autorização judicial; incide sobre bens, direitos e atividades (a polícia judiciária é que incide sobre pessoas); admite aspecto preventivo (fiscalização) e repressivo (sanção).",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Responsabilidade civil do Estado",
+      "enunciado": "No que concerne à responsabilidade civil do Estado, nos termos do art. 37, §6º, da Constituição Federal, assinale a opção correta.",
+      "alternativas": [
+        "A responsabilidade do Estado é sempre subjetiva, exigindo a comprovação de dolo ou culpa do agente.",
+        "A responsabilidade do Estado é fundada no risco integral e não admite qualquer excludente.",
+        "O Estado só responde se o agente tiver sido condenado criminalmente pelo dano.",
+        "A responsabilidade do Estado por danos causados por seus agentes é objetiva, admitindo excludentes como a culpa exclusiva da vítima.",
+        "O Estado não pode exercer direito de regresso contra o agente, que responde apenas perante o lesado."
+      ],
+      "gabarito": "D",
+      "comentario": "A regra constitucional é a responsabilidade objetiva do Estado, fundada na teoria do risco administrativo, que admite excludentes (culpa exclusiva da vítima, caso fortuito, força maior e fato de terceiro). A responsabilidade do agente, em regresso, é subjetiva (dolo ou culpa). A condenação criminal não é requisito.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Responsabilidade civil do Estado",
+      "enunciado": "Julgada procedente ação de indenização por dano causado por agente público no exercício de suas funções, o Estado indenizou a vítima. Nessa situação, o Estado poderá exigir do agente o ressarcimento do valor pago",
+      "alternativas": [
+        "desde que comprovado dolo ou culpa do agente, por meio de ação de regresso.",
+        "independentemente de dolo ou culpa, pois a responsabilidade do agente é objetiva.",
+        "somente se houver prévia condenação criminal do agente.",
+        "apenas nos casos de dolo, sendo vedado o regresso por culpa.",
+        "somente se o agente for estável, pois os demais não respondem perante a Administração."
+      ],
+      "gabarito": "A",
+      "comentario": "Art. 37, §6º, da CF: assegura-se o direito de regresso contra o agente responsável nos casos de dolo ou culpa. A responsabilidade do agente é subjetiva; não se exige condenação criminal, nem se restringe a regresso ao dolo ou ao servidor estável.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Organização administrativa: centralização, descentralização e administração indireta",
+      "enunciado": "A respeito da organização da administração pública, assinale a opção correta.",
+      "alternativas": [
+        "As sociedades de economia mista podem ser constituídas sob qualquer forma societária admitida em direito.",
+        "As empresas públicas têm capital misto, com participação obrigatória de capital privado.",
+        "Há relação de hierarquia entre o ministério supervisor e as entidades da administração indireta.",
+        "As autarquias são criadas por lei específica e integram a administração indireta com personalidade jurídica de direito público.",
+        "A criação de empresa pública independe de autorização legislativa, bastando decreto do chefe do Executivo."
+      ],
+      "gabarito": "D",
+      "comentario": "Art. 37, XIX, da CF: somente por lei específica poderá ser criada autarquia. As sociedades de economia mista devem ser constituídas sob a forma de sociedade anônima; as empresas públicas têm capital integralmente público; entre a administração direta e a indireta há vinculação (controle finalístico), não hierarquia; e a criação de empresa pública exige autorização legislativa.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Organização administrativa: centralização, descentralização e administração indireta",
+      "enunciado": "A distribuição interna de competências entre órgãos de uma mesma pessoa jurídica, sem criação de nova entidade, denomina-se",
+      "alternativas": [
+        "descentralização por outorga.",
+        "desconcentração administrativa.",
+        "descentralização por delegação.",
+        "centralização política.",
+        "autonomia administrativa."
+      ],
+      "gabarito": "B",
+      "comentario": "Desconcentração é a distribuição interna de competências entre órgãos da mesma pessoa jurídica. A descentralização, por outorga ou delegação, transfere atribuições a outra pessoa, física ou jurídica, distinta da administração direta.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Controle da administração pública",
+      "enunciado": "Quanto ao controle jurisdicional dos atos da administração pública, assinale a opção correta.",
+      "alternativas": [
+        "O Poder Judiciário pode revogar atos administrativos que considere inconvenientes ou inoportunos.",
+        "O controle jurisdicional limita-se aos atos vinculados, sendo vedado o exame de atos discricionários.",
+        "O controle judicial depende do prévio esgotamento da via administrativa em qualquer hipótese.",
+        "O Tribunal de Contas integra o Poder Judiciário e exerce o controle jurisdicional dos atos administrativos.",
+        "O Poder Judiciário pode anular atos administrativos ilegais, mas, em regra, não pode substituir o juízo de conveniência e oportunidade da Administração."
+      ],
+      "gabarito": "E",
+      "comentario": "O Judiciário controla a legalidade (inclusive razoabilidade e proporcionalidade) dos atos, mas não revoga nem substitui o mérito. Atos discricionários podem ser anulados por ilegalidade; vigora, em regra, a inafastabilidade da jurisdição (art. 5º, XXXV), sem exigência de exaurimento da via administrativa; e o Tribunal de Contas é órgão auxiliar do Legislativo.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Processo administrativo",
+      "enunciado": "Nos termos da Lei nº 9.784/1999, salvo disposição legal específica, o prazo para a interposição de recurso administrativo é de",
+      "alternativas": [
+        "cinco dias, contados da data de instauração do processo.",
+        "trinta dias, contados da ciência do interessado.",
+        "dez dias, contados da ciência ou da divulgação oficial da decisão recorrida.",
+        "quinze dias, contados da publicação do relatório final.",
+        "vinte dias, contados da distribuição do recurso à autoridade superior."
+      ],
+      "gabarito": "C",
+      "comentario": "Art. 59 da Lei 9.784/99: salvo disposição legal específica, é de dez dias o prazo para interposição de recurso administrativo, contado a partir da ciência ou divulgação oficial da decisão recorrida. Os prazos de 30 dias aparecem na regra de decisão (art. 49), não na interposição de recurso.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Licitações e contratos administrativos (Lei nº 14.133/2021)",
+      "enunciado": "De acordo com a Lei nº 14.133/2021, constituem modalidades de licitação",
+      "alternativas": [
+        "pregão, concorrência, concurso, leilão e diálogo competitivo.",
+        "convite, tomada de preços, concorrência, concurso e leilão.",
+        "pregão, convite, tomada de preços, leilão e diálogo competitivo.",
+        "concorrência, tomada de preços, pregão eletrônico e presencial e concurso.",
+        "pregão, concorrência, convite, concurso e registro de preços."
+      ],
+      "gabarito": "A",
+      "comentario": "O art. 28 da Lei 14.133/2021 prevê pregão, concorrência, concurso, leilão e diálogo competitivo. Convite e tomada de preços, previstos na Lei 8.666/93, não existem na nova lei, e registro de preços é um procedimento auxiliar, não modalidade.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Licitações e contratos administrativos (Lei nº 14.133/2021)",
+      "enunciado": "Quanto à contratação direta, nos termos da Lei nº 14.133/2021, assinale a opção correta.",
+      "alternativas": [
+        "A dispensa de licitação ocorre quando há inviabilidade de competição.",
+        "A inexigibilidade e a dispensa têm o mesmo fundamento, diferindo apenas quanto ao valor.",
+        "A contratação direta é vedada, devendo toda aquisição seguir licitação, sob pena de nulidade absoluta.",
+        "A inexigibilidade depende de lei específica para cada contratação.",
+        "A inexigibilidade de licitação ocorre quando há inviabilidade de competição."
+      ],
+      "gabarito": "E",
+      "comentario": "Na inexigibilidade (art. 74) a competição é inviável; na dispensa (art. 75) ela é possível, mas a lei autoriza afastar a licitação nos casos taxativos. A contratação direta é exceção admitida por lei, e a inexigibilidade decorre da própria natureza da situação, não de lei por contratação.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Cargos, empregos e funções públicas",
+      "enunciado": "De acordo com a Constituição Federal, as funções de confiança, destinadas às atribuições de direção, chefia e assessoramento, serão exercidas",
+      "alternativas": [
+        "exclusivamente por servidores ocupantes de cargo efetivo.",
+        "por qualquer pessoa, a critério do chefe do Poder, independentemente de vínculo.",
+        "exclusivamente por empregados públicos celetistas.",
+        "por servidores temporários contratados por excepcional interesse público.",
+        "por servidores de qualquer espécie, desde que aprovados em processo seletivo simplificado."
+      ],
+      "gabarito": "A",
+      "comentario": "Art. 37, V, da CF: as funções de confiança são exercidas exclusivamente por servidores ocupantes de cargo efetivo. Os cargos em comissão, esses sim, são de livre nomeação e exoneração, preenchidos por servidores de carreira nos casos, condições e percentuais mínimos previstos em lei.",
+      "dificuldade": "facil"
+    }
+  ]
+}

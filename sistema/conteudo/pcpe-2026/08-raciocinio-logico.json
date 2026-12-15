@@ -1,0 +1,214 @@
+{
+  "disciplina": "Raciocínio Lógico",
+  "ordem": 8,
+  "cargos": [
+    "Agente de Polícia",
+    "Escrivão de Polícia"
+  ],
+  "topicos": [
+    {
+      "titulo": "Conjuntos numéricos, divisibilidade e teoria dos conjuntos",
+      "resumo": "### Conjuntos numéricos\n\n- **Naturais (ℕ):** 0, 1, 2, 3, ...\n- **Inteiros (ℤ):** ..., −2, −1, 0, 1, 2, ...\n- **Racionais (ℚ):** números que podem ser escritos como fração a/b, com b ≠ 0 (decimais exatos e dízimas periódicas).\n- **Irracionais:** decimais infinitos e não periódicos (√2, π).\n- **Reais (ℝ):** racionais ∪ irracionais.\n\nRelação de inclusão: ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ.\n\n### Divisibilidade, MMC e MDC\n\n**Critérios:** por 2 (termina em par), 3 (soma dos algarismos divisível por 3), 5 (termina em 0 ou 5), 9 (soma divisível por 9), 10 (termina em 0).\n\n**MMC:** menor múltiplo comum positivo — resolve problemas de **eventos que se repetem** (ex.: duas viaturas que passam por um ponto a cada 40 e 60 minutos voltam a se encontrar no MMC(40, 60) = 120 minutos).\n**MDC:** maior divisor comum — resolve problemas de **dividir em grupos iguais, o maior possível**.\n**Propriedade:** MMC(a, b) × MDC(a, b) = a × b.\n\n### Teoria dos conjuntos\n\n**União (∪), interseção (∩), diferença (−), complementar.** Para dois conjuntos: **n(A ∪ B) = n(A) + n(B) − n(A ∩ B)**. Para três: **n(A ∪ B ∪ C) = n(A) + n(B) + n(C) − n(A ∩ B) − n(A ∩ C) − n(B ∩ C) + n(A ∩ B ∩ C)**.\n\n**Método prático:** comece pelo **conjunto da interseção** (preencha o Diagrama de Venn de dentro para fora) e some os pedaços até o total.\n\n> **Atenção da banca:** conferir se o enunciado traz “pelo menos um”, “exatamente um” ou “apenas”; e se o total inclui quem não pertence a nenhum conjunto.\n\n> **Memorize:** n(A ∪ B) = n(A) + n(B) − n(A ∩ B); MMC para repetições, MDC para divisões iguais."
+    },
+    {
+      "titulo": "Razão, proporção, regra de três e porcentagem",
+      "resumo": "### Razão e proporção\n\n**Razão** é a divisão a/b; **proporção** é a igualdade entre razões (a/b = c/d, logo **a·d = b·c**).\n\n**Divisão proporcional:** dividir um total T em partes **diretamente proporcionais** a a, b, c: cada parte é T × (a / (a+b+c)), etc. Em partes **inversamente proporcionais**, usa-se o **inverso** de cada número (1/a, 1/b, 1/c).\n\n### Regra de três\n\n- **Simples:** relação entre duas grandezas. Se **diretamente** proporcionais, multiplica-se em cruz; se **inversamente**, inverte-se uma das razões.\n- **Composta:** envolve mais de duas grandezas. Compare cada grandeza com a **que tem a incógnita**. Método seguro: calcule a **taxa unitária** (por pessoa, por dia) e depois aplique.\n\nExemplo: 6 agentes preenchem 120 relatórios em 5 dias → cada agente faz 4 relatórios por dia (120 ÷ 30).\n\n### Porcentagem\n\n**p%** equivale a **p/100**. Acréscimo de p% multiplica por **(1 + p/100)**; decréscimo de p%, por **(1 − p/100)**.\n\n**Acréscimos e descontos sucessivos:** multiplicam-se os fatores. Exemplo: +20% e depois −20% → 1,2 × 0,8 = **0,96**, ou seja, **redução de 4%**.\n\n**Variação percentual:** (valor final − valor inicial) / valor inicial.\n\n### Juros\n\n**Juros simples:** J = C · i · t (incidem sempre sobre o capital inicial). **Juros compostos:** M = C · (1 + i)^t (incidem sobre o montante).\n\n> **Atenção da banca:** descontos e aumentos sucessivos **não se somam**; multiplicam-se os fatores.\n\n> **Memorize:** +20% e −20% = −4%; em regra de três composta, use a taxa unitária."
+    },
+    {
+      "titulo": "Equações, sistemas e funções",
+      "resumo": "### Equações do 1º grau e sistemas\n\n**Equação do 1º grau:** ax + b = 0 → x = −b/a. **Sistema 2×2:** método da **substituição** ou da **adição**. Exemplo: x + y = 50 e x − y = 14 → somando, 2x = 64 → x = 32 e y = 18.\n\n### Equação do 2º grau\n\nax² + bx + c = 0, com **Δ = b² − 4ac**: se Δ > 0, duas raízes reais distintas; se Δ = 0, uma raiz real (dupla); se Δ < 0, nenhuma raiz real.\n\n**Fórmula de Bhaskara:** x = (−b ± √Δ) / 2a.\n\n**Relações de Girard:** soma das raízes = **−b/a**; produto das raízes = **c/a**. Com elas, calcula-se, por exemplo, a **soma dos quadrados** das raízes: x₁² + x₂² = (x₁ + x₂)² − 2·x₁·x₂.\n\n### Funções\n\n**Função afim (1º grau):** f(x) = ax + b; gráfico é uma **reta**; a é o **coeficiente angular** (crescente se a > 0; decrescente se a < 0) e b é o **coeficiente linear** (intercepto no eixo y). **Raiz:** x = −b/a.\n\n**Função quadrática:** f(x) = ax² + bx + c; gráfico é uma **parábola**; **concavidade** para cima se a > 0 e para baixo se a < 0; **vértice** (xᵥ = −b/2a; yᵥ = −Δ/4a), que é o ponto de **mínimo** (a > 0) ou de **máximo** (a < 0).\n\n**Problemas de custo:** taxa fixa + valor variável → função afim (custo = fixo + preço unitário × quantidade).\n\n> **Atenção da banca:** em problemas de custo, **separe a parte fixa da variável** antes de dividir.\n\n> **Memorize:** soma das raízes = −b/a; produto = c/a; Δ = b² − 4ac."
+    },
+    {
+      "titulo": "Análise combinatória e probabilidade",
+      "resumo": "### Contagem\n\n**Princípio multiplicativo:** se uma etapa pode ser feita de m modos e outra de n modos, o conjunto das duas, de **m × n** modos. **Princípio aditivo:** escolhas mutuamente exclusivas somam-se.\n\n**Fatorial:** n! = n·(n−1)·...·1; 0! = 1.\n\n**Permutação simples:** n!. **Permutação com repetição:** n! / (a! · b! ...) (anagramas com letras repetidas).\n**Arranjo:** A(n, p) = n! / (n−p)! (a **ordem importa**). **Combinação:** C(n, p) = n! / [p!·(n−p)!] (a **ordem não importa**: comissões, grupos).\n\nExemplos: anagramas de PENAL que começam por vogal = 2 × 4! = 48; comissões de 3 pessoas dentre 8 = C(8, 3) = 56.\n\n### Probabilidade\n\n**P(A) = casos favoráveis / casos possíveis** (espaço equiprovável); 0 ≤ P(A) ≤ 1.\n\n**Evento complementar:** P(Aᶜ) = 1 − P(A). **União:** P(A ∪ B) = P(A) + P(B) − P(A ∩ B). **Eventos independentes:** P(A ∩ B) = P(A)·P(B). **Probabilidade condicional:** P(A | B) = P(A ∩ B) / P(B).\n\n**Retiradas sem reposição:** as probabilidades das etapas são **dependentes** e mudam a cada retirada. Exemplo: urna com 5 bolas vermelhas e 3 azuis; P(duas vermelhas, sem reposição) = (5/8)·(4/7) = 5/14.\n\n> **Atenção da banca:** distinguir **com reposição** (independentes) de **sem reposição** (dependentes), e **arranjo** de **combinação**.\n\n> **Memorize:** ordem importa → arranjo; ordem não importa → combinação."
+    },
+    {
+      "titulo": "Lógica proposicional e de argumentação",
+      "resumo": "### Proposições e conectivos\n\n**Proposição:** sentença declarativa a que se pode atribuir **V ou F**. **Não** são proposições: perguntas, ordens, exclamações e sentenças abertas (com variável sem quantificador).\n\n**Conectivos:** **negação (¬)**, **conjunção (∧, e)** — V só se ambas V; **disjunção (∨, ou)** — F só se ambas F; **disjunção exclusiva (⊻)** — V se tiverem valores diferentes; **condicional (→)** — F **somente** quando o antecedente é V e o consequente é F; **bicondicional (↔)** — V quando os valores são iguais.\n\n### Negações importantes (Leis de De Morgan e outras)\n\n- ¬(P ∧ Q) ≡ ¬P ∨ ¬Q.\n- ¬(P ∨ Q) ≡ ¬P ∧ ¬Q.\n- **¬(P → Q) ≡ P ∧ ¬Q.**\n- ¬(P ↔ Q) ≡ P ⊻ Q.\n- **Quantificadores:** ¬(todo A é B) ≡ **algum A não é B**; ¬(algum A é B) ≡ **nenhum A é B**.\n\n### Equivalências\n\n- **P → Q ≡ ¬Q → ¬P** (contrapositiva).\n- **P → Q ≡ ¬P ∨ Q.**\n\n### Tautologia, contradição e contingência\n\n**Tautologia:** sempre V; **contradição:** sempre F; **contingência:** pode ser V ou F.\n\n### Argumentos\n\nUm **argumento** é **válido** quando, se as premissas forem verdadeiras, a conclusão é necessariamente verdadeira (validade não depende da verdade das premissas). Formas válidas: **modus ponens** (P → Q; P; logo Q), **modus tollens** (P → Q; ¬Q; logo ¬P), **silogismo hipotético** (P → Q; Q → R; logo P → R), e o silogismo categórico (todo A é B; todo B é C; logo todo A é C).\n\n**Falácias:** **afirmação do consequente** (P → Q; Q; logo P) e **negação do antecedente** (P → Q; ¬P; logo ¬Q) são **inválidas**.\n\n> **Atenção da banca:** a negação da condicional **não** é outra condicional: é uma **conjunção** (P e não-Q).\n\n> **Memorize:** ¬(P → Q) ≡ P ∧ ¬Q; P → Q ≡ ¬Q → ¬P."
+    }
+  ],
+  "questoes": [
+    {
+      "topico": "Conjuntos numéricos, divisibilidade e teoria dos conjuntos",
+      "enunciado": "Em um grupo de 100 candidatos, 60 estudam Direito Penal, 50 estudam Direito Processual Penal e 20 não estudam nenhuma das duas disciplinas. O número de candidatos que estudam as duas disciplinas é igual a",
+      "alternativas": [
+        "20",
+        "40",
+        "30",
+        "10",
+        "50"
+      ],
+      "gabarito": "C",
+      "comentario": "Estudam pelo menos uma das disciplinas 100 − 20 = 80 candidatos. Pela fórmula da união, n(A ∪ B) = n(A) + n(B) − n(A ∩ B), logo 80 = 60 + 50 − n(A ∩ B), o que dá n(A ∩ B) = 30.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Conjuntos numéricos, divisibilidade e teoria dos conjuntos",
+      "enunciado": "Duas viaturas saem juntas de uma base às 8 h. Uma passa por determinado ponto de ronda a cada 40 minutos e a outra, a cada 60 minutos. Considerando-se que os intervalos se mantenham, as duas viaturas voltarão a passar juntas por esse ponto às",
+      "alternativas": [
+        "9 h 20 min.",
+        "9 h.",
+        "11 h.",
+        "12 h.",
+        "10 h."
+      ],
+      "gabarito": "E",
+      "comentario": "O encontro ocorre no mínimo múltiplo comum dos intervalos: MMC(40, 60) = 120 minutos, isto é, 2 horas depois das 8 h, às 10 h.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Razão, proporção, regra de três e porcentagem",
+      "enunciado": "O valor de uma taxa sofreu um acréscimo de 20% e, em seguida, um decréscimo de 20% sobre o novo valor. Em relação ao valor original, o valor final representa",
+      "alternativas": [
+        "o mesmo valor original.",
+        "uma redução de 4%.",
+        "um aumento de 4%.",
+        "uma redução de 2%.",
+        "uma redução de 20%."
+      ],
+      "gabarito": "B",
+      "comentario": "Os fatores multiplicam-se: 1,20 × 0,80 = 0,96. O valor final é 96% do original, isto é, uma redução de 4%. Os percentuais sucessivos não se compensam, porque incidem sobre bases diferentes.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Razão, proporção, regra de três e porcentagem",
+      "enunciado": "Seis agentes, trabalhando no mesmo ritmo, preenchem 120 relatórios em 5 dias. Mantido o mesmo ritmo por agente, o número de dias necessários para que 10 agentes preencham 240 relatórios é igual a",
+      "alternativas": [
+        "5",
+        "8",
+        "4",
+        "6",
+        "10"
+      ],
+      "gabarito": "D",
+      "comentario": "Cada agente preenche 120 ÷ (6 × 5) = 4 relatórios por dia. Dez agentes preenchem 40 relatórios por dia. Para 240 relatórios, são necessários 240 ÷ 40 = 6 dias.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Razão, proporção, regra de três e porcentagem",
+      "enunciado": "Um prêmio de R$ 3.600,00 será dividido entre três servidores em partes diretamente proporcionais a 2, 3 e 4. O valor recebido por quem receber a maior parte será de",
+      "alternativas": [
+        "R$ 1.600,00.",
+        "R$ 1.200,00.",
+        "R$ 1.800,00.",
+        "R$ 1.400,00.",
+        "R$ 2.000,00."
+      ],
+      "gabarito": "A",
+      "comentario": "A soma das razões é 2 + 3 + 4 = 9. Cada parte unitária vale 3.600 ÷ 9 = 400. Assim, as partes são 800, 1.200 e 1.600, e a maior corresponde a 4 × 400 = R$ 1.600,00.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Equações, sistemas e funções",
+      "enunciado": "Em uma unidade policial, o total de agentes e escrivães é 50, e há 14 agentes a mais que escrivães. O número de agentes é igual a",
+      "alternativas": [
+        "36",
+        "18",
+        "30",
+        "32",
+        "28"
+      ],
+      "gabarito": "D",
+      "comentario": "Seja x o número de agentes e y o de escrivães: x + y = 50 e x − y = 14. Somando as equações, 2x = 64, logo x = 32 e y = 18.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Equações, sistemas e funções",
+      "enunciado": "Uma empresa de reboque cobra uma taxa fixa de R$ 80,00 mais R$ 12,00 por quilômetro rodado. Para um serviço cujo custo total foi de R$ 332,00, a distância percorrida, em quilômetros, foi igual a",
+      "alternativas": [
+        "27",
+        "21",
+        "25",
+        "19",
+        "30"
+      ],
+      "gabarito": "B",
+      "comentario": "O custo é dado por 80 + 12x. Igualando a 332: 12x = 332 − 80 = 252, logo x = 252 ÷ 12 = 21 km.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Equações, sistemas e funções",
+      "enunciado": "A soma dos quadrados das raízes da equação x² − 7x + 10 = 0 é igual a",
+      "alternativas": [
+        "49",
+        "39",
+        "19",
+        "21",
+        "29"
+      ],
+      "gabarito": "E",
+      "comentario": "As raízes são 2 e 5 (soma 7 e produto 10). A soma dos quadrados é 2² + 5² = 4 + 25 = 29, ou, pelas relações de Girard, (x₁ + x₂)² − 2x₁x₂ = 49 − 20 = 29.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Análise combinatória e probabilidade",
+      "enunciado": "O número de anagramas da palavra PENAL que começam por vogal é igual a",
+      "alternativas": [
+        "24",
+        "60",
+        "48",
+        "120",
+        "36"
+      ],
+      "gabarito": "C",
+      "comentario": "A palavra tem 5 letras distintas, das quais 2 são vogais (E e A). Há 2 escolhas para a primeira posição e, para as 4 restantes, 4! = 24 permutações. Total: 2 × 24 = 48.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Análise combinatória e probabilidade",
+      "enunciado": "Uma urna contém 5 bolas vermelhas e 3 azuis. Retiram-se, ao acaso e sem reposição, duas bolas. A probabilidade de ambas serem vermelhas é igual a",
+      "alternativas": [
+        "5/14",
+        "25/64",
+        "5/8",
+        "3/7",
+        "1/4"
+      ],
+      "gabarito": "A",
+      "comentario": "Sem reposição, as retiradas são dependentes: P = (5/8) × (4/7) = 20/56 = 5/14. A fração 25/64 corresponderia à retirada com reposição.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Lógica proposicional e de argumentação",
+      "enunciado": "A negação da proposição 'Se o réu é primário, então terá a pena reduzida' é logicamente equivalente a",
+      "alternativas": [
+        "Se o réu não é primário, então não terá a pena reduzida.",
+        "O réu não é primário e terá a pena reduzida.",
+        "Se o réu terá a pena reduzida, então é primário.",
+        "O réu não é primário ou terá a pena reduzida.",
+        "O réu é primário e não terá a pena reduzida."
+      ],
+      "gabarito": "E",
+      "comentario": "A condicional P → Q só é falsa quando P é verdadeira e Q é falsa; portanto, ¬(P → Q) ≡ P ∧ ¬Q, isto é, o réu é primário e não terá a pena reduzida. As demais opções são recíproca, inversa ou outras formas não equivalentes à negação.",
+      "dificuldade": "media"
+    },
+    {
+      "topico": "Lógica proposicional e de argumentação",
+      "enunciado": "A proposição 'Se o inquérito foi concluído, então o relatório foi enviado ao juiz' é logicamente equivalente a",
+      "alternativas": [
+        "Se o relatório não foi enviado ao juiz, então o inquérito não foi concluído.",
+        "Se o relatório foi enviado ao juiz, então o inquérito foi concluído.",
+        "Se o inquérito não foi concluído, então o relatório não foi enviado ao juiz.",
+        "O inquérito foi concluído e o relatório não foi enviado ao juiz.",
+        "O inquérito não foi concluído e o relatório foi enviado ao juiz."
+      ],
+      "gabarito": "A",
+      "comentario": "A contrapositiva de P → Q é ¬Q → ¬P e sempre equivale à condicional original. A recíproca (Q → P) e a inversa (¬P → ¬Q) não são equivalentes, e as conjunções expressam a negação ou outras situações distintas.",
+      "dificuldade": "facil"
+    },
+    {
+      "topico": "Lógica proposicional e de argumentação",
+      "enunciado": "Assinale a opção que apresenta um argumento válido.",
+      "alternativas": [
+        "Se o candidato estudou, foi aprovado; o candidato foi aprovado; logo, o candidato estudou.",
+        "Se o candidato estudou, foi aprovado; o candidato não estudou; logo, o candidato não foi aprovado.",
+        "Todo agente é servidor público; todo servidor público se submete ao regime jurídico administrativo; logo, todo agente se submete ao regime jurídico administrativo.",
+        "Alguns servidores são bacharéis; alguns bacharéis são delegados; logo, alguns servidores são delegados.",
+        "Todo escrivão é servidor; alguns servidores são casados; logo, algum escrivão é casado."
+      ],
+      "gabarito": "C",
+      "comentario": "O primeiro argumento tem a forma do silogismo categórico (todo A é B; todo B é C; logo, todo A é C) e é válido. O segundo comete a falácia da afirmação do consequente; o terceiro, a da negação do antecedente; no quarto e no quinto, as premissas com 'alguns' não garantem a conclusão.",
+      "dificuldade": "media"
+    }
+  ]
+}
