@@ -105,8 +105,12 @@ export function criarListener(db: Db): Listener {
       const logado = sessaoValida(sid);
 
       if (req.method === 'POST') {            // CSRF: Origin deve ser o próprio host + token por sessão
-        const origin = req.headers.origin;
-        if (origin && new URL(origin).host !== req.headers.host) return enviar(403, 'origem inválida');
+        const origin = req.headers.origin;     // alguns navegadores/extensões mandam "null" (origem opaca) em vez de omitir
+        if (origin && origin !== 'null') {
+          let host: string | undefined;
+          try { host = new URL(origin).host; } catch { return enviar(403, 'origem inválida'); }
+          if (host !== req.headers.host) return enviar(403, 'origem inválida');
+        }
       }
       if (p === '/entrar' && req.method === 'POST') {
         if (limite.bloqueado(ip)) return enviar(429, page('Bloqueado', '<p>Muitas tentativas. Aguarde.</p>'));
