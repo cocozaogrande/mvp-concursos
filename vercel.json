@@ -6,6 +6,9 @@
   "functions": {
     "api/painel.ts": {
       "includeFiles": "sistema/db/migrations/**"
+    },
+    "api/kiwify-webhook.ts": {
+      "includeFiles": "sistema/db/migrations/**"
     }
   }
 }
