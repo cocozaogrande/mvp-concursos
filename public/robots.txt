@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /painel
+
+Sitemap: https://resumix-pcpe.vercel.app/sitemap.xml
