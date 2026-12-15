@@ -1,7 +1,7 @@
 // Edite apenas este arquivo quando os dados oficiais do produto estiverem prontos.
 // Campos vazios nunca viram números, datas ou depoimentos inventados na página.
 window.SITE_CONTENT = {
-  brand: 'PC-PE na Mira',
+  brand: 'Resumix',
   edital: 'Polícia Civil de Pernambuco — Edital nº 1/2026',
   cargo: 'Agente e Escrivão de Polícia',
   orgao: 'Polícia Civil de Pernambuco (PC-PE)',

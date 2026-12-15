@@ -1,4 +1,4 @@
-# PC-PE na Mira — landing page
+# Resumix — landing page
 
 Landing page estática e responsiva para o material de preparação PC-PE 2026, com foco em Agente e Escrivão. A identidade usa azul profundo (`#10283B`), creme (`#FAF7F0`), coral (`#F17952`) e verde suave (`#7CA9A4`), com Manrope para títulos e DM Sans para corpo.
 
