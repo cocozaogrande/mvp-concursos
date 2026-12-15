@@ -33,13 +33,112 @@ function sessaoValida(sid: string | undefined): boolean {
 }
 const csrfDe = (sid: string) => assinar(`${sid}:csrf`);
 
-const page = (titulo: string, corpo: string, csrf = '') => `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>${esc(titulo)}</title>
-<meta name="viewport" content="width=device-width,initial-scale=1"><style>
-body{font:14px system-ui,sans-serif;margin:20px;color:#222}table{border-collapse:collapse;width:100%;margin:8px 0}td,th{border:1px solid #ddd;padding:5px 8px;text-align:left;vertical-align:top}
-th{background:#f3f3f3}.funil{display:flex;gap:8px;flex-wrap:wrap}.funil div{background:#eef3fa;padding:10px 16px;border-radius:6px}.funil b{font-size:22px;display:block}
-.aviso{background:#fff3cd;padding:8px 12px;border-radius:6px}textarea{width:100%;min-height:120px}input,select,button{font:inherit;padding:4px 8px}nav a{margin-right:14px}.ok{color:#0a7a2f}.ruim{color:#b00020}
-</style></head><body><nav><a href="${L('/')}">Painel</a>${csrf ? `<form method="post" action="${L('/sair')}" style="display:inline"><input type="hidden" name="csrf" value="${csrf}"><button>Sair</button></form>` : ''}</nav>
-${usaMock() ? '<p class="aviso">Modo MOCK ativo (sem ANTHROPIC_API_KEY): conteúdo fictício, não publicável.</p>' : ''}${corpo}</body></html>`;
+/* Design system do painel: mesma paleta/tipografia da landing (navy/coral/cream), mas só com
+   fontes de sistema — a CSP do painel (ver CABECALHOS_SEGURANCA) não libera font-src externo,
+   então sem Google Fonts aqui. Tudo inline (style-src 'unsafe-inline' já é liberado). */
+const CSS = `
+*,*::before,*::after{box-sizing:border-box}
+:root{--navy:#10283b;--navy-2:#183b50;--cream:#faf7f0;--paper:#fffdf8;--coral:#f17952;--coral-dark:#d85b37;--teal:#7ca9a4;--muted:#5a6a70;--line:#e3e2d9;--shadow:0 18px 45px rgba(16,40,59,.12);--radius:16px;--sans:'DM Sans',ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--head:'Manrope',ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+html{height:100%}body{margin:0;min-height:100%;background:var(--cream);color:var(--navy);font:15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+h2,h3{font-family:var(--head);letter-spacing:-.02em;margin:0 0 14px}h2{font-size:21px}h3{font-size:15px;color:var(--navy-2)}
+a{color:var(--coral-dark)}
+small{color:var(--muted);font-weight:500}
+.brand{display:inline-flex;align-items:center;gap:9px;font-family:var(--head);font-weight:800;font-size:17px;letter-spacing:-.02em;color:var(--navy);text-decoration:none;white-space:nowrap}
+.brand-mark{width:18px;height:22px;display:inline-flex;align-items:flex-end;gap:2px;transform:rotate(-10deg)}
+.brand-mark i{display:block;width:5px;border-radius:1px 1px 2px 2px;background:var(--navy);font-style:normal}
+.brand-mark i:nth-child(1){height:16px}.brand-mark i:nth-child(2){height:20px;background:var(--coral)}.brand-mark i:nth-child(3){height:14px}
+.brand-dot{color:var(--coral);margin-left:-5px}
+.brand-suffix{font-family:var(--sans);font-weight:700;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-left:1px solid var(--line);padding-left:9px;margin-left:2px}
+.topbar{position:sticky;top:0;z-index:10;background:rgba(250,247,240,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-inner{max-width:1120px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;gap:16px}
+.spacer{flex:1}
+input,select,textarea,button{font:inherit}
+input,select,textarea{color:var(--navy);background:#fff;border:1px solid var(--line);border-radius:10px;padding:9px 12px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--coral);outline-offset:1px;border-color:var(--coral)}
+textarea{width:100%;min-height:130px;resize:vertical;line-height:1.5;display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px}
+button{font-weight:700;border:0;border-radius:10px;padding:9px 16px;background:var(--navy);color:#fff;cursor:pointer;transition:background .15s,transform .05s}
+button:hover{background:var(--navy-2)}button:active{transform:scale(.97)}
+.btn-primary{background:var(--coral);color:var(--navy)}.btn-primary:hover{background:#fb8c67}
+.btn-outline{background:transparent;color:var(--navy);border:1px solid var(--line)}.btn-outline:hover{background:#fff}
+.wrap{max-width:1120px;margin:0 auto;padding:28px 24px 72px}
+.aviso{display:flex;gap:10px;align-items:flex-start;background:#fff3cd;border:1px solid #f0dca0;color:#6b5405;padding:12px 16px;border-radius:12px;font-size:13px;font-weight:600;margin-bottom:28px}
+.funil{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:8px}
+.funil-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;box-shadow:0 1px 2px rgba(16,40,59,.04)}
+.funil-icon{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;background:#e3efea;color:#276e6b;font-size:15px;margin-bottom:10px}
+.funil-card:nth-child(2) .funil-icon{background:#ffe9d6;color:var(--coral-dark)}
+.funil-card:nth-child(3) .funil-icon{background:#e5eafa;color:#435982}
+.funil-card:nth-child(4) .funil-icon{background:#dcebe6;color:#246b56}
+.funil-card:nth-child(5) .funil-icon{background:#fde1d7;color:var(--coral-dark)}
+.funil-card b{display:block;font-family:var(--head);font-size:26px;letter-spacing:-.03em;line-height:1.1}
+.funil-card span{font-size:12px;color:var(--muted);font-weight:700}
+.import-form{display:flex;gap:10px;flex-wrap:wrap;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:14px}
+.import-form input{flex:1;min-width:240px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.table-scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;background:#f3f1ea;color:var(--muted);font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;font-weight:800;padding:10px 14px;white-space:nowrap}
+td{padding:10px 14px;border-top:1px solid var(--line);vertical-align:middle}
+tbody tr:hover td{background:#faf8f2}
+td form{display:flex;gap:6px;align-items:center}
+.badge{display:inline-block;padding:3px 10px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.01em;white-space:nowrap;background:#ece9e0;color:#5a6a70}
+.badge-novo{background:#e5eafa;color:#435982}.badge-selecionado{background:#ffe9d6;color:#9a5a24}.badge-em_producao{background:#fff3cd;color:#7a5b06}
+.badge-publicado,.badge-publicada,.badge-revisado,.badge-pdf_pronto,.badge-aprovada{background:#dcebe6;color:#246b56}
+.badge-descartado{background:#f3e4e4;color:#9a3b3b}.badge-rascunho{background:#ffe9d6;color:#9a5a24}.badge-mock{background:#ece9e0;color:#6b6358}.badge-manual{background:#dcebe6;color:#246b56}
+.empty{padding:28px 14px;text-align:center;color:var(--muted);font-size:13px}
+.section{margin-bottom:40px}
+.row-form select{min-width:140px}
+.pill-links a{margin-right:4px}
+.login-shell{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:radial-gradient(640px circle at 12% 10%,rgba(241,121,82,.12),transparent 60%),radial-gradient(760px circle at 88% 92%,rgba(124,169,164,.16),transparent 60%),var(--cream)}
+.login-card{width:100%;max-width:380px;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:36px 32px;box-shadow:var(--shadow)}
+.login-card .brand{justify-content:center;width:100%;font-size:20px;margin-bottom:6px}
+.login-tag{display:block;text-align:center;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:800;margin-bottom:26px}
+.login-card label{display:block;font-size:12px;font-weight:700;color:var(--muted);margin-bottom:6px}
+.login-card input{width:100%;margin-bottom:16px;padding:12px 14px}
+.login-card button{width:100%;padding:12px;font-size:14px}
+.login-error{background:#f8e3e1;border:1px solid #eab9b4;color:#a3362a;padding:10px 14px;border-radius:10px;font-size:13px;font-weight:600;margin-bottom:16px}
+.login-foot{text-align:center;margin-top:20px;font-size:12px;color:var(--muted)}
+.revisao-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;background:var(--navy);color:#fff;border-radius:var(--radius);padding:20px 24px;margin-bottom:28px}
+.revisao-head h2{color:#fff;margin:0}
+.revisao-head form button{background:var(--coral);color:var(--navy)}
+.revisao-head form button:hover{background:#fb8c67}
+.item-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;margin-bottom:14px}
+.item-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:10px}
+.item-head b{font-size:14px}
+.item-actions{margin-top:10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.gabarito-field{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;color:var(--muted);margin:10px 0}
+.gabarito-field input{width:60px;text-align:center;text-transform:uppercase}
+.alternativas{background:#f3f1ea;border-radius:8px;padding:10px 12px;font:12px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--navy-2);white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 10px}
+.ruim{background:#f8e3e1;border:1px solid #eab9b4;color:#a3362a;padding:12px 16px;border-radius:12px;font-size:14px;font-weight:600;display:inline-block;margin-bottom:12px}
+@media(max-width:640px){.topbar-inner{padding:12px 16px}.wrap{padding:20px 16px 56px}.revisao-head{flex-direction:column;align-items:stretch}}
+`;
+
+const ICONES_FUNIL = ['◎', '✳', '▤', '↗', '✓'];
+const badge = (s: unknown) => { const v = String(s ?? ''); const slug = v.toLowerCase().replace(/[^a-z0-9_]+/g, '_'); return `<span class="badge badge-${esc(slug)}">${esc(v)}</span>`; };
+
+const page = (titulo: string, corpo: string, csrf = '', variante: 'app' | 'login' = 'app') => {
+  const nav = variante === 'login' ? '' : `<header class="topbar"><div class="topbar-inner">
+<a class="brand" href="${L('/')}"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>Resumix<span class="brand-dot">.</span><span class="brand-suffix">painel</span></a>
+<span class="spacer"></span>
+${csrf ? `<form method="post" action="${L('/sair')}"><input type="hidden" name="csrf" value="${csrf}"><button class="btn-outline" type="submit">Sair</button></form>` : ''}
+</div></header>`;
+  const miolo = variante === 'login' ? corpo : `<main class="wrap">${usaMock() ? '<div class="aviso">⚠ Modo MOCK ativo (sem ANTHROPIC_API_KEY): conteúdo fictício, não publicável.</div>' : ''}${corpo}</main>`;
+  return `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>${esc(titulo)} · Resumix</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><style>${CSS}</style></head><body>${nav}${miolo}</body></html>`;
+};
+
+function telaEntrar(erro?: string) {
+  return page('Entrar', `<div class="login-shell"><div class="login-card">
+<a class="brand" href="${L('/')}"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>Resumix<span class="brand-dot">.</span></a>
+<span class="login-tag">Painel da operação</span>
+${erro ? `<div class="login-error">${esc(erro)}</div>` : ''}
+<form method="post" action="${L('/entrar')}">
+<label for="token">Token de acesso</label>
+<input id="token" name="token" type="password" placeholder="DASHBOARD_TOKEN" autocomplete="current-password" required${erro ? '' : ' autofocus'}>
+<button class="btn-primary" type="submit">Entrar</button>
+</form>
+<p class="login-foot">Acesso restrito à equipe. Uso interno.</p>
+</div></div>`, '', 'login');
+}
 
 async function painel(db: Db, csrf: string) {
   const funil = (await db.query<any>(`SELECT
@@ -54,13 +153,13 @@ async function painel(db: Db, csrf: string) {
       round(COALESCE((SELECT sum(custo_usd) FROM geracoes_log g WHERE g.apostila_id=a.id),0)::numeric*$1,2) brl
     FROM apostilas a LEFT JOIN produtos_kiwify k ON k.apostila_id=a.id ORDER BY a.id DESC`, [config.usdBrl]);
   const [{ usd, brl }] = await db.query<any>(`SELECT round(COALESCE(sum(custo_usd),0)::numeric,4) usd, round(COALESCE(sum(custo_usd),0)::numeric*$1,2) brl FROM geracoes_log`, [config.usdBrl]);
-  const f = (n: string, v: number) => `<div><b>${v}</b>${n}</div>`;
-  return page('Painel', `<h2>Funil de produção</h2><div class="funil">${f('editais capturados', funil.capturados)}${f('conteúdo gerado', funil.conteudo)}${f('PDF pronto', funil.pdf)}${f('publicado na Kiwify', funil.kiwify)}${f('anúncio ativo', funil.anuncio)}</div>
-<h2>Importar edital por URL</h2><form method="post" action="${L('/ingerir')}"><input type="hidden" name="csrf" value="${csrf}"><input name="url" type="url" size="70" placeholder="https://… (página do edital ou PDF)" required><button>Importar</button></form>
-<h2>Editais</h2><table><tr><th>#</th><th>Órgão</th><th>Banca</th><th>Cat.</th><th>Vagas</th><th>Prova</th><th>Status</th></tr>${editais.map((e) => `<tr><td>${e.id}</td><td>${esc(e.orgao)}</td><td>${esc(e.banca)}</td><td>${esc(e.categoria)}</td><td>${e.vagas_total ?? ''}</td><td>${esc(e.prova)}</td>
-<td><form method="post" action="${L(`/edital/${e.id}/status`)}"><input type="hidden" name="csrf" value="${csrf}"><select name="status">${STATUS.map((s) => `<option${s === e.status ? ' selected' : ''}>${s}</option>`).join('')}</select><button>ok</button></form></td></tr>`).join('')}</table>
-<h2>Apostilas e custo de API <small>(total US$ ${usd} ≈ R$ ${brl})</small></h2><table><tr><th>#</th><th>Título</th><th>Status</th><th>Págs</th><th>Questões</th><th>Custo US$</th><th>R$</th><th>Links</th></tr>${aps.map((a) => `<tr><td>${a.id}</td><td>${esc(a.titulo)}</td><td>${esc(a.status)}</td><td>${a.pdf_paginas ?? ''}</td><td>${a.num_questoes ?? ''}</td><td>${a.usd}</td><td>${a.brl}</td>
-<td><a href="${L(`/apostila/${a.id}`)}">revisar</a>${a.pdf_paginas ? ` · <a href="${L(`/pdf/${a.id}`)}">PDF</a>` : ''}${a.checkout_url && /^https:\/\//.test(a.checkout_url) ? ` · <a href="${esc(a.checkout_url)}" rel="noopener noreferrer">checkout</a>` : ''}</td></tr>`).join('')}</table>`, csrf);
+  const f = (n: string, v: number, i: number) => `<div class="funil-card"><span class="funil-icon" aria-hidden="true">${ICONES_FUNIL[i]}</span><b>${v}</b><span>${n}</span></div>`;
+  return page('Painel', `<section class="section"><h2>Funil de produção</h2><div class="funil">${f('editais capturados', funil.capturados, 0)}${f('conteúdo gerado', funil.conteudo, 1)}${f('PDF pronto', funil.pdf, 2)}${f('publicado na Kiwify', funil.kiwify, 3)}${f('anúncio ativo', funil.anuncio, 4)}</div></section>
+<section class="section"><h2>Importar edital por URL</h2><form class="import-form" method="post" action="${L('/ingerir')}"><input type="hidden" name="csrf" value="${csrf}"><input name="url" type="url" placeholder="https://… (página do edital ou PDF)" required><button class="btn-primary" type="submit">Importar</button></form></section>
+<section class="section"><h2>Editais</h2><div class="card table-scroll"><table><tr><th>#</th><th>Órgão</th><th>Banca</th><th>Cat.</th><th>Vagas</th><th>Prova</th><th>Status</th></tr>${editais.length ? editais.map((e) => `<tr><td>${e.id}</td><td>${esc(e.orgao)}</td><td>${esc(e.banca)}</td><td>${esc(e.categoria)}</td><td>${e.vagas_total ?? ''}</td><td>${esc(e.prova)}</td>
+<td><form class="row-form" method="post" action="${L(`/edital/${e.id}/status`)}"><input type="hidden" name="csrf" value="${csrf}"><select name="status">${STATUS.map((s) => `<option${s === e.status ? ' selected' : ''}>${s}</option>`).join('')}</select><button type="submit">ok</button></form></td></tr>`).join('') : `<tr><td colspan="7" class="empty">Nenhum edital capturado ainda. Importe um pela URL acima.</td></tr>`}</table></div></section>
+<section class="section"><h2>Apostilas e custo de API <small>(total US$ ${usd} ≈ R$ ${brl})</small></h2><div class="card table-scroll"><table><tr><th>#</th><th>Título</th><th>Status</th><th>Págs</th><th>Questões</th><th>Custo US$</th><th>R$</th><th>Links</th></tr>${aps.length ? aps.map((a) => `<tr><td>${a.id}</td><td>${esc(a.titulo)}</td><td>${badge(a.status)}</td><td>${a.pdf_paginas ?? ''}</td><td>${a.num_questoes ?? ''}</td><td>${a.usd}</td><td>${a.brl}</td>
+<td class="pill-links"><a href="${L(`/apostila/${a.id}`)}">revisar</a>${a.pdf_paginas ? ` · <a href="${L(`/pdf/${a.id}`)}">PDF</a>` : ''}${a.checkout_url && /^https:\/\//.test(a.checkout_url) ? ` · <a href="${esc(a.checkout_url)}" rel="noopener noreferrer">checkout</a>` : ''}</td></tr>`).join('') : `<tr><td colspan="8" class="empty">Nenhuma apostila em produção ainda.</td></tr>`}</table></div></section>`, csrf);
 }
 
 async function revisao(db: Db, id: number, csrf: string) {
@@ -68,12 +167,12 @@ async function revisao(db: Db, id: number, csrf: string) {
   if (!a) return null;
   const rs = await db.query<any>(`SELECT r.id,r.markdown,r.status,r.origem,t.titulo FROM resumos r JOIN topicos t ON t.id=r.topico_id WHERE r.apostila_id=$1 ORDER BY t.id`, [id]);
   const qs = await db.query<any>(`SELECT q.id,q.enunciado,q.alternativas,q.gabarito,q.comentario,q.status,q.origem FROM questoes q WHERE q.apostila_id=$1 ORDER BY q.disciplina_id,q.ordem`, [id]);
-  const h = (n: string) => `<input type="hidden" name="csrf" value="${csrf}">`;
-  return page('Revisão', `<h2>${esc(a.titulo)} — ${esc(a.status)}</h2>
-<form method="post" action="${L(`/apostila/${id}/aprovar`)}">${h('')}<button>Aprovar TUDO (após revisar)</button></form>
-<h3>Resumos (${rs.length})</h3>${rs.map((r) => `<form method="post" action="${L(`/resumo/${r.id}`)}">${h('')}<b>${esc(r.titulo)}</b> [${esc(r.status)} · ${esc(r.origem)}]<textarea name="markdown">${esc(r.markdown)}</textarea><button>Salvar como revisado</button></form>`).join('')}
-<h3>Questões (${qs.length})</h3>${qs.map((q) => `<form method="post" action="${L(`/questao/${q.id}`)}">${h('')}<p>[${esc(q.status)} · ${esc(q.origem)}]</p>
-<textarea name="enunciado">${esc(q.enunciado)}</textarea><pre>${esc(JSON.stringify(q.alternativas))}</pre>Gabarito: <input name="gabarito" size="3" value="${esc(q.gabarito)}"><textarea name="comentario">${esc(q.comentario)}</textarea><button>Salvar como revisado</button></form>`).join('<hr>')}`, csrf);
+  const h = () => `<input type="hidden" name="csrf" value="${csrf}">`;
+  return page('Revisão', `<div class="revisao-head"><h2>${esc(a.titulo)} ${badge(a.status)}</h2>
+<form method="post" action="${L(`/apostila/${id}/aprovar`)}">${h()}<button type="submit">Aprovar TUDO (após revisar)</button></form></div>
+<section class="section"><h3>Resumos (${rs.length})</h3>${rs.length ? rs.map((r) => `<form class="item-card" method="post" action="${L(`/resumo/${r.id}`)}">${h()}<div class="item-head"><b>${esc(r.titulo)}</b>${badge(r.status)}${badge(r.origem)}</div><textarea name="markdown">${esc(r.markdown)}</textarea><div class="item-actions"><button type="submit">Salvar como revisado</button></div></form>`).join('') : `<p class="empty">Nenhum resumo gerado ainda.</p>`}</section>
+<section class="section"><h3>Questões (${qs.length})</h3>${qs.length ? qs.map((q) => `<form class="item-card" method="post" action="${L(`/questao/${q.id}`)}">${h()}<div class="item-head">${badge(q.status)}${badge(q.origem)}</div>
+<textarea name="enunciado">${esc(q.enunciado)}</textarea><pre class="alternativas">${esc(JSON.stringify(q.alternativas, null, 2))}</pre><label class="gabarito-field">Gabarito <input name="gabarito" size="3" value="${esc(q.gabarito)}"></label><textarea name="comentario">${esc(q.comentario)}</textarea><div class="item-actions"><button type="submit">Salvar como revisado</button></div></form>`).join('') : `<p class="empty">Nenhuma questão gerada ainda.</p>`}</section>`, csrf);
 }
 
 function lerCorpo(req: http.IncomingMessage, max = 1_000_000): Promise<URLSearchParams> {
@@ -113,7 +212,7 @@ export function criarListener(db: Db): Listener {
         }
       }
       if (p === '/entrar' && req.method === 'POST') {
-        if (limite.bloqueado(ip)) return enviar(429, page('Bloqueado', '<p>Muitas tentativas. Aguarde.</p>'));
+        if (limite.bloqueado(ip)) return enviar(429, telaEntrar('Muitas tentativas. Aguarde alguns minutos.'));
         const f = await lerCorpo(req);
         if (TOKEN && igualSeguro(f.get('token') || '', TOKEN)) {
           limite.ok(ip);
@@ -122,10 +221,10 @@ export function criarListener(db: Db): Listener {
           return redir(L('/'), { 'Set-Cookie': `sid=${novoSid}; HttpOnly; SameSite=Strict; Path=/; Max-Age=28800${process.env.COOKIE_SECURE === '0' ? '' : '; Secure'}` });
         }
         limite.falha(ip);
-        return enviar(401, page('Entrar', `<p class="ruim">Token inválido.</p><a href="${L('/')}">voltar</a>`));
+        return enviar(401, telaEntrar('Token inválido.'));
       }
       if (!logado) {
-        return enviar(200, page('Entrar', `<h2>Acesso restrito</h2><form method="post" action="${L('/entrar')}"><input name="token" type="password" placeholder="DASHBOARD_TOKEN" autocomplete="current-password" required><button>Entrar</button></form>`));
+        return enviar(200, telaEntrar());
       }
       const csrf = csrfDe(sid!);
       let f: URLSearchParams | null = null;
@@ -148,7 +247,7 @@ export function criarListener(db: Db): Listener {
       if (req.method === 'POST' && f) {
         if (p === '/sair') { return redir(L('/'), { 'Set-Cookie': 'sid=; Max-Age=0; Path=/' }); }
         if (p === '/ingerir') {
-          try { await ingerirUrl(db, (f.get('url') || '').trim()); } catch (e: any) { return enviar(400, page('Erro', `<p class="ruim">${esc(redigirSegredos(e.message))}</p><a href="${L('/')}">voltar</a>`, csrf)); }
+          try { await ingerirUrl(db, (f.get('url') || '').trim()); } catch (e: any) { return enviar(400, page('Erro', `<div class="ruim">${esc(redigirSegredos(e.message))}</div><p><a href="${L('/')}">← voltar ao painel</a></p>`, csrf)); }
           return redir(L('/'));
         }
         if ((m = p.match(/^\/edital\/(\d+)\/status$/))) {
