@@ -9,6 +9,7 @@ window.SITE_CONTENT = {
   nivel: 'superior',
   dataProva: '2027-03-07',
   prazoInscricao: '2026-12-16',
+  siglaCurta: 'PC-PE 2026',
   paginas: 128,
   questoes: 129,
   disciplinas: [

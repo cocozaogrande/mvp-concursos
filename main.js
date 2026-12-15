@@ -24,8 +24,10 @@
   if (c.edital && c.cargo) {
     document.title = `${c.cargo} | ${c.orgao} — ${c.brand}`;
     $('meta[name="description"]').content = `Material digital para ${c.cargo} da ${c.orgao}. Resumos e questões comentadas para estudar com direção.`;
-    $('.hero-eyebrow').innerHTML = `<span class="live-dot"></span> PC-PE 2026 / AGENTE E ESCRIVÃO`;
-    const date = c.dataProva ? ` · Prova ${formatDate(c.dataProva)}` : '';
+    const siglaCargo = `${c.siglaCurta || c.edital} / ${c.cargo}`.toUpperCase();
+    $('.hero-eyebrow').innerHTML = `<span class="live-dot"></span> ${siglaCargo}`;
+    const dataProvaFmt = c.dataProva ? formatDate(c.dataProva) : '';
+    const date = dataProvaFmt ? ` · Prova ${dataProvaFmt}` : '';
     setText('[data-edital-label]', `${c.edital} · ${c.cargo}${date}`);
     $('.hero-description').textContent = `Para quem vai prestar ${c.cargo} da ${c.orgao}: transforme um edital extenso em estudo com direção, resumos objetivos e questões comentadas.`;
     $('[data-audience]').textContent = `Para candidatos a ${c.cargo} da ${c.orgao}, de nível ${c.nivel || 'a confirmar'}. A prova informada está marcada para ${formatDate(c.dataProva)}. Material independente, sem vínculo com o órgão ou a banca.`;
@@ -35,16 +37,20 @@
       ? `Inscrições até ${formatDate(c.prazoInscricao)}. Prova em ${formatDate(c.dataProva)}.`
       : `Prova em ${formatDate(c.dataProva)}. Comece sua preparação agora.`;
     $('.hero-foot').innerHTML = `<span class="mini-check" aria-hidden="true">✓</span> ${timing} <span class="hero-foot-divider"></span><span class="mini-check" aria-hidden="true">✓</span> Garantia de 7 dias`;
-    $('.sheet-kicker').textContent = 'PC-PE 2026 / AGENTE E ESCRIVÃO';
-    $('.sheet-main p').textContent = 'Preparação para a prova de 07/03/2027. Resumos objetivos e questões comentadas.';
+    $('.sheet-kicker').textContent = siglaCargo;
+    $('.sheet-main p').textContent = `Preparação para a prova${dataProvaFmt ? ` de ${dataProvaFmt}` : ''}. Resumos objetivos e questões comentadas.`;
   }
 
   const details = [];
   if (c.edital) details.push(c.edital);
   if (c.banca) details.push(`Banca: ${c.banca}`);
   if (c.nivel) details.push(`Nível ${c.nivel}`);
-  if (details.length) $('[data-details-intro]').textContent = details.join(' · ') + '. A lista de disciplinas e as quantidades do material serão publicadas quando confirmadas.';
-  if (Array.isArray(c.disciplinas) && c.disciplinas.length) {
+  const disciplinasDefinidas = Array.isArray(c.disciplinas) && c.disciplinas.length > 0;
+  if (details.length) {
+    const aviso = disciplinasDefinidas ? '.' : '. A lista de disciplinas e as quantidades do material serão publicadas quando confirmadas.';
+    $('[data-details-intro]').textContent = details.join(' · ') + aviso;
+  }
+  if (disciplinasDefinidas) {
     const list = $('[data-disciplines]');
     c.disciplinas.forEach(subject => { const item = document.createElement('span'); item.textContent = subject; list.append(item); });
   }
