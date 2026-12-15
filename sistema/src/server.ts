@@ -67,8 +67,10 @@ function lerCorpo(req: http.IncomingMessage, max = 1_000_000): Promise<URLSearch
 }
 const cookie = (req: http.IncomingMessage, nome: string) => (req.headers.cookie || '').split(/;\s*/).map((c) => c.split('=')).find(([k]) => k === nome)?.[1];
 
-export function criarServidor(db: Db) {
-  return http.createServer(async (req, res) => {
+export type Listener = (req: http.IncomingMessage, res: http.ServerResponse) => Promise<void>;
+
+export function criarListener(db: Db): Listener {
+  return async (req, res) => {
     const enviar = (status: number, corpo: string, extra: Record<string, string> = {}) => {
       res.writeHead(status, { 'Content-Type': 'text/html; charset=utf-8', ...CABECALHOS_SEGURANCA, ...extra }); res.end(corpo);
     };
@@ -145,7 +147,11 @@ export function criarServidor(db: Db) {
       console.error('erro:', redigirSegredos(String(e?.stack || e)));
       enviar(500, 'erro interno');                       // nunca devolve stack ao cliente
     }
-  });
+  };
+}
+
+export function criarServidor(db: Db): http.Server {
+  return http.createServer(criarListener(db));
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
