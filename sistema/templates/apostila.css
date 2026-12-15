@@ -1,0 +1,25 @@
+@page { size: A4; }
+* { box-sizing: border-box; }
+body { font-family: "Georgia", "Times New Roman", serif; font-size: 11pt; line-height: 1.5; color: #1a1a1a; }
+h1 { font-family: "Helvetica", Arial, sans-serif; color: #0b2a4a; font-size: 22pt; border-bottom: 3px solid #c8102e; padding-bottom: 6px; margin: 0 0 14px; }
+h2 { font-family: "Helvetica", Arial, sans-serif; color: #0b2a4a; font-size: 15pt; margin: 22px 0 8px; }
+h3 { font-family: "Helvetica", Arial, sans-serif; color: #c8102e; font-size: 12.5pt; margin: 18px 0 6px; break-after: avoid; }
+.nova-pagina { break-before: page; }
+ul, ol { margin: 4px 0 8px 20px; padding: 0; }
+blockquote { margin: 8px 0; padding: 6px 12px; background: #f3f6fa; border-left: 4px solid #0b2a4a; break-inside: avoid; }
+.capa { height: 245mm; display: flex; flex-direction: column; justify-content: center; text-align: center; background: #0b2a4a; color: #fff; padding: 30mm 15mm; margin: -22mm -18mm -20mm; position: relative; }
+.capa .selo { align-self: center; background: #c8102e; padding: 6px 22px; font: bold 13pt Helvetica, Arial, sans-serif; letter-spacing: 2px; margin-bottom: 28px; }
+.capa-titulo { font-size: 30pt; color: #fff; border: 0; margin-bottom: 4px; }
+.capa-sub { color: #cfe0f3; font-weight: normal; }
+.capa-cargos { margin: 26px 0; font: bold 16pt Helvetica, Arial, sans-serif; line-height: 1.6; }
+.capa-info { font: 12pt Helvetica, Arial, sans-serif; color: #cfe0f3; }
+.capa-rodape { position: absolute; bottom: 18mm; left: 0; right: 0; font: 11pt Helvetica, Arial, sans-serif; }
+.rascunho { position: absolute; top: 14mm; left: 0; right: 0; font: bold 14pt Helvetica; color: #ffcc00; }
+.toc, .toc ul { list-style: none; margin-left: 0; } .toc ul { margin-left: 18px; font-size: 10pt; }
+.toc a { color: #0b2a4a; text-decoration: none; }
+.aviso { margin-top: 30px; font-size: 9.5pt; color: #555; border-top: 1px solid #ccc; padding-top: 10px; }
+.questao { margin: 12px 0; break-inside: avoid; }
+.alts { list-style-type: upper-alpha; } .alts li { margin: 3px 0; } .ce { margin: 2px 0 0 4px; color: #444; }
+.gab { margin: 10px 0; break-inside: avoid; } .gab p { margin: 2px 0; }
+table.plano { width: 100%; border-collapse: collapse; font: 9.5pt Helvetica, Arial, sans-serif; }
+table.plano td { border: 1px solid #ccd; padding: 6px 8px; vertical-align: top; } table.plano td:first-child { width: 90px; background: #f3f6fa; }

@@ -1,0 +1,66 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { openDb } from './db.js';
+import { config, usaMock } from './config.js';
+import { seedPcpe } from './seed.js';
+import { extrairPrograma, salvarPrograma, ProgramaSchema } from './pipeline/extract.js';
+import { criarApostila, gerarResumos, gerarQuestoes, aprovarTudo } from './pipeline/generate.js';
+import { gerarPlano } from './pipeline/plano.js';
+import { gerarPdf } from './pipeline/pdf.js';
+
+const [, , cmd, ...args] = process.argv;
+const flag = (n: string) => { const i = args.indexOf(`--${n}`); return i >= 0 ? args[i + 1] : undefined; };
+const has = (n: string) => args.includes(`--${n}`);
+const num = (s?: string) => (s ? Number(s) : undefined);
+
+const AJUDA = `Uso: npm run cli -- <comando>
+  seed:pcpe                               cria o edital PC-PE 2026 (dados reais informados)
+  editais                                 lista editais
+  extrair <editalId> [--pdf f.pdf|--texto f.txt|--json programa.json]
+  apostila <editalId> [--questoes 20]     cria apostila (todos os cargos)
+  gerar <apostilaId>                      resumos + questões + plano (idempotente: retoma de onde parou)
+  aprovar <apostilaId>                    aprova todo o conteúdo (após revisão)
+  pdf <apostilaId> [--rascunho]           monta o PDF
+  custos [editalId]                       gasto de API por apostila
+  rodar <editalId> [--questoes 20]        extrair -> gerar -> aprovar -> pdf rascunho (teste ponta a ponta)
+Modo atual: ${usaMock() ? 'MOCK (sem ANTHROPIC_API_KEY — conteúdo fictício, custo zero)' : 'API real'}`;
+
+const db = await openDb();
+try {
+  switch (cmd) {
+    case 'seed:pcpe': console.log('edital id =', await seedPcpe(db)); break;
+    case 'editais': console.table(await db.query(`SELECT id,orgao,banca,status,vagas_total,data_prova::text AS prova FROM editais ORDER BY id`)); break;
+    case 'extrair': {
+      const id = Number(args[0]);
+      const pdf = flag('pdf');
+      if (pdf) await db.query('UPDATE editais SET pdf_path=$2 WHERE id=$1', [id, path.resolve(pdf)]);
+      const json = flag('json');
+      if (json) { await salvarPrograma(db, id, ProgramaSchema.parse(JSON.parse(fs.readFileSync(json, 'utf8')))); console.log('programa importado'); break; }
+      const texto = flag('texto');
+      const r = await extrairPrograma(db, id, { texto: texto ? fs.readFileSync(texto, 'utf8') : undefined });
+      console.log(JSON.stringify(r.dados, null, 1).slice(0, 1500)); break;
+    }
+    case 'apostila': console.log('apostila id =', await criarApostila(db, Number(args[0]), null, num(flag('questoes')) ?? 20)); break;
+    case 'gerar': {
+      const id = Number(args[0]);
+      console.log('resumos:', await gerarResumos(db, id));
+      console.log('questões:', await gerarQuestoes(db, id));
+      console.log('semanas no plano:', (await gerarPlano(db, id)).length); break;
+    }
+    case 'aprovar': await aprovarTudo(db, Number(args[0])); console.log('aprovado'); break;
+    case 'pdf': console.log(await gerarPdf(db, Number(args[0]), { rascunho: has('rascunho') })); break;
+    case 'custos':
+      console.table(await db.query(
+        `SELECT a.id AS apostila, a.titulo, count(g.id)::int AS chamadas, COALESCE(sum(g.tokens_in),0)::int AS tok_in, COALESCE(sum(g.tokens_out),0)::int AS tok_out,
+                round(COALESCE(sum(g.custo_usd),0)::numeric,4) AS usd, round(COALESCE(sum(g.custo_usd),0)::numeric * ${config.usdBrl},2) AS brl
+           FROM apostilas a LEFT JOIN geracoes_log g ON g.apostila_id=a.id ${args[0] ? 'WHERE a.edital_id=' + Number(args[0]) : ''} GROUP BY a.id,a.titulo ORDER BY a.id`)); break;
+    case 'rodar': {
+      const eid = Number(args[0]);
+      await extrairPrograma(db, eid);
+      const aid = await criarApostila(db, eid, null, num(flag('questoes')) ?? 20);
+      await gerarResumos(db, aid); await gerarQuestoes(db, aid); await gerarPlano(db, aid);
+      console.log(await gerarPdf(db, aid, { rascunho: true })); break;
+    }
+    default: console.log(AJUDA);
+  }
+} finally { await db.close(); }
