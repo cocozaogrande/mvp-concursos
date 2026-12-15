@@ -15,6 +15,7 @@ export const config = {
   databaseUrl: process.env.DATABASE_URL || '',                 // Supabase/Postgres. Vazio => PGlite local
   pgliteDir: process.env.PGLITE_DIR || path.join(ROOT, '.data', 'pglite'),
   anthropicKey: process.env.ANTHROPIC_API_KEY || '',
+  kiwifyWebhookToken: process.env.KIWIFY_WEBHOOK_TOKEN || '', // token de assinatura do webhook (Kiwify > Apps > Webhooks)
   // Um modelo por etapa. Começa em Sonnet (mais barato); suba para claude-opus-5-5 por etapa se a qualidade não bastar.
   modelos: {
     extracao: process.env.MODEL_EXTRACAO || 'claude-sonnet-5-5',
