@@ -1,0 +1,11 @@
+{
+  "rewrites": [
+    { "source": "/painel", "destination": "/api/painel" },
+    { "source": "/painel/(.*)", "destination": "/api/painel" }
+  ],
+  "functions": {
+    "api/painel.ts": {
+      "includeFiles": "sistema/db/migrations/**"
+    }
+  }
+}

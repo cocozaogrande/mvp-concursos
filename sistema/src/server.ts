@@ -11,15 +11,34 @@ const TOKEN = process.env.DASHBOARD_TOKEN || '';
 const HOST = process.env.HOST || '127.0.0.1';            // por padrão só local; para expor, use proxy HTTPS (ver SEGURANCA.md)
 const PORT = Number(process.env.PORT || 3100);
 const STATUS = ['novo', 'selecionado', 'em_producao', 'publicado', 'descartado'];
-const sessoes = new Map<string, { csrf: string; ate: number }>();
 const limite = new LimiteTentativas();
+
+/* Permite montar o painel sob um subcaminho (ex.: /painel) quando ele divide o domínio
+   com outro site (a landing page), sem mudar nada de quem roda na raiz (local/CLI). */
+const BASE = (process.env.PAINEL_BASE_PATH || '').replace(/\/+$/, '');
+const L = (caminho: string) => BASE + caminho;
+
+/* Sessão sem estado (cookie assinado): necessário porque o painel roda como função serverless —
+   cada requisição pode cair numa instância/região diferente, então um Map em memória não é
+   compartilhado entre elas (era o motivo do login "não funcionar"). */
+const SEGREDO_SESSAO = crypto.createHash('sha256').update(`sessao:${TOKEN}`).digest();
+const assinar = (msg: string) => crypto.createHmac('sha256', SEGREDO_SESSAO).update(msg).digest('hex');
+function sessaoValida(sid: string | undefined): boolean {
+  if (!sid) return false;
+  const i = sid.lastIndexOf('.');
+  if (i < 0) return false;
+  const exp = sid.slice(0, i), assinatura = sid.slice(i + 1);
+  if (!/^\d+$/.test(exp) || assinatura.length !== 64) return false;
+  return igualSeguro(assinatura, assinar(exp)) && Number(exp) > Date.now();
+}
+const csrfDe = (sid: string) => assinar(`${sid}:csrf`);
 
 const page = (titulo: string, corpo: string, csrf = '') => `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>${esc(titulo)}</title>
 <meta name="viewport" content="width=device-width,initial-scale=1"><style>
 body{font:14px system-ui,sans-serif;margin:20px;color:#222}table{border-collapse:collapse;width:100%;margin:8px 0}td,th{border:1px solid #ddd;padding:5px 8px;text-align:left;vertical-align:top}
 th{background:#f3f3f3}.funil{display:flex;gap:8px;flex-wrap:wrap}.funil div{background:#eef3fa;padding:10px 16px;border-radius:6px}.funil b{font-size:22px;display:block}
 .aviso{background:#fff3cd;padding:8px 12px;border-radius:6px}textarea{width:100%;min-height:120px}input,select,button{font:inherit;padding:4px 8px}nav a{margin-right:14px}.ok{color:#0a7a2f}.ruim{color:#b00020}
-</style></head><body><nav><a href="/">Painel</a>${csrf ? `<form method="post" action="/sair" style="display:inline"><input type="hidden" name="csrf" value="${csrf}"><button>Sair</button></form>` : ''}</nav>
+</style></head><body><nav><a href="${L('/')}">Painel</a>${csrf ? `<form method="post" action="${L('/sair')}" style="display:inline"><input type="hidden" name="csrf" value="${csrf}"><button>Sair</button></form>` : ''}</nav>
 ${usaMock() ? '<p class="aviso">Modo MOCK ativo (sem ANTHROPIC_API_KEY): conteúdo fictício, não publicável.</p>' : ''}${corpo}</body></html>`;
 
 async function painel(db: Db, csrf: string) {
@@ -37,11 +56,11 @@ async function painel(db: Db, csrf: string) {
   const [{ usd, brl }] = await db.query<any>(`SELECT round(COALESCE(sum(custo_usd),0)::numeric,4) usd, round(COALESCE(sum(custo_usd),0)::numeric*$1,2) brl FROM geracoes_log`, [config.usdBrl]);
   const f = (n: string, v: number) => `<div><b>${v}</b>${n}</div>`;
   return page('Painel', `<h2>Funil de produção</h2><div class="funil">${f('editais capturados', funil.capturados)}${f('conteúdo gerado', funil.conteudo)}${f('PDF pronto', funil.pdf)}${f('publicado na Kiwify', funil.kiwify)}${f('anúncio ativo', funil.anuncio)}</div>
-<h2>Importar edital por URL</h2><form method="post" action="/ingerir"><input type="hidden" name="csrf" value="${csrf}"><input name="url" type="url" size="70" placeholder="https://… (página do edital ou PDF)" required><button>Importar</button></form>
+<h2>Importar edital por URL</h2><form method="post" action="${L('/ingerir')}"><input type="hidden" name="csrf" value="${csrf}"><input name="url" type="url" size="70" placeholder="https://… (página do edital ou PDF)" required><button>Importar</button></form>
 <h2>Editais</h2><table><tr><th>#</th><th>Órgão</th><th>Banca</th><th>Cat.</th><th>Vagas</th><th>Prova</th><th>Status</th></tr>${editais.map((e) => `<tr><td>${e.id}</td><td>${esc(e.orgao)}</td><td>${esc(e.banca)}</td><td>${esc(e.categoria)}</td><td>${e.vagas_total ?? ''}</td><td>${esc(e.prova)}</td>
-<td><form method="post" action="/edital/${e.id}/status"><input type="hidden" name="csrf" value="${csrf}"><select name="status">${STATUS.map((s) => `<option${s === e.status ? ' selected' : ''}>${s}</option>`).join('')}</select><button>ok</button></form></td></tr>`).join('')}</table>
+<td><form method="post" action="${L(`/edital/${e.id}/status`)}"><input type="hidden" name="csrf" value="${csrf}"><select name="status">${STATUS.map((s) => `<option${s === e.status ? ' selected' : ''}>${s}</option>`).join('')}</select><button>ok</button></form></td></tr>`).join('')}</table>
 <h2>Apostilas e custo de API <small>(total US$ ${usd} ≈ R$ ${brl})</small></h2><table><tr><th>#</th><th>Título</th><th>Status</th><th>Págs</th><th>Questões</th><th>Custo US$</th><th>R$</th><th>Links</th></tr>${aps.map((a) => `<tr><td>${a.id}</td><td>${esc(a.titulo)}</td><td>${esc(a.status)}</td><td>${a.pdf_paginas ?? ''}</td><td>${a.num_questoes ?? ''}</td><td>${a.usd}</td><td>${a.brl}</td>
-<td><a href="/apostila/${a.id}">revisar</a>${a.pdf_paginas ? ` · <a href="/pdf/${a.id}">PDF</a>` : ''}${a.checkout_url && /^https:\/\//.test(a.checkout_url) ? ` · <a href="${esc(a.checkout_url)}" rel="noopener noreferrer">checkout</a>` : ''}</td></tr>`).join('')}</table>`, csrf);
+<td><a href="${L(`/apostila/${a.id}`)}">revisar</a>${a.pdf_paginas ? ` · <a href="${L(`/pdf/${a.id}`)}">PDF</a>` : ''}${a.checkout_url && /^https:\/\//.test(a.checkout_url) ? ` · <a href="${esc(a.checkout_url)}" rel="noopener noreferrer">checkout</a>` : ''}</td></tr>`).join('')}</table>`, csrf);
 }
 
 async function revisao(db: Db, id: number, csrf: string) {
@@ -51,9 +70,9 @@ async function revisao(db: Db, id: number, csrf: string) {
   const qs = await db.query<any>(`SELECT q.id,q.enunciado,q.alternativas,q.gabarito,q.comentario,q.status,q.origem FROM questoes q WHERE q.apostila_id=$1 ORDER BY q.disciplina_id,q.ordem`, [id]);
   const h = (n: string) => `<input type="hidden" name="csrf" value="${csrf}">`;
   return page('Revisão', `<h2>${esc(a.titulo)} — ${esc(a.status)}</h2>
-<form method="post" action="/apostila/${id}/aprovar">${h('')}<button>Aprovar TUDO (após revisar)</button></form>
-<h3>Resumos (${rs.length})</h3>${rs.map((r) => `<form method="post" action="/resumo/${r.id}">${h('')}<b>${esc(r.titulo)}</b> [${esc(r.status)} · ${esc(r.origem)}]<textarea name="markdown">${esc(r.markdown)}</textarea><button>Salvar como revisado</button></form>`).join('')}
-<h3>Questões (${qs.length})</h3>${qs.map((q) => `<form method="post" action="/questao/${q.id}">${h('')}<p>[${esc(q.status)} · ${esc(q.origem)}]</p>
+<form method="post" action="${L(`/apostila/${id}/aprovar`)}">${h('')}<button>Aprovar TUDO (após revisar)</button></form>
+<h3>Resumos (${rs.length})</h3>${rs.map((r) => `<form method="post" action="${L(`/resumo/${r.id}`)}">${h('')}<b>${esc(r.titulo)}</b> [${esc(r.status)} · ${esc(r.origem)}]<textarea name="markdown">${esc(r.markdown)}</textarea><button>Salvar como revisado</button></form>`).join('')}
+<h3>Questões (${qs.length})</h3>${qs.map((q) => `<form method="post" action="${L(`/questao/${q.id}`)}">${h('')}<p>[${esc(q.status)} · ${esc(q.origem)}]</p>
 <textarea name="enunciado">${esc(q.enunciado)}</textarea><pre>${esc(JSON.stringify(q.alternativas))}</pre>Gabarito: <input name="gabarito" size="3" value="${esc(q.gabarito)}"><textarea name="comentario">${esc(q.comentario)}</textarea><button>Salvar como revisado</button></form>`).join('<hr>')}`, csrf);
 }
 
@@ -78,38 +97,39 @@ export function criarListener(db: Db): Listener {
     try {
       const url = new URL(req.url || '/', 'http://x');
       const ip = req.socket.remoteAddress || '?';
-      if (url.pathname === '/health') return enviar(200, 'ok');
+      let p = url.pathname;
+      if (BASE && (p === BASE || p.startsWith(BASE + '/'))) p = p.slice(BASE.length) || '/';
+      if (p === '/health') return enviar(200, 'ok');
 
       const sid = cookie(req, 'sid');
-      const sess = sid ? sessoes.get(sid) : undefined;
-      const logado = !!sess && sess.ate > Date.now();
+      const logado = sessaoValida(sid);
 
       if (req.method === 'POST') {            // CSRF: Origin deve ser o próprio host + token por sessão
         const origin = req.headers.origin;
         if (origin && new URL(origin).host !== req.headers.host) return enviar(403, 'origem inválida');
       }
-      if (url.pathname === '/entrar' && req.method === 'POST') {
+      if (p === '/entrar' && req.method === 'POST') {
         if (limite.bloqueado(ip)) return enviar(429, page('Bloqueado', '<p>Muitas tentativas. Aguarde.</p>'));
         const f = await lerCorpo(req);
         if (TOKEN && igualSeguro(f.get('token') || '', TOKEN)) {
           limite.ok(ip);
-          const id = crypto.randomBytes(32).toString('hex');
-          sessoes.set(id, { csrf: crypto.randomBytes(24).toString('hex'), ate: Date.now() + 8 * 3600_000 });
-          return redir('/', { 'Set-Cookie': `sid=${id}; HttpOnly; SameSite=Strict; Path=/; Max-Age=28800${process.env.COOKIE_SECURE === '0' ? '' : '; Secure'}` });
+          const exp = Date.now() + 8 * 3600_000;
+          const novoSid = `${exp}.${assinar(String(exp))}`;
+          return redir(L('/'), { 'Set-Cookie': `sid=${novoSid}; HttpOnly; SameSite=Strict; Path=/; Max-Age=28800${process.env.COOKIE_SECURE === '0' ? '' : '; Secure'}` });
         }
         limite.falha(ip);
-        return enviar(401, page('Entrar', '<p class="ruim">Token inválido.</p><a href="/">voltar</a>'));
+        return enviar(401, page('Entrar', `<p class="ruim">Token inválido.</p><a href="${L('/')}">voltar</a>`));
       }
       if (!logado) {
-        return enviar(200, page('Entrar', `<h2>Acesso restrito</h2><form method="post" action="/entrar"><input name="token" type="password" placeholder="DASHBOARD_TOKEN" autocomplete="current-password" required><button>Entrar</button></form>`));
+        return enviar(200, page('Entrar', `<h2>Acesso restrito</h2><form method="post" action="${L('/entrar')}"><input name="token" type="password" placeholder="DASHBOARD_TOKEN" autocomplete="current-password" required><button>Entrar</button></form>`));
       }
-      const csrf = sess!.csrf;
+      const csrf = csrfDe(sid!);
       let f: URLSearchParams | null = null;
       if (req.method === 'POST') {
         f = await lerCorpo(req);
         if (!igualSeguro(f.get('csrf') || '', csrf)) return enviar(403, 'csrf inválido');
       }
-      const p = url.pathname; let m: RegExpMatchArray | null;
+      let m: RegExpMatchArray | null;
 
       if (req.method === 'GET' && p === '/') return enviar(200, await painel(db, csrf));
       if (req.method === 'GET' && (m = p.match(/^\/apostila\/(\d+)$/))) {
@@ -122,14 +142,14 @@ export function criarListener(db: Db): Listener {
         return fs.createReadStream(a.pdf_path).pipe(res) && undefined;
       }
       if (req.method === 'POST' && f) {
-        if (p === '/sair') { if (sid) sessoes.delete(sid); return redir('/', { 'Set-Cookie': 'sid=; Max-Age=0; Path=/' }); }
+        if (p === '/sair') { return redir(L('/'), { 'Set-Cookie': 'sid=; Max-Age=0; Path=/' }); }
         if (p === '/ingerir') {
-          try { await ingerirUrl(db, (f.get('url') || '').trim()); } catch (e: any) { return enviar(400, page('Erro', `<p class="ruim">${esc(redigirSegredos(e.message))}</p><a href="/">voltar</a>`, csrf)); }
-          return redir('/');
+          try { await ingerirUrl(db, (f.get('url') || '').trim()); } catch (e: any) { return enviar(400, page('Erro', `<p class="ruim">${esc(redigirSegredos(e.message))}</p><a href="${L('/')}">voltar</a>`, csrf)); }
+          return redir(L('/'));
         }
         if ((m = p.match(/^\/edital\/(\d+)\/status$/))) {
           const s = f.get('status') || ''; if (!STATUS.includes(s)) return enviar(400, 'status inválido');
-          await db.query('UPDATE editais SET status=$2, atualizado_em=now() WHERE id=$1', [Number(m[1]), s]); return redir('/');
+          await db.query('UPDATE editais SET status=$2, atualizado_em=now() WHERE id=$1', [Number(m[1]), s]); return redir(L('/'));
         }
         if ((m = p.match(/^\/resumo\/(\d+)$/))) {
           await db.query(`UPDATE resumos SET markdown=$2, status='revisado', origem=CASE WHEN origem='mock' THEN 'mock' ELSE 'manual' END, atualizado_em=now() WHERE id=$1`, [Number(m[1]), (f.get('markdown') || '').slice(0, 20000)]);
@@ -140,7 +160,7 @@ export function criarListener(db: Db): Listener {
             [Number(m[1]), (f.get('enunciado') || '').slice(0, 5000), (f.get('gabarito') || '').toUpperCase().slice(0, 2), (f.get('comentario') || '').slice(0, 8000)]);
           return redir(req.headers.referer ? new URL(req.headers.referer).pathname : '/');
         }
-        if ((m = p.match(/^\/apostila\/(\d+)\/aprovar$/))) { await aprovarTudo(db, Number(m[1])); return redir(`/apostila/${m[1]}`); }
+        if ((m = p.match(/^\/apostila\/(\d+)\/aprovar$/))) { await aprovarTudo(db, Number(m[1])); return redir(L(`/apostila/${m[1]}`)); }
       }
       return enviar(404, 'não encontrado');
     } catch (e: any) {
