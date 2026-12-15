@@ -7,6 +7,9 @@ import { extrairPrograma, salvarPrograma, ProgramaSchema } from './pipeline/extr
 import { criarApostila, gerarResumos, gerarQuestoes, aprovarTudo } from './pipeline/generate.js';
 import { gerarPlano } from './pipeline/plano.js';
 import { gerarPdf } from './pipeline/pdf.js';
+import { gerarAnuncios } from './pipeline/copy.js';
+import { ingerirUrl, varrer, baixarPdfEdital } from './radar/ingest.js';
+import { montarPacote, registrarPublicacao } from './kiwify/pack.js';
 
 const [, , cmd, ...args] = process.argv;
 const flag = (n: string) => { const i = args.indexOf(`--${n}`); return i >= 0 ? args[i + 1] : undefined; };
@@ -22,6 +25,13 @@ const AJUDA = `Uso: npm run cli -- <comando>
   aprovar <apostilaId>                    aprova todo o conteúdo (após revisão)
   pdf <apostilaId> [--rascunho]           monta o PDF
   custos [editalId]                       gasto de API por apostila
+  radar:url <url>                         importa edital de uma URL (página ou PDF)
+  radar:fonte <nome> <url>                cadastra fonte para varredura
+  radar:varrer                            varre as fontes e importa editais novos
+  radar:pdf <editalId>                    baixa o PDF do edital (url_pdf)
+  anuncios <apostilaId>                   gera 3 variações de copy (exige PDF final)
+  pacote <apostilaId>                     monta o pacote de publicação da Kiwify
+  publicado <apostilaId> <productId> [checkoutUrl]   registra o produto criado na Kiwify
   rodar <editalId> [--questoes 20]        extrair -> gerar -> aprovar -> pdf rascunho (teste ponta a ponta)
 Modo atual: ${usaMock() ? 'MOCK (sem ANTHROPIC_API_KEY — conteúdo fictício, custo zero)' : 'API real'}`;
 
@@ -54,6 +64,13 @@ try {
         `SELECT a.id AS apostila, a.titulo, count(g.id)::int AS chamadas, COALESCE(sum(g.tokens_in),0)::int AS tok_in, COALESCE(sum(g.tokens_out),0)::int AS tok_out,
                 round(COALESCE(sum(g.custo_usd),0)::numeric,4) AS usd, round(COALESCE(sum(g.custo_usd),0)::numeric * ${config.usdBrl},2) AS brl
            FROM apostilas a LEFT JOIN geracoes_log g ON g.apostila_id=a.id ${args[0] ? 'WHERE a.edital_id=' + Number(args[0]) : ''} GROUP BY a.id,a.titulo ORDER BY a.id`)); break;
+    case 'radar:url': console.log(await ingerirUrl(db, args[0])); break;
+    case 'radar:fonte': await db.query('INSERT INTO fontes (nome,url) VALUES ($1,$2) ON CONFLICT (url) DO NOTHING', [args[0], args[1]]); console.log('ok'); break;
+    case 'radar:varrer': console.log(await varrer(db)); break;
+    case 'radar:pdf': await baixarPdfEdital(db, Number(args[0])); console.log('baixado'); break;
+    case 'anuncios': console.table(await gerarAnuncios(db, Number(args[0]))); break;
+    case 'pacote': { const r = await montarPacote(db, Number(args[0])); console.log('pacote:', r.arquivo); break; }
+    case 'publicado': await registrarPublicacao(db, Number(args[0]), { productId: args[1], checkoutUrl: args[2] }); console.log('registrado'); break;
     case 'rodar': {
       const eid = Number(args[0]);
       await extrairPrograma(db, eid);

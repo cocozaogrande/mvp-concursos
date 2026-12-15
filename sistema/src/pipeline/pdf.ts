@@ -6,6 +6,7 @@ import type { Db } from '../db.js';
 import { config } from '../config.js';
 import { getEdital } from './edital.js';
 import { getApostila } from './generate.js';
+import { sanitizarHtml } from '../security.js';
 
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const brl = (n: number | null) => (n == null ? '—' : Number(n).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' }));
@@ -52,7 +53,7 @@ export async function montarHtml(db: Db, apostilaId: number, opts: { exigirAprov
   disc.forEach((d: any, i: number) => {
     const rs = resumos.filter((r: any) => r.disciplina_id === d.id);
     const qs = questoes.filter((q: any) => q.disciplina_id === d.id);
-    const resumoHtml = rs.map((r: any) => marked.parse(r.markdown) as string).join('\n');
+    const resumoHtml = rs.map((r: any) => sanitizarHtml(marked.parse(r.markdown) as string)).join('\n');
     const qHtml = qs.map((q: any, n: number) => {
       const alts = q.tipo === 'certo_errado'
         ? '<p class="ce">( ) Certo &nbsp;&nbsp; ( ) Errado</p>'
@@ -103,7 +104,10 @@ export async function gerarPdf(db: Db, apostilaId: number, opts: { rascunho?: bo
   const { chromium } = await import('playwright-core');
   const browser = await chromium.launch({ executablePath: achaChromium(), args: ['--no-sandbox'] });
   try {
-    const page = await browser.newPage();
+    // Defesa em profundidade: sem JavaScript e sem rede (conteúdo vem de LLM/terceiros).
+    const ctx = await browser.newContext({ javaScriptEnabled: false });
+    await ctx.route('**/*', (r) => (r.request().url().startsWith('data:') || r.request().url() === 'about:blank' ? r.continue() : r.abort()));
+    const page = await ctx.newPage();
     await page.setContent(html, { waitUntil: 'load' });
     const buf = await page.pdf({
       format: 'A4', printBackground: true, margin: { top: '22mm', bottom: '20mm', left: '18mm', right: '18mm' },

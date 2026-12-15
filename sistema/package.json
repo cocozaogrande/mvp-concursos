@@ -3,25 +3,28 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Pipeline de produção de apostilas de concursos (radar, extração, geração, PDF, Kiwify)",
+  "description": "Pipeline de produ\u00e7\u00e3o de apostilas de concursos (radar, extra\u00e7\u00e3o, gera\u00e7\u00e3o, PDF, Kiwify)",
   "scripts": {
     "cli": "tsx src/cli.ts",
     "typecheck": "tsc --noEmit",
-    "test": "tsx --test test/*.test.ts"
+    "test": "tsx --test test/*.test.ts",
+    "serve": "tsx src/server.ts"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "latest",
-    "@electric-sql/pglite": "latest",
-    "marked": "^12.0.0",
+    "@anthropic-ai/sdk": "^1.21.0",
+    "@electric-sql/pglite": "^0.6.3",
+    "marked": "^12.0.2",
     "pdf-lib": "^1.17.1",
-    "pg": "^8.11.0",
-    "playwright-core": "latest",
-    "zod": "^3.23.0"
+    "pg": "^8.23.1",
+    "playwright-core": "^1.66.0",
+    "sanitize-html": "^2.18.2",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^22.0.0",
-    "@types/pg": "^8.11.0",
-    "tsx": "^4.19.0",
-    "typescript": "^5.6.0"
+    "@types/node": "^22.20.8",
+    "@types/pg": "^8.23.1",
+    "@types/sanitize-html": "^2.16.2",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
   }
 }

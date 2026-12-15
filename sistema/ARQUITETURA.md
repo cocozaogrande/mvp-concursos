@@ -34,7 +34,12 @@ Idempotência: reexecutar `gerar` só cria o que falta (retoma após falha).
 Uma **apostila** = edital + conjunto de cargos que compartilham matéria (PC-PE: Agente/Escrivão/Delegado → uma apostila ou duas, à sua escolha).
 
 ## Estado
-- [x] Etapa 1: extração → geração → plano → PDF (testado em mock; falta teste com API real)
-- [ ] Etapa 2: radar (URL manual → varredura automática)
-- [ ] Etapa 3: copy do anúncio (3 variações)
-- [ ] Etapa 4: Kiwify + dashboard
+- [x] Etapa 1: extração → geração → plano → PDF (testado em mock; **falta teste com API real**)
+- [x] Etapa 2: radar — `radar:url` (URL manual), `radar:fonte` + `radar:varrer` (varredura), download seguro do PDF do edital
+- [x] Etapa 3: copy — template fixo (A) + 2 variações validadas (B/C); variante inválida cai no template
+- [x] Etapa 4: pacote Kiwify + registro; dashboard (`npm run serve`) com funil, status, revisão/edição, custos, links
+- [x] Segurança: ver `SEGURANCA.md` · Kiwify: ver `KIWIFY.md`
+- [ ] Pendências: teste com API real; confirmar formato Certo/Errado; REST Kiwify (precisa credenciais); agendar `radar:varrer`
+
+## Comandos
+`npm run cli -- <cmd>` (ver `npm run cli`) · `DASHBOARD_TOKEN=... npm run serve` · `npm test` · `npm run typecheck`
