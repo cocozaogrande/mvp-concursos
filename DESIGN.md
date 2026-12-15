@@ -2,7 +2,7 @@
 
 ## Posicionamento
 
-**Edital Claro** organiza a preparação em uma sequência simples: entender, praticar e revisar. A landing foi escrita para Agente e Escrivão da PC-PE, com a data de prova informada pelo solicitante: 07/03/2027. Delegado exige uma oferta separada por ter outra prova.
+**PC-PE na Mira** é um nome provisório e pode ser trocado em `content.js`. A proposta organiza a preparação em uma sequência simples: entender, praticar e revisar. A landing foi escrita para Agente e Escrivão da PC-PE, com a data de prova informada pelo solicitante: 07/03/2027. Delegado exige uma oferta separada por ter outra prova.
 
 ## Identidade visual
 

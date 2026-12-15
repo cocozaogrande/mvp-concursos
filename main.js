@@ -14,7 +14,10 @@
     return new Date(y,m-1,d,23,59,59);
   };
 
-  setText('[data-brand]', c.brand || 'Edital Claro');
+  setText('[data-brand]', c.brand || 'PC-PE na Mira');
+  setText('[data-compare-brand]', c.brand || 'PC-PE na Mira');
+  $('.sheet-brand').textContent = (c.brand || 'PC-PE na Mira').toUpperCase();
+  $('.site-header .brand').setAttribute('aria-label', `${c.brand || 'PC-PE na Mira'}, início`);
   setText('[data-original-price]', c.precoOriginal || 'R$ 79,00');
   setText('[data-current-price]', c.precoAtual || 'R$ 19,90');
   $('#current-year').textContent = String(today.getFullYear());
