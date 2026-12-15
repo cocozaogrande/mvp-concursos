@@ -129,16 +129,28 @@ remarketing ou para quem prefere não gravar falando.
   "Material independente de preparação. Sem vínculo com a PC-PE ou com a
   banca organizadora."
 
-## Sobre gerar os vídeos
+## O que já foi produzido nesta sessão
 
-Esses roteiros estão prontos para gravação humana ou para virar vídeo em uma
-ferramenta de avatar/IA (ex.: Muse.ai), usando a coluna "Fala" como script de
-áudio e a coluna "Direção" como guia de tela/B-roll.
+Esta sessão não tinha como abrir o Muse.ai com a sua conta — isso roda no seu
+navegador, e esta sessão roda num container isolado, sem acesso ao seu
+computador ou às suas contas (só entraria com o computador conectado e você
+aprovando explicitamente, o que não é para fazer sem você por perto).
 
-Esta sessão não gerou os vídeos em si: fazer isso no Muse.ai exigiria abrir o
-navegador logado na sua conta, e esta sessão roda num container isolado, sem
-acesso ao seu computador ou às suas contas — só entraria nelas se você
-conectasse seu computador e aprovasse o acesso explicitamente, o que não é
-algo para fazer sem você por perto. Quando você estiver disponível, qualquer
-um destes roteiros pode ser colado direto no Muse.ai (ou gravado por um
-criador real) para virar vídeo.
+Em vez disso, usei o ElevenLabs (que esta sessão já tinha acesso) para deixar
+o essencial pronto de verdade:
+
+- **Narração em áudio dos 6 roteiros**, voz pt-BR (Ana Alice — ElevenLabs,
+  modelo eleven_v4), prontas pra colar em qualquer editor de vídeo ou no
+  Muse.ai como trilha de voz.
+- **Um vídeo finalizado do roteiro 6** ("Tour rápido pelo material"):
+  gravação de tela real do site (não é mock) percorrendo hero → números do
+  material → demonstração de resumo/questão comentada → oferta, sincronizada
+  com a narração. ~30s, vertical (1080×1920, formato Reels/TikTok/Shorts).
+
+Os roteiros 1 a 5 (os que pedem alguém falando pra câmera) ficaram só com a
+narração pronta — eles precisam de um rosto (gravação real ou avatar), que é
+uma decisão de custo/estilo melhor para você tomar olhando os arquivos, não
+para esta sessão decidir sozinha de madrugada.
+
+Todos os arquivos (os 6 áudios + o vídeo final) foram enviados a você junto
+com este documento.
