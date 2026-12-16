@@ -23,8 +23,9 @@ que vivam no mesmo domínio: landing na raiz, painel em `/painel`.
   - Acesso sensível: controla edição/aprovação de conteúdo e mostra custo de API.
     Não divulgar.
 - **Checkout Kiwify:** https://pay.kiwify.com.br/Pecj2dK
-  - Produto criado (`kind: club`), R$ 19,90, status `active`, **mas sem PDF/arquivo
-    anexado ainda** — se alguém comprar agora cai numa área de membros vazia.
+  - Produto criado (`kind: club`), R$ 19,90, status `active`, **ainda sem PDF anexado**
+    (falta revisão humana + aprovar, ver pendências) — se alguém comprar agora cai numa
+    área de membros vazia.
 
 ## Infraestrutura
 
@@ -36,34 +37,31 @@ que vivam no mesmo domínio: landing na raiz, painel em `/painel`.
   - Existe também um projeto `resumix-painel` separado, criado antes de unificar
     tudo num domínio só — ficou órfão, pode ser apagado quando conveniente.
 - **Supabase:** projeto `resumix` (id `jpnwbmbvolrgjujqnxuu`, org "mvp low ticket",
-  host `db.jpnwbmbvolrgjujqnxuu.supabase.co`). Schema aplicado (14 tabelas, RLS
-  ligado), mas **0 linhas** — o painel ainda não está escrevendo lá.
-- **Banco em produção agora:** PGlite em memória (`PGLITE_DIR=memory://`), ou seja,
-  **o painel zera a cada cold start**. Isso é temporário.
+  host `db.jpnwbmbvolrgjujqnxuu.supabase.co`). **Ligado e populado**: `DATABASE_URL`/
+  `DIRECT_URL` já configurados na Vercel (apontando pro pooler Supabase) e `pcpe:montar`
+  já rodou contra ele — 11 disciplinas, 95 tópicos, 129 questões, plano de 12 semanas.
+  Produção já redeployada pra pegar as env vars novas.
+- `BLOB_READ_WRITE_TOKEN` também configurado (Vercel Blob), usado só pra transferir o
+  PDF gerado durante este trabalho — não é usado pelo app em si.
 
-## Pendência principal: ligar o Postgres de verdade
+## Pendências (ordem sugerida)
 
-Falta configurar `DATABASE_URL` (env var do projeto Vercel `resumix`) apontando para
-o Postgres do Supabase (`resumix` → Project Settings → Database → Connection string,
-usar a de "Connection pooling", modo `transaction`). Quem tem essa senha é quem criou
-o projeto Supabase — não foi gerada por este agente. Depois de configurar:
-
-1. Rodar `pcpe:montar` (em `sistema/`, com `DATABASE_URL` apontando pro Supabase) para
-   popular edital + apostila + conteúdo das 11 disciplinas.
-2. Confirmar no painel (`/painel`) que os dados aparecem.
-
-## Outras pendências
-
-- Conteúdo da apostila PC-PE 2026 está em **rascunho**, escrito por este agente
-  (sem API da Anthropic ligada ainda — `ANTHROPIC_API_KEY` não configurada). Precisa
-  de revisão humana antes de aprovar e vender de verdade.
-- PDF final só é gerado depois que tudo estiver `aprovado` no painel.
-- Legislação estadual de PE ainda incompleta (CE-PE, Leis 6.425/1972, 6.123/1968,
-  LC 137/2008, LC 317/2015) — precisa do texto oficial.
-- Depois de aprovar o conteúdo: gerar PDF final (sem marca de rascunho) e anexar na
-  aula da área de membros Kiwify (hoje ela só tem o curso de exemplo "Construa seu
-  Curso").
+1. **Revisão humana do conteúdo** no painel (`/painel`) antes de aprovar — nenhum item
+   foi aprovado ainda de propósito (trava de segurança do sistema).
+2. **Gerar o PDF final** (`cli pdf <apostilaId>`, sem `--rascunho`) só depois de aprovar.
+   O template (`sistema/templates/apostila.css`) já foi redesenhado com a identidade
+   visual da Resumix (navy/coral/creme/teal, Manrope+DM Sans embutidas) — ver PDF
+   rascunho v2 enviado ao usuário nesta sessão.
+3. Anexar o PDF final na aula da área de membros Kiwify (hoje só tem o curso de exemplo
+   "Construa seu Curso").
+4. Legislação estadual de PE ainda incompleta: **LC 137/2008 e LC 317/2015** — o site
+   oficial (`legis.alepe.pe.gov.br`) não responde a requisições automatizadas (connection
+   reset/timeout), testado tanto do ambiente do agente quanto de um sandbox Vercel sem
+   restrição de rede. Precisa alguém abrir no navegador e colar o texto manualmente.
+   As outras leis do edital (CE-PE, 6.425/1972, 6.123/1968) já estão no conteúdo.
 - Credenciais Kiwify REST (client id/secret) — só usamos o MCP até agora.
+- Gerar PDF requer Chromium do Playwright instalado e `CHROMIUM_PATH` apontando pro
+  binário certo (varia por ambiente — ver `sistema/src/pipeline/pdf.ts:achaChromium`).
 
 ## Divisão de responsabilidades (para não pisar no trabalho um do outro)
 
