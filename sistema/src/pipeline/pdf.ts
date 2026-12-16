@@ -112,8 +112,8 @@ export async function gerarPdf(db: Db, apostilaId: number, opts: { rascunho?: bo
     const buf = await page.pdf({
       format: 'A4', printBackground: true, margin: { top: '22mm', bottom: '20mm', left: '18mm', right: '18mm' },
       displayHeaderFooter: true,
-      headerTemplate: `<div style="font-size:8px;color:#888;width:100%;text-align:center">${esc(a.titulo)}</div>`,
-      footerTemplate: '<div style="font-size:9px;color:#666;width:100%;text-align:center"><span class="pageNumber"></span> / <span class="totalPages"></span></div>',
+      headerTemplate: `<div style="font-size:8px;color:#8a99a3;width:100%;text-align:center;font-family:Arial,sans-serif">${esc(a.titulo)}</div>`,
+      footerTemplate: '<div style="font-size:9px;color:#8a99a3;width:100%;text-align:center;font-family:Arial,sans-serif"><span class="pageNumber"></span> / <span class="totalPages"></span></div>',
     });
     const paginas = (await PDFDocument.load(buf)).getPageCount();
     const dir = path.join(config.storageDir, 'pdfs');
