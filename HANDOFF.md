@@ -37,20 +37,21 @@ que vivam no mesmo domínio: landing na raiz, painel em `/painel`.
     tudo num domínio só — ficou órfão, pode ser apagado quando conveniente.
 - **Supabase:** projeto `resumix` (id `jpnwbmbvolrgjujqnxuu`, org "mvp low ticket",
   host `db.jpnwbmbvolrgjujqnxuu.supabase.co`). Schema aplicado (14 tabelas, RLS
-  ligado), mas **0 linhas** — o painel ainda não está escrevendo lá.
-- **Banco em produção agora:** PGlite em memória (`PGLITE_DIR=memory://`), ou seja,
-  **o painel zera a cada cold start**. Isso é temporário.
+  ligado) e **já populado**: edital PC-PE 2026, apostila id 1 (Agente/Escrivão),
+  conteúdo das 11 disciplinas e plano de 12 semanas.
+- **Banco em produção:** `DATABASE_URL` configurada no projeto Vercel `resumix`
+  (production/preview/development) apontando para o pooler de transação do
+  Supabase. O painel já lê/escreve de lá — resolvido em 2026-12-16.
 
-## Pendência principal: ligar o Postgres de verdade
+## Pendência principal: revisão humana do conteúdo
 
-Falta configurar `DATABASE_URL` (env var do projeto Vercel `resumix`) apontando para
-o Postgres do Supabase (`resumix` → Project Settings → Database → Connection string,
-usar a de "Connection pooling", modo `transaction`). Quem tem essa senha é quem criou
-o projeto Supabase — não foi gerada por este agente. Depois de configurar:
+O conteúdo foi importado no banco (ver acima), mas segue como **rascunho**,
+escrito sem IA (sem `ANTHROPIC_API_KEY` — e por pedido explícito, não vamos usar
+API da Anthropic neste projeto). Falta:
 
-1. Rodar `pcpe:montar` (em `sistema/`, com `DATABASE_URL` apontando pro Supabase) para
-   popular edital + apostila + conteúdo das 11 disciplinas.
-2. Confirmar no painel (`/painel`) que os dados aparecem.
+1. Revisar/corrigir o conteúdo pelo painel (`/painel` → apostila id 1), disciplina
+   por disciplina.
+2. Aprovar cada item revisado (ou `aprovar <apostilaId>` via CLI quando tudo estiver ok).
 
 ## Outras pendências
 
