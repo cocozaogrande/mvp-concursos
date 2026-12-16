@@ -204,6 +204,22 @@ export function criarListener(db: Db): Listener {
       if (BASE && (p === BASE || p.startsWith(BASE + '/'))) p = p.slice(BASE.length) || '/';
       if (p === '/health') return enviar(200, 'ok');
 
+      if (p === '/admin/montar') {    // one-off: popular banco (seed + conteúdo); remover depois de usar; token próprio, fora da sessão do painel
+        const t = process.env.MONTAR_TOKEN || '';
+        if (!t || !igualSeguro(url.searchParams.get('token') || '', t)) return enviar(404, 'não encontrado');
+        const dir = path.join(process.cwd(), 'conteudo', 'pcpe-2026');
+        const editalId = (await seedPcpe(db)) as number;
+        const cargos = await db.query<{ id: number }>(`SELECT id FROM cargos WHERE edital_id=$1 AND nome IN ('Agente de Polícia','Escrivão de Polícia') ORDER BY id`, [editalId]);
+        const ja = await db.query<{ id: number }>(`SELECT id FROM apostilas WHERE edital_id=$1 ORDER BY id LIMIT 1`, [editalId]);
+        const apId = ja[0]?.id ?? await criarApostila(db, editalId, cargos.map((c) => c.id), 12);
+        const grupos = new Map<string, string[]>();
+        for (const fn of fs.readdirSync(dir).filter((x) => x.endsWith('.json')).sort()) { const k = fn.match(/^\d+/)?.[0] ?? fn; grupos.set(k, [...(grupos.get(k) ?? []), path.join(dir, fn)]); }
+        const linhas: string[] = [];
+        for (const g of grupos.values()) { const r = await importarConteudo(db, apId, g); linhas.push(`${r.disciplina}: ${r.topicos} tópicos, ${r.questoes} questões`); }
+        linhas.push(`semanas no plano: ${(await gerarPlano(db, apId)).length}`, `apostila id = ${apId}`);
+        return enviar(200, linhas.join('\n'));
+      }
+
       const sid = cookie(req, 'sid');
       const logado = sessaoValida(sid);
 
@@ -238,19 +254,6 @@ export function criarListener(db: Db): Listener {
       }
       let m: RegExpMatchArray | null;
 
-      if (req.method === 'GET' && p === '/admin/montar') {    // one-off: popular banco (seed + conteúdo); remover depois de usar
-        const dir = path.join(process.cwd(), 'conteudo', 'pcpe-2026');
-        const editalId = (await seedPcpe(db)) as number;
-        const cargos = await db.query<{ id: number }>(`SELECT id FROM cargos WHERE edital_id=$1 AND nome IN ('Agente de Polícia','Escrivão de Polícia') ORDER BY id`, [editalId]);
-        const ja = await db.query<{ id: number }>(`SELECT id FROM apostilas WHERE edital_id=$1 ORDER BY id LIMIT 1`, [editalId]);
-        const apId = ja[0]?.id ?? await criarApostila(db, editalId, cargos.map((c) => c.id), 12);
-        const grupos = new Map<string, string[]>();
-        for (const fn of fs.readdirSync(dir).filter((x) => x.endsWith('.json')).sort()) { const k = fn.match(/^\d+/)?.[0] ?? fn; grupos.set(k, [...(grupos.get(k) ?? []), path.join(dir, fn)]); }
-        const linhas: string[] = [];
-        for (const g of grupos.values()) { const r = await importarConteudo(db, apId, g); linhas.push(`${r.disciplina}: ${r.topicos} tópicos, ${r.questoes} questões`); }
-        linhas.push(`semanas no plano: ${(await gerarPlano(db, apId)).length}`, `apostila id = ${apId}`);
-        return enviar(200, linhas.join('\n'));
-      }
       if (req.method === 'GET' && p === '/') return enviar(200, await painel(db, csrf));
       if (req.method === 'GET' && (m = p.match(/^\/apostila\/(\d+)$/))) {
         const h = await revisao(db, Number(m[1]), csrf); return h ? enviar(200, h) : enviar(404, 'não encontrado');
