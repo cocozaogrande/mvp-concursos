@@ -2,14 +2,10 @@ import http from 'node:http';
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import { openDb, type Db } from './db.js';
-import { config, usaMock, ROOT } from './config.js';
+import { config, usaMock } from './config.js';
 import { esc, igualSeguro, LimiteTentativas, CABECALHOS_SEGURANCA, redigirSegredos } from './security.js';
-import path from 'node:path';
 import { ingerirUrl } from './radar/ingest.js';
-import { aprovarTudo, criarApostila } from './pipeline/generate.js';
-import { seedPcpe } from './seed.js';
-import { importarConteudo } from './conteudo/importar.js';
-import { gerarPlano } from './pipeline/plano.js';
+import { aprovarTudo } from './pipeline/generate.js';
 
 const TOKEN = process.env.DASHBOARD_TOKEN || '';
 const HOST = process.env.HOST || '127.0.0.1';            // por padrão só local; para expor, use proxy HTTPS (ver SEGURANCA.md)
@@ -203,22 +199,6 @@ export function criarListener(db: Db): Listener {
       let p = url.pathname;
       if (BASE && (p === BASE || p.startsWith(BASE + '/'))) p = p.slice(BASE.length) || '/';
       if (p === '/health') return enviar(200, 'ok');
-
-      if (p === '/admin/montar') {    // one-off: popular banco (seed + conteúdo); remover depois de usar; token próprio, fora da sessão do painel
-        const t = process.env.MONTAR_TOKEN || '';
-        if (!t || !igualSeguro(url.searchParams.get('token') || '', t)) return enviar(404, 'não encontrado');
-        const dir = path.join(ROOT, 'conteudo', 'pcpe-2026');
-        const editalId = (await seedPcpe(db)) as number;
-        const cargos = await db.query<{ id: number }>(`SELECT id FROM cargos WHERE edital_id=$1 AND nome IN ('Agente de Polícia','Escrivão de Polícia') ORDER BY id`, [editalId]);
-        const ja = await db.query<{ id: number }>(`SELECT id FROM apostilas WHERE edital_id=$1 ORDER BY id LIMIT 1`, [editalId]);
-        const apId = ja[0]?.id ?? await criarApostila(db, editalId, cargos.map((c) => c.id), 12);
-        const grupos = new Map<string, string[]>();
-        for (const fn of fs.readdirSync(dir).filter((x) => x.endsWith('.json')).sort()) { const k = fn.match(/^\d+/)?.[0] ?? fn; grupos.set(k, [...(grupos.get(k) ?? []), path.join(dir, fn)]); }
-        const linhas: string[] = [];
-        for (const g of grupos.values()) { const r = await importarConteudo(db, apId, g); linhas.push(`${r.disciplina}: ${r.topicos} tópicos, ${r.questoes} questões`); }
-        linhas.push(`semanas no plano: ${(await gerarPlano(db, apId)).length}`, `apostila id = ${apId}`);
-        return enviar(200, linhas.join('\n'));
-      }
 
       const sid = cookie(req, 'sid');
       const logado = sessaoValida(sid);
