@@ -244,6 +244,9 @@ export function criarListener(db: Db): Listener {
       if (p === '/health') return enviar(200, 'ok');
 
       if (p === '/admin/vendas-debug' && process.env.MONTAR_TOKEN && url.searchParams.get('token') === process.env.MONTAR_TOKEN) {
+        if (url.searchParams.get('limpar_teste') === '1') {
+          await db.query(`DELETE FROM vendas_kiwify WHERE comprador_email='johndoe@example.com'`);
+        }
         const rows = await db.query<any>(`SELECT evento, kiwify_order_id, apostila_id, comprador_email, comprador_nome, status, recebido_em FROM vendas_kiwify ORDER BY recebido_em DESC LIMIT 10`);
         res.writeHead(200, { 'Content-Type': 'application/json' }); res.end(JSON.stringify(rows, null, 2)); return;
       }
