@@ -308,6 +308,16 @@ export function criarListener(db: Db): Listener {
         }
         if ((m = p.match(/^\/apostila\/(\d+)\/aprovar$/))) { await aprovarTudo(db, Number(m[1])); return redir(L(`/apostila/${m[1]}`)); }
       }
+      if (p === '/admin/teste-venda' && process.env.MONTAR_TOKEN && url.searchParams.get('token') === process.env.MONTAR_TOKEN) {
+        const email = url.searchParams.get('email') || '';
+        if (!email) return enviar(400, 'informe email');
+        const [ap] = await db.query<{ id: number }>(`SELECT id FROM apostilas ORDER BY id LIMIT 1`);
+        await db.query(
+          `INSERT INTO vendas_kiwify (evento, kiwify_order_id, apostila_id, comprador_email, status, payload, recebido_em)
+           VALUES ('teste.aprovado', $1, $2, $3, 'aprovado', '{}', now())`,
+          [`teste-${Date.now()}`, ap?.id ?? null, email.toLowerCase()]);
+        return enviar(200, 'ok: venda de teste criada para ' + email);
+      }
       return enviar(404, 'não encontrado');
     } catch (e: any) {
       console.error('erro:', redigirSegredos(String(e?.stack || e)));
