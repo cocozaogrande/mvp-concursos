@@ -254,7 +254,7 @@ export function criarListener(db: Db): Listener {
             await db.query('DELETE FROM questoes WHERE apostila_id=$1', [apId]);
             await db.query('DELETE FROM resumos WHERE apostila_id=$1', [apId]);
             await db.query('DELETE FROM plano_estudos WHERE apostila_id=$1', [apId]);
-            await db.query(`UPDATE apostilas SET status='em_producao' WHERE id=$1`, [apId]);
+            await db.query(`UPDATE apostilas SET status='rascunho' WHERE id=$1`, [apId]);
             return enviar(200, 'ok: resetado');
           }
           if (acao === 'discs') {
