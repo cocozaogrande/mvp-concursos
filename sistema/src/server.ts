@@ -1,11 +1,21 @@
 import http from 'node:http';
 import fs from 'node:fs';
 import crypto from 'node:crypto';
+import { marked } from 'marked';
+import sanitizeHtml from 'sanitize-html';
 import { openDb, type Db } from './db.js';
 import { config, usaMock } from './config.js';
 import { esc, igualSeguro, LimiteTentativas, CABECALHOS_SEGURANCA, redigirSegredos } from './security.js';
 import { ingerirUrl } from './radar/ingest.js';
 import { aprovarTudo } from './pipeline/generate.js';
+
+// Pré-visualização do markdown gerado (resumos/enunciados): o autor vê o texto formatado
+// (títulos, negrito, callouts) em vez de "##"/"**" crus — o textarea de edição continua
+// abaixo, dentro de um <details>, para quem precisar mexer na fonte.
+const renderMd = (md: string) => sanitizeHtml(marked.parse(md || '', { async: false }) as string, {
+  allowedTags: sanitizeHtml.defaults.allowedTags.concat(['h1', 'h2', 'h3', 'h4']),
+  allowedAttributes: {},
+});
 
 const TOKEN = process.env.DASHBOARD_TOKEN || '';
 const HOST = process.env.HOST || '127.0.0.1';            // por padrão só local; para expor, use proxy HTTPS (ver SEGURANCA.md)
@@ -109,6 +119,24 @@ td form{display:flex;gap:6px;align-items:center}
 .gabarito-field input{width:60px;text-align:center;text-transform:uppercase}
 .alternativas{background:#f3f1ea;border-radius:8px;padding:10px 12px;font:12px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--navy-2);white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 10px}
 .ruim{background:#f8e3e1;border:1px solid #eab9b4;color:#a3362a;padding:12px 16px;border-radius:12px;font-size:14px;font-weight:600;display:inline-block;margin-bottom:12px}
+.md-preview{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:12px;font-size:14px;line-height:1.65}
+.md-preview>:first-child{margin-top:0}.md-preview>:last-child{margin-bottom:0}
+.md-preview h1,.md-preview h2,.md-preview h3,.md-preview h4{font-family:var(--head);color:var(--navy);letter-spacing:-.01em;margin:16px 0 8px}
+.md-preview h3{font-size:16px}.md-preview p{margin:0 0 10px}.md-preview ul,.md-preview ol{margin:0 0 10px;padding-left:22px}.md-preview li{margin-bottom:4px}
+.md-preview strong{color:var(--navy);font-weight:800}
+.md-preview blockquote{background:#fff3cd;border-left:4px solid #e0ab2e;color:#6b5405;padding:10px 14px;border-radius:0 10px 10px 0;margin:10px 0;font-size:13.5px}
+.md-preview blockquote p{margin:0}
+.md-preview code{background:#ece9e0;border-radius:4px;padding:1px 5px;font-size:.9em}
+.item-card details{margin-top:4px}
+.item-card summary{cursor:pointer;font-size:12px;font-weight:700;color:var(--muted);padding:6px 0;list-style:none}
+.item-card summary::-webkit-details-marker{display:none}
+.item-card summary::before{content:'▸ ';color:var(--coral-dark)}
+.item-card details[open] summary::before{content:'▾ '}
+.item-card details textarea{margin-top:8px}
+.alt-list{list-style:none;counter-reset:alt;margin:0 0 14px;padding:0;display:grid;gap:7px}
+.alt-list li{counter-increment:alt;background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:9px 14px 9px 40px;position:relative;font-size:13.5px}
+.alt-list li::before{content:counter(alt,upper-alpha) ')';position:absolute;left:14px;font-weight:800;color:var(--muted)}
+.alt-list li.correta{background:#dcebe6;border-color:#bcdccf}.alt-list li.correta::before{color:#246b56}
 @media(max-width:640px){.topbar-inner{padding:12px 16px}.wrap{padding:20px 16px 56px}.revisao-head{flex-direction:column;align-items:stretch}}
 `;
 
@@ -121,7 +149,7 @@ const page = (titulo: string, corpo: string, csrf = '', variante: 'app' | 'login
 <span class="spacer"></span>
 ${csrf ? `<form method="post" action="${L('/sair')}"><input type="hidden" name="csrf" value="${csrf}"><button class="btn-outline" type="submit">Sair</button></form>` : ''}
 </div></header>`;
-  const miolo = variante === 'login' ? corpo : `<main class="wrap">${usaMock() ? '<div class="aviso">⚠ Modo MOCK ativo (sem ANTHROPIC_API_KEY): conteúdo fictício, não publicável.</div>' : ''}${corpo}</main>`;
+  const miolo = variante === 'login' ? corpo : `<main class="wrap">${usaMock() ? '<div class="aviso">⚠ Modo MOCK ativo (sem GEMINI_API_KEY/ANTHROPIC_API_KEY): conteúdo fictício, não publicável.</div>' : ''}${corpo}</main>`;
   return `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>${esc(titulo)} · Resumix</title>
 <meta name="viewport" content="width=device-width,initial-scale=1"><style>${CSS}</style></head><body>${nav}${miolo}</body></html>`;
 };
@@ -170,9 +198,24 @@ async function revisao(db: Db, id: number, csrf: string) {
   const h = () => `<input type="hidden" name="csrf" value="${csrf}">`;
   return page('Revisão', `<div class="revisao-head"><h2>${esc(a.titulo)} ${badge(a.status)}</h2>
 <form method="post" action="${L(`/apostila/${id}/aprovar`)}">${h()}<button type="submit">Aprovar TUDO (após revisar)</button></form></div>
-<section class="section"><h3>Resumos (${rs.length})</h3>${rs.length ? rs.map((r) => `<form class="item-card" method="post" action="${L(`/resumo/${r.id}`)}">${h()}<div class="item-head"><b>${esc(r.titulo)}</b>${badge(r.status)}${badge(r.origem)}</div><textarea name="markdown">${esc(r.markdown)}</textarea><div class="item-actions"><button type="submit">Salvar como revisado</button></div></form>`).join('') : `<p class="empty">Nenhum resumo gerado ainda.</p>`}</section>
-<section class="section"><h3>Questões (${qs.length})</h3>${qs.length ? qs.map((q) => `<form class="item-card" method="post" action="${L(`/questao/${q.id}`)}">${h()}<div class="item-head">${badge(q.status)}${badge(q.origem)}</div>
-<textarea name="enunciado">${esc(q.enunciado)}</textarea><pre class="alternativas">${esc(JSON.stringify(q.alternativas, null, 2))}</pre><label class="gabarito-field">Gabarito <input name="gabarito" size="3" value="${esc(q.gabarito)}"></label><textarea name="comentario">${esc(q.comentario)}</textarea><div class="item-actions"><button type="submit">Salvar como revisado</button></div></form>`).join('') : `<p class="empty">Nenhuma questão gerada ainda.</p>`}</section>`, csrf);
+<section class="section"><h3>Resumos (${rs.length})</h3>${rs.length ? rs.map((r) => `<form class="item-card" method="post" action="${L(`/resumo/${r.id}`)}">${h()}<div class="item-head"><b>${esc(r.titulo)}</b>${badge(r.status)}${badge(r.origem)}</div>
+<div class="md-preview">${renderMd(r.markdown)}</div>
+<details><summary>Editar markdown</summary><textarea name="markdown">${esc(r.markdown)}</textarea></details>
+<div class="item-actions"><button type="submit">Salvar como revisado</button></div></form>`).join('') : `<p class="empty">Nenhum resumo gerado ainda.</p>`}</section>
+<section class="section"><h3>Questões (${qs.length})</h3>${qs.length ? qs.map((q) => {
+      const alt: Array<{ letra: string; texto: string }> = Array.isArray(q.alternativas) ? q.alternativas : [];
+      const altHtml = alt.length
+        ? `<ol class="alt-list">${alt.map((o) => `<li${String(o.letra).toUpperCase() === String(q.gabarito).toUpperCase() ? ' class="correta"' : ''}>${esc(o.texto)}</li>`).join('')}</ol>`
+        : '';
+      return `<form class="item-card" method="post" action="${L(`/questao/${q.id}`)}">${h()}<div class="item-head">${badge(q.status)}${badge(q.origem)}</div>
+<div class="md-preview">${renderMd(q.enunciado)}</div>
+${altHtml}
+<label class="gabarito-field">Gabarito <input name="gabarito" size="3" value="${esc(q.gabarito)}"></label>
+<div class="md-preview">${renderMd(q.comentario)}</div>
+<details><summary>Editar enunciado / comentário / ver alternativas (JSON)</summary>
+<textarea name="enunciado">${esc(q.enunciado)}</textarea>${alt.length ? `<pre class="alternativas">${esc(JSON.stringify(q.alternativas, null, 2))}</pre>` : ''}<textarea name="comentario">${esc(q.comentario)}</textarea></details>
+<div class="item-actions"><button type="submit">Salvar como revisado</button></div></form>`;
+    }).join('') : `<p class="empty">Nenhuma questão gerada ainda.</p>`}</section>`, csrf);
 }
 
 function lerCorpo(req: http.IncomingMessage, max = 1_000_000): Promise<URLSearchParams> {

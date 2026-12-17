@@ -74,7 +74,7 @@ ${topicos.map((t) => `- topico_id=${t.id}: ${t.titulo}`).join('\n')}`,
       if (!validos.has(s.topico_id)) continue;
       await db.query(
         `INSERT INTO resumos (apostila_id,topico_id,markdown,origem,geracao_id) VALUES ($1,$2,$3,$4,$5)
-         ON CONFLICT (apostila_id,topico_id) DO NOTHING`, [apostilaId, s.topico_id, s.markdown, r.mock ? 'mock' : 'claude', r.geracaoId]);
+         ON CONFLICT (apostila_id,topico_id) DO NOTHING`, [apostilaId, s.topico_id, s.markdown, r.mock ? 'mock' : r.origem, r.geracaoId]);
       feitos++;
     }
   }
@@ -152,7 +152,7 @@ ${n + (a.questoes_por_disciplina - n - faltam) > 0 ? 'Já existem questões nest
           [apostilaId, d.id, q.topico_id && ids.has(q.topico_id) ? q.topico_id : null, ++ordem,
            certoErrado ? 'certo_errado' : 'multipla_escolha', q.enunciado,
            certoErrado ? null : JSON.stringify(q.alternativas), q.gabarito.toUpperCase().trim(), q.comentario, q.dificuldade,
-           r.mock ? 'mock' : 'claude', r.geracaoId]);
+           r.mock ? 'mock' : r.origem, r.geracaoId]);
         total++;
       }
       faltam -= lote;
