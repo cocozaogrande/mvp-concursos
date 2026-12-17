@@ -5,7 +5,7 @@
   ],
   "functions": {
     "api/painel.ts": {
-      "includeFiles": "sistema/db/migrations/**",
+      "includeFiles": "sistema/{db/migrations,conteudo}/**",
       "maxDuration": 60
     },
     "api/kiwify-webhook.ts": {
