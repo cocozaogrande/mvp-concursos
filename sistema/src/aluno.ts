@@ -5,6 +5,7 @@ import sanitizeHtml from 'sanitize-html';
 import type { Db } from './db.js';
 import { config } from './config.js';
 import { esc, igualSeguro, LimiteTentativas, CABECALHOS_SEGURANCA, redigirSegredos } from './security.js';
+import { FAQ_PCPE } from './faq.js';
 
 const renderMd = (md: string) => sanitizeHtml(marked.parse(md || '', { async: false }) as string, {
   allowedTags: sanitizeHtml.defaults.allowedTags.concat(['h1', 'h2', 'h3', 'h4']),
@@ -78,15 +79,7 @@ details summary{cursor:pointer;font-weight:700;color:var(--coral-dark);margin-to
 .gabarito{margin-top:10px;padding:10px 14px;background:#dcebe6;border-radius:10px;font-size:13.5px}
 .semana{margin-bottom:16px;padding:14px 18px;background:var(--paper);border:1px solid var(--line);border-radius:12px}
 .semana b{font-family:var(--head)}
-.quiz-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
-.quiz-score{font-size:12.5px;color:var(--muted);font-weight:700}
-.quiz-opt{display:block;width:100%;text-align:left;background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px;font-size:13.5px;font-weight:600;color:var(--navy);cursor:pointer}
-.quiz-opt:hover{border-color:var(--coral)}
-.quiz-opt.certa{background:#dcebe6;border-color:var(--teal)}
-.quiz-opt.errada{background:#f8e3e1;border-color:#eab9b4}
-.quiz-opt input{display:none}
-.progress{height:6px;background:var(--line);border-radius:4px;overflow:hidden;margin-bottom:18px}
-.progress b{display:block;height:100%;background:var(--coral)}
+input[type=search]{font-size:14px}
 .login-shell{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
 .login-card{width:100%;max-width:380px;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:36px 32px;box-shadow:var(--shadow)}
 .login-card .brand{justify-content:center;width:100%;font-size:20px;margin-bottom:6px}
@@ -102,7 +95,7 @@ function page(titulo: string, corpo: string, variante: 'app' | 'login' = 'app', 
   const nav = variante === 'login' ? '' : `<header class="topbar"><div class="topbar-inner">
 <a class="brand" href="${base}/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>Resumix<span class="brand-dot">.</span></a>
 <span class="spacer"></span>
-<a class="btn-outline" href="${base}/quiz">Quiz</a>
+<a class="btn-outline" href="${base}/duvidas">Dúvidas frequentes</a>
 <form method="post" action="${base}/sair" style="margin:0"><button class="btn-outline" type="submit">Sair</button></form>
 </div></header>`;
   const miolo = variante === 'login' ? corpo : `<main class="wrap">${corpo}</main>`;
@@ -220,75 +213,33 @@ ${questoes.length ? questoes.map((q: any, i: number) => {
         }).join('') : '<p class="empty">Nenhuma questão aprovada ainda nesta disciplina.</p>'}`));
       }
 
-      if (req.method === 'GET' && p === '/quiz') {
-        const discs = await db.query<any>(
-          `SELECT DISTINCT d.id, d.nome FROM disciplinas d
-             JOIN cargo_disciplinas cd ON cd.disciplina_id=d.id
-           WHERE cd.cargo_id = ANY($1::int[]) ORDER BY d.ordem, d.id`, [a.cargo_ids]);
-        const discIdParam = url.searchParams.get('disciplina');
-        const discId = discIdParam ? Number(discIdParam) : null;
-        const questoes = await db.query<any>(
-          `SELECT id, enunciado, alternativas, gabarito, comentario FROM questoes
-             WHERE apostila_id=$1 AND status='aprovado' ${discId ? 'AND disciplina_id=$2' : ''}
-           ORDER BY random() LIMIT 20`, discId ? [apId, discId] : [apId]);
-        if (!questoes.length) {
-          return enviar(200, page('Quiz', `<p><a href="${L('/')}">← voltar</a></p><h1>Quiz</h1><p class="empty">Nenhuma questão disponível ainda${discId ? ' para esta disciplina' : ''}.</p>`));
-        }
-        const dados = questoes.map((q: any) => ({
-          id: q.id,
-          enunciado: q.enunciado,
-          alternativas: Array.isArray(q.alternativas) ? q.alternativas : [],
-          gabarito: q.gabarito,
-          comentario: q.comentario,
-        }));
-        const dadosJson = esc(JSON.stringify(dados));
-        return enviar(200, page('Quiz', `<p><a href="${L('/')}">← voltar</a></p>
-<div class="quiz-head"><h1 style="margin-bottom:0">Quiz</h1>
-<form method="get" action="${L('/quiz')}" style="margin:0">
-<select name="disciplina" onchange="this.form.submit()" style="width:auto;padding:6px 10px">
-<option value="">Todas as disciplinas</option>
-${discs.map((d: any) => `<option value="${d.id}" ${discId === d.id ? 'selected' : ''}>${esc(d.nome)}</option>`).join('')}
-</select></form></div>
-<div class="progress"><b id="barra" style="width:0%"></b></div>
-<div id="quiz-app" data-quiz='${dadosJson}'></div>
+      if (req.method === 'GET' && p === '/duvidas') {
+        const itensJson = JSON.stringify(FAQ_PCPE).replace(/<\/script/gi, '<\\/script');
+        return enviar(200, page('Dúvidas frequentes', `<p><a href="${L('/')}">← voltar</a></p><h1>Dúvidas frequentes</h1>
+<p style="color:var(--muted);margin-top:-8px">Busque por uma palavra-chave ou navegue pela lista de perguntas já respondidas.</p>
+<input id="busca-faq" type="search" placeholder="Ex.: como estudar português, certo e errado, ansiedade..." style="margin-bottom:20px">
+<div id="lista-faq"></div>
+<p id="faq-vazio" class="empty" style="display:none">Nenhuma pergunta encontrada com esse termo.</p>
 <script>
 (function(){
-  var dados = JSON.parse(document.getElementById('quiz-app').getAttribute('data-quiz'));
-  var i = 0, acertos = 0;
-  var app = document.getElementById('quiz-app');
-  var barra = document.getElementById('barra');
+  var itens = JSON.parse(document.getElementById('dados-faq').textContent);
+  var lista = document.getElementById('lista-faq');
+  var vazio = document.getElementById('faq-vazio');
   function esc(s){ var d=document.createElement('div'); d.textContent=s||''; return d.innerHTML; }
-  function render(){
-    barra.style.width = (i/dados.length*100) + '%';
-    if (i >= dados.length) {
-      app.innerHTML = '<div class="card"><h2>Resultado</h2><p>Você acertou <b>'+acertos+'</b> de <b>'+dados.length+'</b> questões.</p><button onclick="location.reload()">Jogar de novo</button></div>';
-      return;
-    }
-    var q = dados[i];
-    var html = '<div class="card"><b>Questão '+(i+1)+' de '+dados.length+'</b><p style="margin-top:10px">'+esc(q.enunciado)+'</p><div id="opts">';
-    (q.alternativas||[]).forEach(function(alt, idx){
-      html += '<button type="button" class="quiz-opt" data-letra="'+esc(alt.letra)+'" onclick="window.__quizResponder(\\''+alt.letra+'\\')">'+esc(alt.letra)+') '+esc(alt.texto)+'</button>';
-    });
-    html += '</div><div id="feedback"></div></div>';
-    app.innerHTML = html;
+  function norm(s){ return (s||'').toLowerCase(); }
+  function render(filtro){
+    var f = norm(filtro);
+    var visiveis = itens.filter(function(it){ return !f || norm(it.pergunta).indexOf(f) >= 0 || norm(it.resposta).indexOf(f) >= 0; });
+    vazio.style.display = visiveis.length ? 'none' : 'block';
+    lista.innerHTML = visiveis.map(function(it){
+      return '<div class="topico"><h3>'+esc(it.pergunta)+'</h3><div class="md-body"><p>'+esc(it.resposta)+'</p></div></div>';
+    }).join('');
   }
-  window.__quizResponder = function(letra){
-    var q = dados[i];
-    var certa = String(letra).toUpperCase() === String(q.gabarito).toUpperCase();
-    if (certa) acertos++;
-    document.querySelectorAll('.quiz-opt').forEach(function(b){
-      b.disabled = true;
-      var l = b.getAttribute('data-letra');
-      if (String(l).toUpperCase() === String(q.gabarito).toUpperCase()) b.classList.add('certa');
-      else if (String(l).toUpperCase() === String(letra).toUpperCase()) b.classList.add('errada');
-    });
-    var fb = document.getElementById('feedback');
-    fb.innerHTML = '<div class="gabarito"><b>'+(certa ? 'Acertou!' : 'Não foi dessa vez.')+' Gabarito: '+esc(q.gabarito)+'</b><p style="margin-top:6px">'+esc(q.comentario||'')+'</p><button style="margin-top:10px" onclick="window.__quizProximo()">Próxima →</button></div>';
-  };
-  window.__quizProximo = function(){ i++; render(); };
-  render();
+  document.getElementById('busca-faq').addEventListener('input', function(e){ render(e.target.value); });
+  render('');
 })();
-</script>`));
+</script>
+<script type="application/json" id="dados-faq">${itensJson}</script>`));
       }
 
       return enviar(404, 'não encontrado');
