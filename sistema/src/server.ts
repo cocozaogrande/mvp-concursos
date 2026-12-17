@@ -7,11 +7,7 @@ import { openDb, type Db } from './db.js';
 import { config, usaMock } from './config.js';
 import { esc, igualSeguro, LimiteTentativas, CABECALHOS_SEGURANCA, redigirSegredos } from './security.js';
 import { ingerirUrl } from './radar/ingest.js';
-import path from 'node:path';
-import { aprovarTudo, disciplinasDaApostila, getApostila, gerarResumos, gerarQuestoes } from './pipeline/generate.js';
-import { gerarPlano } from './pipeline/plano.js';
-import { importarConteudo } from './conteudo/importar.js';
-import { ROOT } from './config.js';
+import { aprovarTudo } from './pipeline/generate.js';
 
 // Pré-visualização do markdown gerado (resumos/enunciados): o autor vê o texto formatado
 // (títulos, negrito, callouts) em vez de "##"/"**" crus — o textarea de edição continua
@@ -246,47 +242,6 @@ export function criarListener(db: Db): Listener {
       let p = url.pathname;
       if (BASE && (p === BASE || p.startsWith(BASE + '/'))) p = p.slice(BASE.length) || '/';
       if (p === '/health') return enviar(200, 'ok');
-
-      if (p === '/admin/gerar') {    // one-off: regenerar conteúdo com IA, disciplina por disciplina; remover depois de usar; token próprio
-        const t = process.env.MONTAR_TOKEN || '';
-        if (!t || !igualSeguro(url.searchParams.get('token') || '', t)) return enviar(404, 'não encontrado');
-        const apId = Number(url.searchParams.get('apostila') || '1');
-        const acao = url.searchParams.get('acao') || '';
-        try {
-          if (acao === 'reset') {
-            await db.query('DELETE FROM questoes WHERE apostila_id=$1', [apId]);
-            await db.query('DELETE FROM resumos WHERE apostila_id=$1', [apId]);
-            await db.query('DELETE FROM plano_estudos WHERE apostila_id=$1', [apId]);
-            await db.query(`UPDATE apostilas SET status='rascunho' WHERE id=$1`, [apId]);
-            return enviar(200, 'ok: resetado');
-          }
-          if (acao === 'discs') {
-            const a = await getApostila(db, apId);
-            const discs = await disciplinasDaApostila(db, a);
-            return enviar(200, discs.map((d: any) => `${d.id}\t${d.nome}`).join('\n'));
-          }
-          if (acao === 'importar') {    // restaura o conteúdo escrito à mão (sem IA) de conteudo/pcpe-2026/*.json
-            const dir = path.join(ROOT, 'conteudo', 'pcpe-2026');
-            const grupos = new Map<string, string[]>();
-            for (const fn of fs.readdirSync(dir).filter((x) => x.endsWith('.json')).sort()) {
-              const k = fn.match(/^\d+/)?.[0] ?? fn;
-              grupos.set(k, [...(grupos.get(k) ?? []), path.join(dir, fn)]);
-            }
-            const linhas: string[] = [];
-            for (const g of grupos.values()) { const r = await importarConteudo(db, apId, g); linhas.push(`${r.disciplina}: ${r.topicos} tópicos, ${r.questoes} questões`); }
-            return enviar(200, linhas.join('\n'));
-          }
-          if (acao === 'resumo' || acao === 'questoes') {
-            const discId = Number(url.searchParams.get('disciplina'));
-            const n = acao === 'resumo' ? await gerarResumos(db, apId, discId) : await gerarQuestoes(db, apId, discId);
-            return enviar(200, `ok: ${n}`);
-          }
-          if (acao === 'plano') { return enviar(200, `ok: ${(await gerarPlano(db, apId)).length} semanas`); }
-        } catch (e: any) {
-          return enviar(500, redigirSegredos(String(e?.stack || e)));
-        }
-        return enviar(400, 'acao invalida');
-      }
 
       const sid = cookie(req, 'sid');
       const logado = sessaoValida(sid);
