@@ -1,10 +1,16 @@
 {
   "rewrites": [
     { "source": "/painel", "destination": "/api/painel" },
-    { "source": "/painel/(.*)", "destination": "/api/painel" }
+    { "source": "/painel/(.*)", "destination": "/api/painel" },
+    { "source": "/estudar", "destination": "/api/aluno" },
+    { "source": "/estudar/(.*)", "destination": "/api/aluno" }
   ],
   "functions": {
     "api/painel.ts": {
+      "includeFiles": "sistema/db/migrations/**",
+      "maxDuration": 60
+    },
+    "api/aluno.ts": {
       "includeFiles": "sistema/db/migrations/**",
       "maxDuration": 60
     },
