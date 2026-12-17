@@ -1,9 +1,26 @@
 import fs from 'node:fs';
 import Anthropic from '@anthropic-ai/sdk';
 import { zodOutputFormat } from '@anthropic-ai/sdk/helpers/zod';
-import type { ZodType } from 'zod';
+import { z, type ZodType } from 'zod';
 import { config, PRECOS, provedorLLM, usaMock } from './config.js';
 import type { Db } from './db.js';
+
+// Gemini aceita um subconjunto (estilo OpenAPI) de JSON Schema como responseSchema: sem $schema,
+// additionalProperties nem limites numéricos extremos (o z.toJSONSchema do zod usa Number.MAX_SAFE_INTEGER
+// em inteiros sem min/max, que a API rejeita). Também força a resposta a ser um objeto (e não um array
+// solto), que é o problema real que isso resolve.
+function paraEsquemaGemini(v: unknown): unknown {
+  if (Array.isArray(v)) return v.map(paraEsquemaGemini);
+  if (v && typeof v === 'object') {
+    const out: Record<string, unknown> = {};
+    for (const [k, val] of Object.entries(v)) {
+      if (k === '$schema' || k === 'additionalProperties' || k === 'minimum' || k === 'maximum') continue;
+      out[k] = paraEsquemaGemini(val);
+    }
+    return out;
+  }
+  return v;
+}
 
 export interface ChamadaLLM<T> {
   etapa: 'extracao' | 'resumo' | 'questoes' | 'copy' | 'radar';
@@ -58,6 +75,8 @@ async function chamarAnthropic<T>(c: ChamadaLLM<T>): Promise<RespostaBruta> {
   return { texto, tin: u.input_tokens ?? 0, tout: u.output_tokens ?? 0, cr: u.cache_read_input_tokens ?? 0, cw: u.cache_creation_input_tokens ?? 0 };
 }
 
+const espera = (ms: number) => new Promise((r) => setTimeout(r, ms));
+
 async function chamarGemini<T>(c: ChamadaLLM<T>): Promise<RespostaBruta> {
   const parts: any[] = [];
   if (c.pdfPath) parts.push({ inlineData: { mimeType: 'application/pdf', data: fs.readFileSync(c.pdfPath).toString('base64') } });
@@ -65,21 +84,35 @@ async function chamarGemini<T>(c: ChamadaLLM<T>): Promise<RespostaBruta> {
   const corpo = {
     systemInstruction: { role: 'system', parts: [{ text: c.sistema }] },
     contents: [{ role: 'user', parts }],
-    generationConfig: { responseMimeType: 'application/json', maxOutputTokens: c.maxTokens ?? 32000 },
+    generationConfig: {
+      responseMimeType: 'application/json',
+      responseSchema: paraEsquemaGemini(z.toJSONSchema(c.schema as any)),
+      maxOutputTokens: c.maxTokens ?? 32000,
+    },
   };
-  const resp = await fetch(
-    `https://generativelanguage.googleapis.com/v1beta/models/${c.modelo}:generateContent?key=${config.geminiKey}`,
-    { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(corpo) },
-  );
-  if (!resp.ok) throw new Error(`Gemini HTTP ${resp.status}: ${(await resp.text()).slice(0, 500)}`);
-  const json: any = await resp.json();
-  const cand = json.candidates?.[0];
-  if (!cand) throw new Error(`Gemini sem resposta: ${JSON.stringify(json).slice(0, 500)}`);
-  if (cand.finishReason === 'MAX_TOKENS') throw new Error('Resposta truncada (max_tokens). Reduza o lote ou aumente maxTokens.');
-  if (cand.finishReason && cand.finishReason !== 'STOP') throw new Error(`Gemini interrompeu a geração: ${cand.finishReason}`);
-  const texto = (cand.content?.parts ?? []).map((p: any) => p.text ?? '').join('');
-  const u = json.usageMetadata ?? {};
-  return { texto, tin: u.promptTokenCount ?? 0, tout: u.candidatesTokenCount ?? 0 };
+  let ultimoErro: Error | null = null;
+  for (let tentativa = 0; tentativa < 3; tentativa++) {
+    if (tentativa > 0) await espera(2000 * tentativa);          // backoff simples p/ 503 "high demand"
+    const resp = await fetch(
+      `https://generativelanguage.googleapis.com/v1beta/models/${c.modelo}:generateContent?key=${config.geminiKey}`,
+      { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(corpo) },
+    );
+    if (!resp.ok) {
+      const texto = (await resp.text()).slice(0, 500);
+      ultimoErro = new Error(`Gemini HTTP ${resp.status}: ${texto}`);
+      if (resp.status === 503 || resp.status === 429) continue; // sobrecarga/limite: tenta de novo
+      throw ultimoErro;
+    }
+    const json: any = await resp.json();
+    const cand = json.candidates?.[0];
+    if (!cand) throw new Error(`Gemini sem resposta: ${JSON.stringify(json).slice(0, 500)}`);
+    if (cand.finishReason === 'MAX_TOKENS') throw new Error('Resposta truncada (max_tokens). Reduza o lote ou aumente maxTokens.');
+    if (cand.finishReason && cand.finishReason !== 'STOP') throw new Error(`Gemini interrompeu a geração: ${cand.finishReason}`);
+    const texto = (cand.content?.parts ?? []).map((p: any) => p.text ?? '').join('');
+    const u = json.usageMetadata ?? {};
+    return { texto, tin: u.promptTokenCount ?? 0, tout: u.candidatesTokenCount ?? 0 };
+  }
+  throw ultimoErro ?? new Error('Gemini: falhou sem detalhe');
 }
 
 export async function chamar<T>(db: Db, c: ChamadaLLM<T>): Promise<ResultadoLLM<T>> {
