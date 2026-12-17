@@ -25,7 +25,7 @@ export async function getApostila(db: Db, id: number) {
   return a;
 }
 
-async function disciplinasDaApostila(db: Db, a: any) {
+export async function disciplinasDaApostila(db: Db, a: any) {
   return db.query<any>(
     `SELECT DISTINCT d.id, d.nome, d.ordem, d.num_questoes_prova FROM disciplinas d
        JOIN cargo_disciplinas cd ON cd.disciplina_id=d.id WHERE cd.cargo_id = ANY($1::int[]) ORDER BY d.ordem, d.id`, [a.cargo_ids]);
@@ -45,11 +45,12 @@ Regras de integridade (importantes, o material será vendido):
 - Nunca invente número de artigo, súmula ou julgado. Prefira "a lei prevê" a um número incerto.
 - Não repita o texto do edital; ensine o conteúdo. 250 a 450 palavras por tópico.`;
 
-export async function gerarResumos(db: Db, apostilaId: number) {
+export async function gerarResumos(db: Db, apostilaId: number, soDisciplinaId?: number) {
   const a = await getApostila(db, apostilaId);
   const e = await getEdital(db, a.edital_id);
   let feitos = 0;
   for (const d of await disciplinasDaApostila(db, a)) {
+    if (soDisciplinaId && d.id !== soDisciplinaId) continue;
     const topicos = await db.query<{ id: number; titulo: string }>(
       `SELECT t.id, t.titulo FROM topicos t WHERE t.disciplina_id=$1
          AND NOT EXISTS (SELECT 1 FROM resumos r WHERE r.apostila_id=$2 AND r.topico_id=t.id) ORDER BY t.ordem`, [d.id, apostilaId]);
@@ -95,7 +96,7 @@ const QuestoesSchema = z.object({
 
 const TAMANHO_LOTE = 10;
 
-export async function gerarQuestoes(db: Db, apostilaId: number) {
+export async function gerarQuestoes(db: Db, apostilaId: number, soDisciplinaId?: number) {
   const a = await getApostila(db, apostilaId);
   const e = await getEdital(db, a.edital_id);
   const banca = perfilBanca(e.banca);
@@ -116,6 +117,7 @@ Regras:
 
   let total = 0;
   for (const d of await disciplinasDaApostila(db, a)) {
+    if (soDisciplinaId && d.id !== soDisciplinaId) continue;
     const [{ n }] = await db.query<{ n: number }>('SELECT count(*)::int AS n FROM questoes WHERE apostila_id=$1 AND disciplina_id=$2', [apostilaId, d.id]);
     let faltam = a.questoes_por_disciplina - n;
     if (faltam <= 0) continue;
