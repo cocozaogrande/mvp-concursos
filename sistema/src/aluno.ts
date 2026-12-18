@@ -168,7 +168,7 @@ export function criarListenerAluno(db: Db) {
       if (!email) return enviar(200, telaEntrar(undefined, BASE));
 
       const apId = await emailTemAcesso(db, email);
-      if (!apId) return enviar(403, page('Acesso', `<div class="card"><p>Não encontramos mais uma compra aprovada para <b>${esc(email)}</b>. Se isso for um engano, fale com o suporte.</p></div>`));
+      if (!apId) return enviar(403, page('Acesso', `<div class="card"><p>Não encontramos mais uma compra aprovada para <b>${esc(email)}</b>. Se isso for um engano, fale com o suporte.</p></div>`, 'app', BASE));
 
       const [a] = await db.query<any>('SELECT * FROM apostilas WHERE id=$1', [apId]);
       if (!a) return enviar(404, 'apostila não encontrada');
@@ -184,10 +184,16 @@ export function criarListenerAluno(db: Db) {
            WHERE cd.cargo_id = ANY($1::int[]) ORDER BY d.ordem, d.id`, [a.cargo_ids, apId]);
         const [plano] = await db.query<any>('SELECT semanas FROM plano_estudos WHERE apostila_id=$1', [apId]);
         return enviar(200, page(a.titulo, `<h1>${esc(a.titulo)}</h1>
-<p style="color:var(--muted);margin-top:-8px">Bem-vindo(a)! Estude pelas disciplinas abaixo, pratique com as questões e use o assistente de IA sempre que tiver dúvida.</p>
+<p style="color:var(--muted);margin-top:-8px">Bem-vindo(a)! Estude pelas disciplinas abaixo, pratique com as questões e confira as dúvidas frequentes sempre que precisar.</p>
 <h2>Disciplinas</h2>
 <div class="grid">${discs.map((d: any) => `<a class="disc-card" href="${L(`/disciplina/${d.id}`)}"><b>${esc(d.nome)}</b><span>${d.n_topicos} tópicos · ${d.n_questoes} questões</span></a>`).join('')}</div>
-${plano?.semanas ? `<h2 style="margin-top:36px">Plano de estudos</h2>${(plano.semanas as any[]).map((s) => `<div class="semana"><b>Semana ${s.semana}</b> (${s.inicio} a ${s.fim}) — ${esc(s.foco)}<div style="font-size:13px;color:var(--muted);margin-top:4px">${esc(s.meta)}</div></div>`).join('')}` : ''}`));
+${plano?.semanas ? `<h2 style="margin-top:36px">Plano de estudos</h2>${(plano.semanas as any[]).map((s) => {
+          const blocos: Array<{ disciplina: string; topicos: string[] }> = Array.isArray(s.blocos) ? s.blocos : [];
+          const blocosHtml = blocos.length
+            ? `<ul style="margin:8px 0 0;padding-left:20px;font-size:13px">${blocos.map((b) => `<li><b>${esc(b.disciplina)}</b>${b.topicos?.length ? `: ${b.topicos.map(esc).join(', ')}` : ''}</li>`).join('')}</ul>`
+            : '';
+          return `<div class="semana"><b>Semana ${s.semana}</b> (${s.inicio} a ${s.fim}) — ${esc(s.foco)}<div style="font-size:13px;color:var(--muted);margin-top:4px">${esc(s.meta)}</div>${blocosHtml}</div>`;
+        }).join('')}` : ''}`, 'app', BASE));
       }
 
       if (req.method === 'GET' && (m = p.match(/^\/disciplina\/(\d+)$/))) {
@@ -207,10 +213,10 @@ ${topicos.map((t: any) => `<div class="topico"><h3>${esc(t.titulo)}</h3><div cla
 <h2>Questões para praticar (${questoes.length})</h2>
 ${questoes.length ? questoes.map((q: any, i: number) => {
           const alt: Array<{ letra: string; texto: string }> = Array.isArray(q.alternativas) ? q.alternativas : [];
-          const altHtml = alt.length ? `<ol class="alt-list">${alt.map((o) => `<li>${esc(o.letra)}) ${esc(o.texto)}</li>`).join('')}</ol>` : '';
+          const altHtml = alt.length ? `<ol class="alt-list">${alt.map((o) => `<li>${esc(o.texto)}</li>`).join('')}</ol>` : '';
           return `<div class="topico"><b>Questão ${i + 1}</b><div class="md-body">${renderMd(q.enunciado)}</div>${altHtml}
 <details><summary>Ver gabarito e comentário</summary><div class="gabarito"><b>Gabarito: ${esc(q.gabarito)}</b><div class="md-body">${renderMd(q.comentario)}</div></div></details></div>`;
-        }).join('') : '<p class="empty">Nenhuma questão aprovada ainda nesta disciplina.</p>'}`));
+        }).join('') : '<p class="empty">Nenhuma questão aprovada ainda nesta disciplina.</p>'}`, 'app', BASE));
       }
 
       if (req.method === 'GET' && p === '/duvidas') {
@@ -239,7 +245,7 @@ ${questoes.length ? questoes.map((q: any, i: number) => {
   render('');
 })();
 </script>
-<script type="application/json" id="dados-faq">${itensJson}</script>`));
+<script type="application/json" id="dados-faq">${itensJson}</script>`, 'app', BASE));
       }
 
       return enviar(404, 'não encontrado');
