@@ -127,13 +127,18 @@ function lerCorpo(req: http.IncomingMessage, max = 50_000): Promise<URLSearchPar
 }
 
 async function emailTemAcesso(db: Db, email: string): Promise<number | null> {
+  // Olha o evento mais recente de cada pedido (não só "existe algum aprovado"): um reembolso ou
+  // chargeback chega como um evento novo, não atualiza a linha antiga, e por isso precisa ser o que
+  // decide o acesso — senão um pedido reembolsado continuaria liberado para sempre.
   const r = await db.query<{ apostila_id: number | null }>(
-    `SELECT apostila_id FROM vendas_kiwify
+    `SELECT DISTINCT ON (kiwify_order_id) apostila_id, status, evento
+       FROM vendas_kiwify
        WHERE lower(comprador_email) = $1
-         AND (status ILIKE '%aprov%' OR status ILIKE '%paid%' OR status ILIKE '%approved%' OR status ILIKE '%completed%' OR evento ILIKE '%aprov%')
-       ORDER BY recebido_em DESC LIMIT 1`, [norm(email)]);
-  if (!r.length) return null;
-  if (r[0].apostila_id) return r[0].apostila_id;
+       ORDER BY kiwify_order_id, recebido_em DESC`, [norm(email)]);
+  const aprovado = r.find((row: any) =>
+    row.status?.toLowerCase().match(/aprov|paid|approved|completed/) && !row.evento?.toLowerCase().match(/reembols|refund|chargeback|estorn/));
+  if (!aprovado) return null;
+  if (aprovado.apostila_id) return aprovado.apostila_id;
   const [a] = await db.query<{ id: number }>(`SELECT id FROM apostilas WHERE status IN ('aprovada','pdf_pronto','publicada') ORDER BY id LIMIT 1`);
   return a?.id ?? null;
 }
