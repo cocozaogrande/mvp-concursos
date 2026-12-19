@@ -21,7 +21,7 @@ window.SITE_CONTENT = {
   autorNome: '',
   autorDescricao: '',
   checkoutUrl: 'https://pay.kiwify.com.br/Pecj2dK',
-  loginUrl: '',
+  loginUrl: 'https://resumix-pcpe.vercel.app/estudar',
   cadastroUrl: '',
   contatoEmail: '',
   politicaPrivacidadeUrl: '',
