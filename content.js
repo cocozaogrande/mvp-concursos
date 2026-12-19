@@ -23,7 +23,7 @@ window.SITE_CONTENT = {
   checkoutUrl: 'https://pay.kiwify.com.br/Pecj2dK',
   loginUrl: 'https://resumix-pcpe.vercel.app/estudar',
   cadastroUrl: '',
-  contatoEmail: '',
+  contatoEmail: 'studyai.business@gmail.com',
   politicaPrivacidadeUrl: '/privacidade.html',
   termosUrl: '/termos.html',
   precoOriginal: 'R$ 79,00',
