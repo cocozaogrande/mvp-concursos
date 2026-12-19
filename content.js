@@ -24,8 +24,8 @@ window.SITE_CONTENT = {
   loginUrl: 'https://resumix-pcpe.vercel.app/estudar',
   cadastroUrl: '',
   contatoEmail: '',
-  politicaPrivacidadeUrl: '',
-  termosUrl: '',
+  politicaPrivacidadeUrl: '/privacidade.html',
+  termosUrl: '/termos.html',
   precoOriginal: 'R$ 79,00',
   precoAtual: 'R$ 19,90'
 };
